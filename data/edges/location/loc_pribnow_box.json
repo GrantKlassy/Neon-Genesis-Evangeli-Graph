@@ -5,16 +5,10 @@
     "target": "loc_nerv_hq",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "pribnowBox",
-        "nervHq"
-      ],
-      "notes": "The Pribnow Box test facility is a sub-bay inside NERV HQ.",
       "revealedAt": {
         "kind": "ep",
         "episode": 13
-      },
-      "revealedAtSource": "Inherits Pribnow Box's Ep. 13 gate"
+      }
     }
   }
 ]

@@ -106,11 +106,11 @@ describe("canonical file tree", () => {
   });
 
   it("rejects repeated JSON keys including escaped names before a last-write-wins parse can hide them", () => {
-    const encoded = JSON.stringify(sample().edges).replace('"notes":', '"no\\u0074es":"discarded","notes":');
+    const encoded = JSON.stringify(sample().edges).replace('"kind":', '"k\\u0069nd":"discarded","kind":');
     write(whole, encoded);
     const { errors } = loadGraph(root);
     expect(errors).toEqual([expect.objectContaining({
-      entity: "char_shinji--pilots--eva_unit01", path: "$[0].attributes.notes", actual: "notes",
+      entity: "char_shinji--pilots--eva_unit01", path: "$[0].attributes.kind", actual: "kind",
       expected: expect.stringMatching(/unique property at line 1/),
     })]);
   });

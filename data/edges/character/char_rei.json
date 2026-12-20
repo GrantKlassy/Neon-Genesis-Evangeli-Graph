@@ -5,16 +5,11 @@
     "target": "loc_terminal_dogma",
     "attributes": {
       "kind": "activity_at",
-      "shortcodes": [
-        "rei",
-        "terminalDogma"
-      ],
-      "notes": "Rei descends to Terminal Dogma to retrieve the Lance --- and later merges with the Lilith crucified there (Ep. 23 / EoE).",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- Rei retrieves the Lance from Terminal Dogma and ultimately merges with Lilith there"
+      "evageeks": "https://wiki.evageeks.org/Rei_Ayanami"
     }
   },
   {
@@ -23,15 +18,10 @@
     "target": "angel_02_lilith",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "rei",
-        "lilith"
-      ],
-      "notes": "Rei is the vessel for Lilith's soul --- the merge is the engine of Third Impact.",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- 'Rei Ayanami [...] is the vessel for Lilith's soul'; the merge lands in Episode 26'"
+      "evageeks": "https://wiki.evageeks.org/Rei_Ayanami"
     }
   },
   {
@@ -40,16 +30,11 @@
     "target": "char_yui",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "rei",
-        "yui"
-      ],
-      "notes": "Rei's origin traces back to Yui's salvaged genetic material.",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- Rei's Yui-derived genetic origin lands in Ep. 23"
+      "evageeks": "https://wiki.evageeks.org/Rei_Ayanami"
     }
   },
   {
@@ -57,12 +42,7 @@
     "source": "char_rei",
     "target": "eva_unit00",
     "attributes": {
-      "kind": "pilots",
-      "shortcodes": [
-        "rei",
-        "unit00"
-      ],
-      "notes": "Rei pilots Unit-00."
+      "kind": "pilots"
     }
   },
   {
@@ -70,17 +50,12 @@
     "source": "char_rei",
     "target": "char_asuka",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "rei",
-        "asuka"
-      ],
-      "notes": "The other two Children. Asuka cannot stand Rei's blank obedience --- pilots 'like a doll' --- and the contrast defines them both.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 8
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Asuka_Langley_Soryu --- Asuka and Rei share the Children roster from Ep. 8"
+      "evageeks": "https://wiki.evageeks.org/Asuka_Langley_Soryu"
     }
   }
 ]

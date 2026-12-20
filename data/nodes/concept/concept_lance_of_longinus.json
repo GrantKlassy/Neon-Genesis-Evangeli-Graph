@@ -3,23 +3,13 @@
   "attributes": {
     "kind": "concept",
     "displayName": "Lance of Longinus",
-    "name": "Lance of Longinus",
-    "notes": "Twin-helix golden spear. The only weapon that pierces an angel's AT field. Rei (Unit-00) throws it into Arael, then it's lost in lunar orbit.",
+    "aliases": [
+      "Lance"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Lance_of_Longinus",
     "revealedAt": {
       "kind": "ep",
       "episode": 12
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Lance_of_Longinus --- 'The Spear first appears in the series in Episode 12 under wraps as it is transported from the Antarctic to Nerv on the flight deck of an aircraft carrier.'",
-    "identity": {
-      "shortcode": "lanceOfLonginus",
-      "kind": "CONCEPTS",
-      "displayName": "Lance of Longinus",
-      "aliases": [
-        "Lance of Longinus",
-        "Lance"
-      ],
-      "notes": "Twin-helix golden spear. The only weapon that pierces an angel's AT field. Asuka throws it into Arael, then it's lost in lunar orbit.",
-      "evageeksSlug": "Lance_of_Longinus"
     }
   }
 }

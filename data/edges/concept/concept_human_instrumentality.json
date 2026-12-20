@@ -5,15 +5,9 @@
     "target": "concept_third_impact",
     "attributes": {
       "kind": "caused",
-      "shortcodes": [
-        "humanInstrumentality",
-        "thirdImpact"
-      ],
-      "notes": "Instrumentality is the program that drives Third Impact.",
       "revealedAt": {
         "kind": "eoe"
-      },
-      "revealedAtSource": "Inherits Third Impact's EoE gate"
+      }
     }
   },
   {
@@ -21,16 +15,11 @@
     "source": "concept_human_instrumentality",
     "target": "concept_lcl",
     "attributes": {
-      "kind": "concept_link",
-      "shortcodes": [
-        "humanInstrumentality",
-        "lcl"
-      ],
-      "notes": "Instrumentality dissolves every person back into LCL --- the Tang all souls return to once the A.T. Fields fall.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Human_Instrumentality_Project --- humanity reverts to LCL when the barriers collapse"
+      "evageeks": "https://wiki.evageeks.org/Human_Instrumentality_Project"
     }
   }
 ]

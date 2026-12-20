@@ -2,26 +2,15 @@
   "key": "loc_mt_asama",
   "attributes": {
     "kind": "location",
-    "displayName": "Mt. Asama (Location)",
-    "name": "Mt. Asama",
-    "notes": "Active volcano in Honshu. Sandalphon gestates in the magma chamber; Unit-02 in heat-resistant Type-D armor abseils into the caldera in Ep. 10 to retrieve it. Asuka kicks the angel apart at the bottom of a volcano.",
+    "displayName": "Mt. Asama",
+    "aliases": [
+      "Mount Asama",
+      "Asama Caldera"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Mount_Asama",
     "revealedAt": {
       "kind": "ep",
       "episode": 10
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Sandalphon --- the embryonic Eighth Angel is recovered from Mt. Asama's caldera in Ep. 10",
-    "identity": {
-      "shortcode": "mtAsama",
-      "kind": "LOCATIONS",
-      "displayName": "Mt. Asama",
-      "aliases": [
-        "Mt. Asama",
-        "Mt Asama",
-        "Mount Asama",
-        "Asama Caldera"
-      ],
-      "notes": "Active volcano in Honshu. The Eighth Angel, Sandalphon, gestates inside the magma chamber; Unit-02 in heat-resistant Type-D armor abseils into the caldera in Ep. 10 to retrieve it.",
-      "evageeksSlug": "Mt._Asama"
     }
   }
 }

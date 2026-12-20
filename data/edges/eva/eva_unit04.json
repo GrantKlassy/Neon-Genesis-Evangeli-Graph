@@ -5,15 +5,10 @@
     "target": "angel_01_adam",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "unit04",
-        "adam"
-      ],
-      "notes": "unit04 is cloned from Adam --- the canonical EVA-biology cleavage (Unit-01 is the lone Lilith exception).",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-01 --- 'Eva-01 has the same characteristics as an Adam-based (i.e., any other) Evangelion' (every non-01 EVA is Adam-cloned)"
+      "evageeks": "https://wiki.evageeks.org/Evangelion_Unit-01"
     }
   },
   {
@@ -22,16 +17,10 @@
     "target": "loc_nerv2",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "unit04",
-        "nerv2"
-      ],
-      "notes": "Unit-04 was the Nevada (NERV-2) branch's prototype, lost with the base.",
       "revealedAt": {
         "kind": "ep",
         "episode": 18
-      },
-      "revealedAtSource": "Inherits Unit-04 + NERV-2 Ep. 18 gates"
+      }
     }
   }
 ]

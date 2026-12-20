@@ -1,0 +1,27 @@
+[
+  {
+    "key": "event_first_impact--event_context--concept_white_moon",
+    "source": "event_first_impact",
+    "target": "concept_white_moon",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "evageeks": "https://wiki.evageeks.org/First_Impact"
+    }
+  },
+  {
+    "key": "event_first_impact--event_context--loc_antarctica",
+    "source": "event_first_impact",
+    "target": "loc_antarctica",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      }
+    }
+  }
+]

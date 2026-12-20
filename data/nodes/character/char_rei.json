@@ -3,8 +3,14 @@
   "attributes": {
     "kind": "character",
     "displayName": "Rei Ayanami",
-    "role": "First Child / Pilot of Unit-00",
-    "notes": "First Child, pilot of Unit-00. Pale-blue hair, red eyes, nearly affectless. Lives alone in a barren apartment off-base, speaks rarely, follows orders precisely. Wakes from injuries the show never quite explains and walks back into the entry plug as if it's the only place she belongs.",
+    "aliases": [
+      "Rei",
+      "Ayanami Rei",
+      "Pilot of Unit-00",
+      "Ayanami"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Rei_Ayanami",
+    "role": "First Child",
     "tags": [
       {
         "id": "child"
@@ -15,29 +21,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "rei",
-      "kind": "CHARACTERS",
-      "displayName": "Rei Ayanami",
-      "aliases": [
-        "Rei",
-        "Rei Ayanami",
-        "Ayanami Rei",
-        "First Child",
-        "Pilot of Unit-00"
-      ],
-      "notes": "Pilot of Unit-00. Pale blue hair, red eyes, white plug suit with black trim.",
-      "evageeksSlug": "Rei_Ayanami"
-    },
-    "surname": {
-      "shortcode": "ayanami",
-      "kind": "CHARACTERS",
-      "displayName": "Ayanami (line)",
-      "aliases": [
-        "Ayanami"
-      ],
-      "notes": "The Ayanami designation. Carried by Rei."
-    }
+    ]
   }
 }

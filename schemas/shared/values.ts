@@ -3,7 +3,10 @@ import { z } from "zod";
 export const text = z.string().regex(/\S/, "Expected non-blank text");
 export const nodeKey = z.string().regex(/^[a-z][a-z0-9]*(_[a-z0-9]+)+$/, "Expected a lower_snake_case node ID with a prefix");
 export const edgeKey = z.string().regex(/^[a-z][a-z0-9]*(?:(?:_|-{1,2})[a-z0-9]+)*$/, "Expected a lowercase edge ID with _, - or -- separators");
-export const shortcode = z.string().regex(/^[a-z][a-zA-Z0-9]*$/, "Expected an alphanumeric shortcode starting with a lowercase letter");
+export const evageeks = z.string().regex(
+  /^https:\/\/wiki\.evageeks\.org\/(?!\.{1,2}$)[A-Za-z0-9_().'-]+$/,
+  "Expected an HTTPS EvaGeeks article URL",
+);
 
 // Namespaces isolate optional research data from the closed domain vocabulary.
 const extensionData = z.record(

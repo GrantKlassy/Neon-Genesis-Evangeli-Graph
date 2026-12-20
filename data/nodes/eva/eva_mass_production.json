@@ -3,23 +3,14 @@
   "attributes": {
     "kind": "eva",
     "displayName": "Mass Production",
-    "name": "Mass Production",
-    "number": 99,
-    "notes": "End of Evangelion white-bodied series. Identical clones with rictus grins.",
+    "aliases": [
+      "Mass Production Eva",
+      "MP Eva"
+    ],
+    "evageeks": "https://wiki.evageeks.org/MP_Eva",
     "revealedAt": {
       "kind": "eoe"
     },
-    "revealedAtSource": "https://wiki.evageeks.org/MP_Eva --- End of Evangelion-only series",
-    "identity": {
-      "shortcode": "massProduction",
-      "kind": "EVA",
-      "displayName": "Mass Production Eva Series",
-      "aliases": [
-        "Mass Production Eva",
-        "MP Eva"
-      ],
-      "notes": "End of Evangelion white-bodied series. Identical clones with rictus grins.",
-      "evageeksSlug": "MP_Eva"
-    }
+    "number": 99
   }
 }

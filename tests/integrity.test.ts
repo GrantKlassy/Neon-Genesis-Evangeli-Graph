@@ -31,28 +31,28 @@ describe("preflight", () => {
     expect(errors.filter((e) => e.expected.includes("unique ID"))).toHaveLength(3);
   });
 
-  it("rejects duplicates even when an author changes a key, note or endpoint order", () => {
+  it("rejects duplicates even when an author changes a key or endpoint order", () => {
     const input = full();
-    const original = input.edges.find((edge) => edge.attributes.kind === "relationship")!;
+    const original = input.edges.find((edge) => edge.attributes.kind === "related_to")!;
     input.edges.push({
       key: "parallel_relationship", source: original.target, target: original.source,
-      attributes: { kind: "relationship", notes: "Changed wording" },
+      attributes: { kind: "related_to" },
     });
     expect(() => buildGraph(input)).toThrow("Duplicate relationship");
   });
 
-  it("checks the ordered pair of endpoint types, shortcodes and direction flag", () => {
+  it("checks the ordered pair of endpoint types and the direction flag", () => {
     const input = sample();
     const edge = input.edges[0]!;
     [edge.source, edge.target] = [edge.target, edge.source];
     edge.undirected = true;
     const { errors } = validateGraph(input);
     expect(errors.map((e) => e.path)).toEqual([
-      "$.edges[0].undirected", "$.edges[0].source", "$.edges[0].attributes.shortcodes",
+      "$.edges[0].undirected", "$.edges[0].source",
     ]);
     const other = full();
     other.edges.push({
-      key: "bad_target", source: "char_shinji", target: "char_kaji", attributes: { kind: "pilots", notes: "Invalid" },
+      key: "bad_target", source: "char_shinji", target: "char_kaji", attributes: { kind: "pilots" },
     });
     expect(() => buildGraph(other)).toThrow("requires target kind eva");
   });
@@ -60,16 +60,16 @@ describe("preflight", () => {
   it("rejects a self-reference even if the endpoint kinds match", () => {
     const input = sample();
     input.edges.push({
-      key: "test_loop", source: "char_shinji", target: "char_shinji", attributes: { kind: "relationship", notes: "Invalid" },
+      key: "test_loop", source: "char_shinji", target: "char_shinji", attributes: { kind: "related_to" },
     });
     expect(() => buildGraph(input)).toThrow("requires two distinct nodes");
   });
 
   it("requires the native undirected flag and the lexicographically smaller owner", () => {
     const input = full();
-    const pair = input.edges.find((e) => e.attributes.kind === "magi_link")!;
+    const pair = input.edges.find((e) => e.attributes.kind === "peer")!;
     delete pair.undirected;
-    expect(() => buildGraph(input)).toThrow("Expected true for magi_link");
+    expect(() => buildGraph(input)).toThrow("Expected true for peer");
     pair.undirected = true;
     [pair.source, pair.target] = [pair.target, pair.source];
     expect(() => buildGraph(input)).toThrow("smaller ID");
@@ -79,34 +79,53 @@ describe("preflight", () => {
     const input = sample();
     const source = input.nodes[0]!.attributes;
     source.revealedAt = { kind: "eoe" };
-    source.revealedAtSource = "Test source";
     expect(validateGraph(input).ok).toBe(true);
     const edge = input.edges[0]!.attributes;
     edge.revealedAt = { kind: "ep", episode: 5 };
-    edge.revealedAtSource = "Test source";
     expect(() => buildGraph(input)).toThrow("at least as late");
   });
 });
 
 describe("domain integrity", () => {
-  it("detects alias collisions across surname and primary identities", () => {
+  it("detects alias collisions across nodes and duplicate spellings within a node", () => {
     const input = full();
     const node = input.nodes.find((n) => n.key === "char_asuka")!;
     if (node.attributes.kind !== "character") throw new Error("Expected a character");
-    node.attributes.surname!.aliases.push("SHINJI");
+    node.attributes.aliases!.push("SHINJI");
+    expect(() => buildGraph(input)).toThrow("already claimed");
+    node.attributes.aliases = ["Asuka-Langley Soryu"];
     expect(() => buildGraph(input)).toThrow("already claimed");
   });
 
-  it("checks unique Eva designations and identity shortcodes", () => {
+  it("checks unique Eva designations and display names", () => {
     const input = full();
     const eva = input.nodes.find((n) => n.key === "eva_unit02")!.attributes;
     if (eva.kind !== "eva") throw new Error("Expected an Eva");
     eva.number = 1;
     expect(() => buildGraph(input)).toThrow("eva 1");
     const another = sample();
-    another.nodes[1]!.attributes.identity.shortcode = "shinji";
-    delete another.edges[0]!.attributes.shortcodes;
-    expect(() => buildGraph(another)).toThrow("attributes.identity.shortcode");
+    another.nodes[1]!.attributes.displayName = "shinji";
+    expect(() => buildGraph(another)).toThrow("attributes.displayName");
+  });
+
+  it("rejects a cross-kind peer and an Eva membership in a family", () => {
+    const input = full();
+    input.edges.push({
+      key: "bad_peer", source: "eva_unit01", target: "magi_casper", undirected: true, attributes: { kind: "peer" },
+    }, {
+      key: "bad_membership", source: "eva_unit01", target: "family_ikari", attributes: { kind: "member_of" },
+    });
+    expect(validateGraph(input).errors.map((error) => error.entity)).toEqual(["bad_peer", "bad_membership"]);
+  });
+
+  it("keeps the viewer finale-gated with an identity reveal", () => {
+    const input = full();
+    const viewer = input.nodes.find((n) => n.key === "audience_you")!;
+    delete viewer.attributes.revealedAt;
+    expect(() => buildGraph(input)).toThrow("finale gate");
+    viewer.attributes.revealedAt = { kind: "eoe" };
+    input.edges = input.edges.filter((e) => e.source !== viewer.key);
+    expect(() => buildGraph(input)).toThrow("18th Angel");
   });
 
   it("rejects missing or invalid Angel successors", () => {
@@ -121,8 +140,8 @@ describe("domain integrity", () => {
   it("rejects a broken family or Magi triangle without imposing a global edge count", () => {
     const input = full();
     input.edges = input.edges.filter((e) =>
-      !(e.attributes.kind === "member_of_family" && e.source === "char_naoko") &&
-      !(e.attributes.kind === "magi_link" && e.source === "magi_casper"));
+      !(e.attributes.kind === "member_of" && e.source === "char_naoko") &&
+      !(e.attributes.kind === "peer" && e.source === "magi_casper"));
     const result = validateGraph(input);
     expect(result.errors.some((e) => e.entity === "family_akagi")).toBe(true);
     expect(result.errors.some((e) => e.entity === "magi_casper")).toBe(true);
@@ -134,7 +153,7 @@ describe("domain integrity", () => {
     expect(() => buildGraph(input)).toThrow("designated Child");
     const other = full();
     other.edges.push({
-      key: "test_assignment", source: "char_kaworu", target: "eva_unit02", attributes: { kind: "pilots", notes: "Test" },
+      key: "test_assignment", source: "char_kaworu", target: "eva_unit02", attributes: { kind: "pilots" },
     });
     expect(() => buildGraph(other)).toThrow("commandeers");
   });
@@ -143,7 +162,7 @@ describe("domain integrity", () => {
     const input = full();
     input.edges.push({
       key: "test_contains", source: "loc_tokyo3", target: "loc_nerv_hq",
-      attributes: { kind: "located_in", notes: "Creates a three-place cycle" },
+      attributes: { kind: "located_in" },
     });
     expect(() => buildGraph(input)).toThrow("cycle");
     input.edges.pop();

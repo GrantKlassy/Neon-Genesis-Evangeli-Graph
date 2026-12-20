@@ -27,7 +27,7 @@ describe("registered schemas", () => {
       const node = document.nodes.find((n) => n.attributes.kind === kind)!;
       expect(schema.parse(node.attributes)).toEqual(node.attributes);
       expect(schema.safeParse({ ...node.attributes, unexpected: 1 }).success).toBe(false);
-      expect(schema.safeParse({ ...node.attributes, identity: { ...node.attributes.identity, aliases: [] } }).success).toBe(false);
+      expect(schema.safeParse({ ...node.attributes, aliases: [] }).success).toBe(false);
       expect(schemaFor(kind)).toMatchObject({ type: "object", required: ["key", "attributes"], additionalProperties: false });
     });
   }
@@ -37,7 +37,7 @@ describe("registered schemas", () => {
       const edge = document.edges.find((e) => e.attributes.kind === kind)!;
       expect(schema.parse(edge.attributes)).toEqual(edge.attributes);
       expect(schema.safeParse({ ...edge.attributes, extra: 1 }).success).toBe(false);
-      expect(schema.safeParse({ ...edge.attributes, notes: undefined }).success).toBe(false);
+      expect(schema.safeParse({ ...edge.attributes, notes: "prose" }).success).toBe(false);
       expect(schemaFor(kind)).toMatchObject({ "x-endpoints": endpoints, additionalProperties: false });
     });
   }
@@ -52,16 +52,16 @@ describe("registered schemas", () => {
     expect(() => schemaFor("typo")).toThrow("Unknown kind");
   });
 
-  it("documents paired gates, alias uniqueness, direction and multiplicity", () => {
+  it("documents article links, alias uniqueness, direction and multiplicity", () => {
     expect(schemaFor("character")).toMatchObject({
       properties: {
         attributes: {
-          dependentRequired: { revealedAt: ["revealedAtSource"], revealedAtSource: ["revealedAt"] },
-          properties: { identity: { properties: { aliases: { uniqueItems: true } } } },
+          required: expect.arrayContaining(["evageeks"]),
+          properties: { aliases: { uniqueItems: true } },
         },
       },
     });
-    expect(schemaFor("magi_link")).toMatchObject({
+    expect(schemaFor("peer")).toMatchObject({
       properties: { undirected: { const: true } },
       required: expect.arrayContaining(["undirected"]),
       "x-uniqueBy": "pair",
@@ -83,8 +83,8 @@ describe("registered schemas", () => {
   });
 });
 
-describe("strict v2 contracts", () => {
-  it.each([1, 3, "2", null, undefined])("rejects schema version %s", (schemaVersion) => {
+describe("strict v3 contracts", () => {
+  it.each([1, 2, 4, "3", null, undefined])("rejects schema version %s", (schemaVersion) => {
     const { attributes, options } = sample();
     expect(graphHeader.safeParse({ options, attributes: { ...attributes, schemaVersion } }).success).toBe(false);
   });
@@ -105,44 +105,53 @@ describe("strict v2 contracts", () => {
     expect(nodeRecord.safeParse({ ...sample().nodes[0], key }).success).toBe(false);
   });
 
-  it("requires explicit edge keys, notes, valid code tuples and proper scalar types", () => {
+  it("requires explicit edge keys and rejects legacy edge fields", () => {
     const edge = sample().edges[0]!;
     for (const key of [undefined, "", 1, "Edge Bad", "almost!"]) {
       expect(edgeRecord.safeParse({ ...edge, key }).success).toBe(false);
     }
-    for (const change of [{ shortcodes: ["a"] }, { shortcodes: ["a", 1] }, { notes: " " }, { notes: null }]) {
+    for (const change of [{ shortcodes: ["shinji", "unit01"] }, { notes: "" }, { revealedAtSource: "Evidence" }]) {
       expect(edgeRecord.safeParse({ ...edge, attributes: { ...edge.attributes, ...change } }).success).toBe(false);
     }
     expect(edgeRecord.safeParse({ ...edge, undirected: "false" }).success).toBe(false);
   });
 
-  it("validates the nested identity, exact spellings and surname groups", () => {
-    const character = sample().nodes[0]!;
-    const { attributes } = character;
+  it("rejects old node fields and requires a direct EvaGeeks link", () => {
+    const node = sample().nodes[0]!;
     for (const change of [
-      { kind: "ANGELS" }, { shortcode: "Bad Code" }, { notes: " " }, { aliases: ["A", "A"] },
-      { aliases: [1] }, { evageeksSlug: "/root" }, { evageeksSlug: "Bad Slug" }, { evageeksSlug: "https://example.org" },
-      { color: "#123456" },
+      { identity: {} }, { notes: "prose" }, { name: "Shinji" }, { surname: {} },
+      { aliases: [1] }, { aliases: ["A", "A"] }, { evageeks: undefined }, { revealedAtSource: "Evidence" },
     ]) {
-      const identity = { ...attributes.identity, ...change };
-      expect(nodeRecord.safeParse({ ...character, attributes: { ...attributes, identity } }).success).toBe(false);
+      expect(nodeRecord.safeParse({ ...node, attributes: { ...node.attributes, ...change } }).success).toBe(false);
     }
-    const surname = { ...attributes.identity, kind: "MAGI" };
-    expect(nodeRecord.safeParse({ ...character, attributes: { ...attributes, surname } }).success).toBe(false);
   });
 
-  it("requires sourced gates in both directions and validates episode bounds", () => {
+  it.each(["", "https://example.org/Wiki", "https://wiki.evageeks.org/", "https://wiki.evageeks.org/Adam --- notes",
+    "https://wiki.evageeks.org/..", "https://wiki.evageeks.org.evil.test/Adam",
+  ])("rejects invalid node and edge references: %s", (evageeks) => {
+    const { nodes, edges } = sample();
+    const node = nodes[0]!;
+    const edge = edges[0]!;
+    expect(nodeRecord.safeParse({ ...node, attributes: { ...node.attributes, evageeks } }).success).toBe(false);
+    expect(edgeRecord.safeParse({ ...edge, attributes: { ...edge.attributes, evageeks } }).success).toBe(false);
+  });
+
+  it.each(["eliminated", "identity_reveal"])("requires timing and a link for %s", (kind) => {
+    const edge = document.edges.find((entry) => entry.attributes.kind === kind)!;
+    for (const field of ["revealedAt", "evageeks"]) {
+      expect(edgeRecord.safeParse({ ...edge, attributes: { ...edge.attributes, [field]: undefined } }).success).toBe(false);
+    }
+  });
+
+  it("validates episode bounds without requiring a prose source", () => {
     const input = sample();
     for (const entity of [input.nodes[0]!, input.edges[0]!]) {
-      entity.attributes.revealedAtSource = "Evidence";
-      expect(() => buildGraph(input)).toThrow("Provide both");
       for (const episode of [-1, 0, 1.1, 27]) {
         entity.attributes.revealedAt = { kind: "ep", episode };
         expect(() => buildGraph(input)).toThrow("episode");
       }
       entity.attributes.revealedAt = { kind: "ep", episode: 26 };
-      delete entity.attributes.revealedAtSource;
-      expect(() => buildGraph(input)).toThrow("revealedAtSource");
+      expect(() => buildGraph(input)).not.toThrow();
       delete entity.attributes.revealedAt;
     }
   });

@@ -4,8 +4,7 @@
     "source": "angel_13_bardiel",
     "target": "angel_14_zeruel",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #13 (Bardiel) -> Angel #14 (Zeruel)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,11 @@
     "target": "eva_unit03",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "bardiel",
-        "unit03"
-      ],
-      "notes": "Bardiel infects Unit-03 as a fungus-like growth, revealing itself the instant the unit is activated at Matsushiro.",
       "revealedAt": {
         "kind": "ep",
         "episode": 18
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Bardiel --- 'the fungus-like Bardiel-infection spread into the Evangelion's systems, revealing itself when Eva-03 was activated at the secondary Nerv testing facility at Matsushiro'"
+      "evageeks": "https://wiki.evageeks.org/Bardiel"
     }
   }
 ]

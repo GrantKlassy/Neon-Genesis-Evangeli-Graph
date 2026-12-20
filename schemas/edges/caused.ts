@@ -5,12 +5,11 @@ export const caused = {
   schema: edgeSchema("caused")
     .describe("A trigger or contributing circumstance leads to an event or effect."),
   endpoints: {
-    angel: ["event", "concept"],
-    character: ["event", "concept"],
-    concept: ["event", "concept"],
-    eva: ["event", "concept"],
-    event: ["event", "concept"],
-    location: ["event", "concept"],
-    organization: ["event", "concept"],
+    angel: ["concept"],
+    character: ["concept"],
+    concept: ["concept"],
+    eva: ["concept"],
+    location: ["concept"],
+    organization: ["concept"],
   },
 } satisfies EdgeDefinition;

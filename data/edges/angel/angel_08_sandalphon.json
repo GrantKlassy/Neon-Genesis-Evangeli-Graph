@@ -4,8 +4,7 @@
     "source": "angel_08_sandalphon",
     "target": "angel_09_matarael",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #8 (Sandalphon) -> Angel #9 (Matarael)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,10 @@
     "target": "loc_mt_asama",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "sandalphon",
-        "mtAsama"
-      ],
-      "notes": "Sandalphon gestated inside the Mt. Asama caldera.",
       "revealedAt": {
         "kind": "ep",
         "episode": 10
-      },
-      "revealedAtSource": "Inherits Sandalphon's Ep. 10 + Mt. Asama Ep. 10 gates"
+      }
     }
   }
 ]

@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Armisael",
-    "name": "Armisael",
-    "number": 16,
-    "introducedEpisode": "Ep. 23",
-    "notes": "Helix angel that fuses with Unit-00. Forces Rei to self-destruct.",
+    "evageeks": "https://wiki.evageeks.org/Armisael",
     "revealedAt": {
       "kind": "ep",
       "episode": 23
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Armisael --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "armisael",
-      "kind": "ANGELS",
-      "displayName": "Armisael (16th Angel)",
-      "aliases": [
-        "Armisael"
-      ],
-      "notes": "Helix angel that fuses with Unit-00. Forces Rei to self-destruct.",
-      "evageeksSlug": "Armisael"
-    }
+    "number": 16
   }
 }

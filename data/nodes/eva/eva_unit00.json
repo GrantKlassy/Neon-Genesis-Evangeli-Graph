@@ -3,20 +3,10 @@
   "attributes": {
     "kind": "eva",
     "displayName": "Unit-00",
-    "name": "Unit-00",
-    "number": 0,
-    "notes": "Prototype EVA. Originally orange, repainted blue after the activation incident.",
-    "identity": {
-      "shortcode": "unit00",
-      "kind": "EVA",
-      "displayName": "Unit-00 (Prototype)",
-      "aliases": [
-        "Unit-00",
-        "Unit 00",
-        "EVA-00"
-      ],
-      "notes": "Rei's prototype EVA. Originally orange, repainted blue after the activation incident.",
-      "evageeksSlug": "Evangelion_Unit-00"
-    }
+    "aliases": [
+      "EVA-00"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Evangelion_Unit-00",
+    "number": 0
   }
 }

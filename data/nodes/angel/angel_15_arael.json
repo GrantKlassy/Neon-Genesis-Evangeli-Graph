@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Arael",
-    "name": "Arael",
-    "number": 15,
-    "introducedEpisode": "Ep. 22",
-    "notes": "Bird-of-light angel. Attacks from orbit by piercing Asuka's mind --- the assault that breaks her sync ratio for the rest of the show. Rei retrieves the Lance of Longinus from Terminal Dogma and hurls it skyward from Unit-00; the Lance pierces Arael's AT field and ends it.",
+    "evageeks": "https://wiki.evageeks.org/Arael",
     "revealedAt": {
       "kind": "ep",
       "episode": 22
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Arael --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "arael",
-      "kind": "ANGELS",
-      "displayName": "Arael (15th Angel)",
-      "aliases": [
-        "Arael"
-      ],
-      "notes": "Bird-of-light angel. Mind-attacks Asuka. Defeated by the Lance of Longinus.",
-      "evageeksSlug": "Arael"
-    }
+    "number": 15
   }
 }

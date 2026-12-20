@@ -1,12 +1,11 @@
 import { z } from "zod";
-import { identity, nodeFields } from "../shared/node.ts";
-import { checkSource, tag } from "../shared/reveal.ts";
+import { nodeFields } from "../shared/node.ts";
+import { tag } from "../shared/reveal.ts";
 import { text } from "../shared/values.ts";
 
 export const character = z.strictObject({
-  ...nodeFields("character", "CHARACTERS"),
+  ...nodeFields("character"),
   role: text,
-  surname: identity("CHARACTERS").exactOptional(),
   tags: z.array(tag).superRefine((tags, context) => {
     const seen = new Set<string>();
     tags.forEach(({ id }, i) => {
@@ -16,4 +15,4 @@ export const character = z.strictObject({
       seen.add(id);
     });
   }).exactOptional(),
-}).superRefine(checkSource).describe("An individual member of the cast, including Pen Pen.");
+}).describe("An individual member of the cast, including Pen Pen.");

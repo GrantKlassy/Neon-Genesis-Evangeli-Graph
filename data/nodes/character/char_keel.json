@@ -3,13 +3,18 @@
   "attributes": {
     "kind": "character",
     "displayName": "Keel Lorenz",
-    "role": "Chairman of SEELE",
-    "notes": "Chairman of SEELE-01 and the man holding the Dead Sea Scrolls. Cyborg from the neck down --- visor, exoskeleton, the works. Believes humanity is overdue to be reduced to a single soul, and runs the Instrumentality scenario from the orange SOUND ONLY monolith. Gendo answers to him until Ep. 24, after which the answers stop arriving on time.",
+    "aliases": [
+      "Keel",
+      "Lorenz",
+      "Chairman Keel",
+      "SEELE 01"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Keel_Lorenz",
     "revealedAt": {
       "kind": "ep",
       "episode": 14
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Keel_Lorenz --- first on-screen as the SEELE chairman in Ep. 14 ('Weaving a Story') alongside the Human Instrumentality Committee scene",
+    "role": "Chairman of SEELE",
     "tags": [
       {
         "id": "dies-by-end-of-series",
@@ -17,20 +22,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "keel",
-      "kind": "CHARACTERS",
-      "displayName": "Keel Lorenz",
-      "aliases": [
-        "Keel",
-        "Keel Lorenz",
-        "Lorenz",
-        "Chairman Keel",
-        "SEELE 01"
-      ],
-      "notes": "Chairman of SEELE. Dead-eyed cyborg in a visor; everything below his neck has been replaced by machine. Holds the Dead Sea Scrolls and runs the Instrumentality scenario from the orange 'SOUND ONLY' monolith. The hand at the very top of the chain Gendo answers to.",
-      "evageeksSlug": "Keel_Lorenz"
-    }
+    ]
   }
 }

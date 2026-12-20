@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Shamshel",
-    "name": "Shamshel",
-    "number": 4,
-    "introducedEpisode": "Ep. 3",
-    "notes": "Tendril-whip angel. Defeated by Unit-01 in close combat.",
+    "evageeks": "https://wiki.evageeks.org/Shamshel",
     "revealedAt": {
       "kind": "ep",
       "episode": 3
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Shamshel --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "shamshel",
-      "kind": "ANGELS",
-      "displayName": "Shamshel (4th Angel)",
-      "aliases": [
-        "Shamshel"
-      ],
-      "notes": "Tendril-whip angel. Defeated by Unit-01 in close combat.",
-      "evageeksSlug": "Shamshel"
-    }
+    "number": 4
   }
 }

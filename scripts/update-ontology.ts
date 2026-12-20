@@ -19,7 +19,7 @@ export function updateOntology(markdown: string): string {
   const begin = markdown.indexOf(start);
   const finish = markdown.indexOf(end);
   if (begin < 0 || finish <= begin) throw new Error("Missing registry markers in docs/ontology.md");
-  const common = new Set(["kind", "displayName", "notes", "identity", "extensions"]);
+  const common = new Set(["kind", "displayName", "aliases", "evageeks", "extensions"]);
   const lines = [
     start,
     "### Node kinds",

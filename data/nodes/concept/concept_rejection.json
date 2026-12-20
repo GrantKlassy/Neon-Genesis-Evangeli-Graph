@@ -3,16 +3,6 @@
   "attributes": {
     "kind": "concept",
     "displayName": "Rejection",
-    "name": "Rejection",
-    "notes": "Fear of being pushed away, braided with Shinji's reflexive 'I mustn't run away.' The hedgehog's dilemma seen from the inside.",
-    "identity": {
-      "shortcode": "rejection",
-      "kind": "CONCEPTS",
-      "displayName": "Rejection",
-      "aliases": [
-        "Rejection"
-      ],
-      "notes": "The fear and the act --- Shinji's reflexive 'I mustn't run away' braided with the dread of being pushed away."
-    }
+    "evageeks": "https://wiki.evageeks.org/Rei_Ayanami"
   }
 }

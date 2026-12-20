@@ -4,8 +4,7 @@
     "source": "angel_10_sahaquiel",
     "target": "angel_11_iruel",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #10 (Sahaquiel) -> Angel #11 (Iruel)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,11 @@
     "target": "loc_geofront",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "sahaquiel",
-        "geofront"
-      ],
-      "notes": "The orbital Tenth Angel drops itself toward the Geofront, refining its aim to penetrate it and recover Adam.",
       "revealedAt": {
         "kind": "ep",
         "episode": 12
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Sahaquiel --- 'its ultimate goal is to finally descend with its entire mass in order penetrate the Geofront and recover Adam'"
+      "evageeks": "https://wiki.evageeks.org/Sahaquiel"
     }
   },
   {
@@ -32,16 +26,11 @@
     "target": "loc_tokyo3",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "sahaquiel",
-        "tokyo3"
-      ],
-      "notes": "The orbital Tenth Angel drops its whole mass onto Tokyo-3, aiming to crush the Geofront and the Adam below it (Ep. 12).",
       "revealedAt": {
         "kind": "ep",
         "episode": 12
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Sahaquiel --- the Tenth Angel descends on Tokyo-3 to penetrate the Geofront (Ep. 12)"
+      "evageeks": "https://wiki.evageeks.org/Sahaquiel"
     }
   }
 ]

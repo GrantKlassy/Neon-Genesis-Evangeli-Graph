@@ -4,12 +4,7 @@
     "source": "char_shinji",
     "target": "family_ikari",
     "attributes": {
-      "kind": "member_of_family",
-      "shortcodes": [
-        "shinji",
-        "ikari"
-      ],
-      "notes": "Shinji Ikari --- Third Child, Gendo and Yui's son."
+      "kind": "member_of"
     }
   },
   {
@@ -17,12 +12,7 @@
     "source": "char_shinji",
     "target": "eva_unit01",
     "attributes": {
-      "kind": "pilots",
-      "shortcodes": [
-        "shinji",
-        "unit01"
-      ],
-      "notes": "Shinji pilots Unit-01 (Ep. 1)."
+      "kind": "pilots"
     }
   },
   {
@@ -30,17 +20,12 @@
     "source": "char_shinji",
     "target": "char_asuka",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "shinji",
-        "asuka"
-      ],
-      "notes": "The central teen dynamic --- co-pilots, flatmates, rivals, the Ep. 15 kiss 'to kill time.' Every approach toward each other ends in retreat.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 8
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Asuka_Langley_Soryu --- Asuka arrives in Ep. 8 and is folded into Shinji's life from there"
+      "evageeks": "https://wiki.evageeks.org/Asuka_Langley_Soryu"
     }
   },
   {
@@ -48,17 +33,12 @@
     "source": "char_shinji",
     "target": "char_kaworu",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "shinji",
-        "kaworu"
-      ],
-      "notes": "The Fifth Child befriends Shinji in a single episode --- shares a bath, says 'suki da,' and is the first person to tell Shinji he is worthy of love, before asking to be killed.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 24
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- Kaworu tells Shinji he is 'favorable' (suki) in Ep. 24"
+      "evageeks": "https://wiki.evageeks.org/Kaworu_Nagisa"
     }
   },
   {
@@ -66,12 +46,7 @@
     "source": "char_shinji",
     "target": "char_rei",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "shinji",
-        "rei"
-      ],
-      "notes": "Shinji and the First Child. He carries the broken-and-bandaged Rei off her gurney, refuses to let her be the spare, and slowly thaws her affect --- the bond that teaches him people are reachable."
+      "kind": "related_to"
     }
   },
   {
@@ -79,17 +54,12 @@
     "source": "char_shinji",
     "target": "char_toji",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "shinji",
-        "toji"
-      ],
-      "notes": "Classmate turned friend. Toji swings a punch at Shinji over his hospitalized sister, then asks Shinji to hit him back after the Shamshel sortie --- and later pilots the doomed Unit-03.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 3
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Toji_Suzuhara --- 'Toji Suzuhara is Shinji Ikari's classmate and later friend'; the punch lands in Ep. 3"
+      "evageeks": "https://wiki.evageeks.org/Toji_Suzuhara"
     }
   }
 ]

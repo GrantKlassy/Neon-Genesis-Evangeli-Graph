@@ -3,13 +3,16 @@
   "attributes": {
     "kind": "character",
     "displayName": "Ryoji Kaji",
-    "role": "NERV special inspector",
-    "notes": "NERV special inspector and Misato's college ex. Escorts Asuka and Unit-02 from Germany on the Pacific fleet in Ep. 8. Carries himself like a man running three jobs and only admitting to one. Tends watermelons in his off hours --- a hobby for someone who wants something that grows back.",
+    "aliases": [
+      "Kaji",
+      "Kaji Ryoji"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Ryoji_Kaji",
     "revealedAt": {
       "kind": "ep",
       "episode": 8
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Ryoji_Kaji --- 'Kaji's first appearance in the series is in episode 8' (with Asuka on the Pacific fleet)",
+    "role": "NERV special inspector",
     "tags": [
       {
         "id": "dies-by-end-of-series",
@@ -17,18 +20,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "kaji",
-      "kind": "CHARACTERS",
-      "displayName": "Ryoji Kaji",
-      "aliases": [
-        "Kaji",
-        "Ryoji Kaji",
-        "Kaji Ryoji"
-      ],
-      "notes": "Special inspector and triple agent. Misato's ex, Asuka's guardian on the Pacific fleet, intelligence asset for SEELE / NERV / the Japanese government. Tends watermelons in his off hours.",
-      "evageeksSlug": "Ryoji_Kaji"
-    }
+    ]
   }
 }

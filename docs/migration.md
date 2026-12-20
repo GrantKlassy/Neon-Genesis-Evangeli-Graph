@@ -1,6 +1,32 @@
-# From schema v1 to Graphology v2
+# Graph migrations
 
-## Source inventory
+## Version 2 to 3
+
+The [v2 source](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/tree/fc970b53796d10c4a1b5ba2dbb20e13284894fbf) remains in Git. Version 3 retains all 90 node IDs and all 292 edge IDs, endpoint pairs and directions (279 directed, 13 mutual). It keeps all 61 node and 209 edge reveal gates, the character tags, unit and Angel numbers, and Magi personalities.
+
+### Reading v3
+
+- Read `attributes.displayName` for the label and `attributes.evageeks` for the full article URL. Nodes now have one name and optional aliases. Surname spellings and distinct shortcodes are searchable alongside roles. Search treats `Unit-01`, `Unit 01` and `unit01` alike.
+- The nested `identity` and `surname` objects, duplicate `name`, notes, tag descriptions and endpoint shortcode pairs are gone. Character roles are shorter. The Angel introduction strings repeated reveal timing, with episode 1 implicit for Sachiel.
+- Every node links to EvaGeeks. Some link to a related page, such as [Episode 06](https://wiki.evageeks.org/Episode_06) for Operation Yashima. Node links favor the subject's article over an episode citation. Edges keep the URL from `revealedAtSource` when available. The [migration](../migrations/verify-v2.ts) lists replacements for missing pages. Prose and inherited-source explanations are omitted.
+- Use `attributes.kind` to filter records. Old IDs stay valid, including IDs with an earlier kind in the middle. The new types deliberately group some distinctions that were separate in v2.
+
+| v2 kinds | v3 kind | Records after grouping |
+| --- | --- | ---: |
+| `audience`, `event`, `concept` | `concept` | 25 |
+| `member_of_family`, `member_of_org` | `member_of` | 23 |
+| `eva_peer`, `magi_link` | `peer` | 13 |
+| `angel_encounter`, `angel_lore`, `concept_link`, `equipment_link`, `event_context`, `institutional_link`, `motif`, `relationship`, `scenario` | `related_to` | 101 |
+
+Other kinds retain their names. The [ontology](ontology.md) describes all 8 node kinds and 15 edge kinds.
+
+### Verify the release
+
+Run `npm run verify:migration` from a clone containing commit `fc970b5`. The audit loads the v2 snapshot from Git, checks the original v1 and v2 fingerprints, applies the v3 changes and compares the complete result with the current graph. It does not rewrite files. Future data edits can intentionally diverge from this release. For routine validation use `npm run check`.
+
+## Historical migration from schema v1 to Graphology v2
+
+### Source inventory
 
 The starting revision [d7a5029](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/tree/d7a5029a0225d298d7e02ae3ef66b271658aefa5) contained only the 0BSD license, `graph.json` and `graph.schema.json`. The working tree was clean. The JSON document passed its draft 2020-12 schema. A checksum-verified archive was made outside the checkout before edits. The original files remain recoverable from Git.
 
@@ -14,7 +40,7 @@ Version 1 held an object keyed by stable node IDs, a flat array of unkeyed `from
 
 The previous website and dependencies had already been removed. The parent revision [683b83e](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/tree/683b83e9890be202dc87ebc077d41377a1ff0aac) supplied context. In particular, `src/graph/evangelion.ts` explained generated links, `src/graph/types.ts` and `src/graph/index.ts` explained endpoint, family and spoiler rules, and `src/genesis/` and the old unit tests clarified shortcode and tag semantics. Running that generator in isolation and comparing every field confirmed the v1 file already included its complete node and edge tables, all 94 identity entries, both tag definitions and graph metadata. No application code, layouts or dependency manifests were restored. The original license is unchanged.
 
-## Mapping and counts
+### Mapping and counts
 
 **90 nodes became 90 serialized nodes.** Each former object key became the exact Graphology `key`. The record became `attributes`. No entity was merged, added or dropped. The ten node kinds and their counts are unchanged.
 
@@ -62,22 +88,22 @@ The 105 edges called `generic` were reviewed by endpoint and note. Each was clas
 
 Of the 292 edges, 279 preserve the exact authored direction. All three Magi links were explicitly reciprocal in their notes. The old generator also described the ten blank-note Eva pairs as an unordered roster excluding Mass Production. These 13 use native `undirected: true`. Only Melchior–Balthasar needed its storage order reversed, putting `magi_balthasar` first. No inverse edges were added. Narrative order for `relationship`, `identity_reveal` and other associations remains meaningful for provenance even where the real-world relation could be mutual. Edge order in the file is no longer significant.
 
-## Information separated from semantic data
+### Information separated from semantic data
 
 The source identities carried ordered color triples, some representing suits or equipment, others purely editorial. Every edge had a positive weight constant per v1 kind. The old implementation identified it as a layout parameter. [v1-annotations.json](../migrations/v1-annotations.json) records all triples by shortcode (primary, then both secondary values) and all 14 weights by original kind. This historical source material allows exact reconstruction without requiring any current or future entity to carry presentation fields. It contains no node descriptions or adjacency. Only the migration audit reads it. Descriptive color references in original prose remain verbatim.
 
 The graph ID, title, source and tag definitions moved into graph attributes. The old schema pointer was replaced by Zod and the explicit version was advanced to 2. The two original root JSON files were removed after reconciliation.
 
-## Interpretive limits
+### Interpretive limits
 
 - The Lance node and the Unit-00 edges name Rei as the thrower. The Lance identity note names Asuka. Both accounts survive verbatim. The Tabris and Kaworu notes also differ on who requested the killing.
 - Both Matsushiro and NERV-2 are called the Second Branch in the source. They retain distinct IDs and locations. Third Impact remains a concept even though First and Second Impact are events.
 - `caused` includes Antarctica as context for Second Impact. `identity_reveal` includes relationships such as Toji and Bardiel mediated by an Eva. These labels carry the author's broad meaning. Kaworu's designation as a Child and his temporary control of Unit-02 do not establish a regular pilot assignment.
 - Narrative references in biographies, aliases and citations were preserved as text. The migration did not infer new facts from mentions or adjudicate lore against external sources. The supplied structured topology and the earlier generator agree on the structural pairs.
 
-## Reconciliation
+### Reconciliation
 
-The build was compared with the original object one record at a time, including nested attributes, order within arrays, source strings, all edge directions and the one documented endpoint swap. No source fields were left unmatched. `npm run verify:migration` repeats the exact-release check without access to Git history. It reconstructs v1, sorts object keys and sorts the original edge list by `(from, kind, to)`. Its digest must equal the independently recorded pre-migration digest. A second digest checks every migrated edge key, endpoint, v2 classification and direction. Reordering records or inserting a new fact can never disguise a changed record by preserving totals.
+The build was compared with the original object one record at a time, including nested attributes, order within arrays, source strings, all edge directions and the one documented endpoint swap. No source fields were left unmatched. `node migrations/verify-v1.ts` repeats this check on the pinned v2 snapshot. It reconstructs v1, sorts object keys and sorts the original edge list by `(from, kind, to)`. Its digest must equal the independently recorded pre-migration digest. A second digest checks every migrated edge key, endpoint, v2 classification and direction. Reordering records or inserting a new fact can never disguise a changed record by preserving totals.
 
 This audit compares a specific release. Intentional later changes to the dataset will diverge from that snapshot. Routine CI uses structural checks and targeted [migration regressions](../tests/migration.test.ts) so that the graph can grow. Keep the historical fingerprints immutable.
 

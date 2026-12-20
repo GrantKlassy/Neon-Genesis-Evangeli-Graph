@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Gaghiel",
-    "name": "Gaghiel",
-    "number": 6,
-    "introducedEpisode": "Ep. 8",
-    "notes": "Underwater angel. The Pacific fleet engagement with Unit-02.",
+    "evageeks": "https://wiki.evageeks.org/Gaghiel",
     "revealedAt": {
       "kind": "ep",
       "episode": 8
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Gaghiel --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "gaghiel",
-      "kind": "ANGELS",
-      "displayName": "Gaghiel (6th Angel)",
-      "aliases": [
-        "Gaghiel"
-      ],
-      "notes": "Underwater angel. The Pacific fleet engagement with Unit-02.",
-      "evageeksSlug": "Gaghiel"
-    }
+    "number": 6
   }
 }

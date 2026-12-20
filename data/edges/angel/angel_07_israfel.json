@@ -4,8 +4,7 @@
     "source": "angel_07_israfel",
     "target": "angel_08_sandalphon",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #7 (Israfel) -> Angel #8 (Sandalphon)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,11 @@
     "target": "loc_tokyo3",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "israfel",
-        "tokyo3"
-      ],
-      "notes": "Israfel splits into two and levels swathes of Tokyo-3 before the synchronized-dance counterattack (Ep. 9).",
       "revealedAt": {
         "kind": "ep",
         "episode": 9
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Israfel --- the Seventh Angel attacks Tokyo-3 in Ep. 9"
+      "evageeks": "https://wiki.evageeks.org/Israfel"
     }
   }
 ]

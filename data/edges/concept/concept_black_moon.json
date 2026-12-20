@@ -4,16 +4,11 @@
     "source": "concept_black_moon",
     "target": "angel_02_lilith",
     "attributes": {
-      "kind": "angel_lore",
-      "shortcodes": [
-        "blackMoon",
-        "lilith"
-      ],
-      "notes": "Lilith arrived inside the Black Moon buried under Tokyo-3 --- the Geofront is the egg's hollow upper shell.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Black_Moon --- the Black Moon is Lilith's vessel beneath the Geofront"
+      "evageeks": "https://wiki.evageeks.org/Black_Moon"
     }
   },
   {
@@ -22,15 +17,9 @@
     "target": "loc_geofront",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "blackMoon",
-        "geofront"
-      ],
-      "notes": "The Geofront is the Black Moon's hollow upper shell.",
       "revealedAt": {
         "kind": "eoe"
-      },
-      "revealedAtSource": "Inherits Black Moon's EoE gate"
+      }
     }
   }
 ]

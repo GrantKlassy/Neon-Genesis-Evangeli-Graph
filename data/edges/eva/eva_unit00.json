@@ -5,16 +5,11 @@
     "target": "angel_10_sahaquiel",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit00",
-        "sahaquiel"
-      ],
-      "notes": "Unit-00 (Rei) exposes Sahaquiel's core with a prog knife through the AT field (Ep. 12).",
       "revealedAt": {
         "kind": "ep",
         "episode": 12
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Sahaquiel"
+      "evageeks": "https://wiki.evageeks.org/Sahaquiel"
     }
   },
   {
@@ -23,16 +18,11 @@
     "target": "angel_15_arael",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit00",
-        "arael"
-      ],
-      "notes": "Rei retrieves the Lance from Terminal Dogma and Unit-00 hurls it into the bird-of-light Fifteenth Angel (Ep. 22).",
       "revealedAt": {
         "kind": "ep",
         "episode": 22
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Arael"
+      "evageeks": "https://wiki.evageeks.org/Arael"
     }
   },
   {
@@ -41,16 +31,11 @@
     "target": "angel_16_armisael",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit00",
-        "armisael"
-      ],
-      "notes": "Rei self-destructs Unit-00 to take the helix Sixteenth Angel with her (Ep. 23).",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Armisael"
+      "evageeks": "https://wiki.evageeks.org/Armisael"
     }
   },
   {
@@ -58,17 +43,12 @@
     "source": "eva_unit00",
     "target": "concept_lance_of_longinus",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "unit00",
-        "lanceOfLonginus"
-      ],
-      "notes": "Rei (Unit-00) retrieves the Lance from Terminal Dogma and hurls it into Arael.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 22
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Arael --- 'Eva-00 [...] hurled the Spear of Longinus into the sky [...] pierced Arael's A.T. Field and destroyed the Angel'"
+      "evageeks": "https://wiki.evageeks.org/Arael"
     }
   },
   {
@@ -77,8 +57,7 @@
     "target": "eva_unit01",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -87,8 +66,7 @@
     "target": "eva_unit02",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -97,8 +75,7 @@
     "target": "eva_unit03",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -107,8 +84,7 @@
     "target": "eva_unit04",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -117,15 +93,10 @@
     "target": "angel_01_adam",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "unit00",
-        "adam"
-      ],
-      "notes": "unit00 is cloned from Adam --- the canonical EVA-biology cleavage (Unit-01 is the lone Lilith exception).",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-01 --- 'Eva-01 has the same characteristics as an Adam-based (i.e., any other) Evangelion' (every non-01 EVA is Adam-cloned)"
+      "evageeks": "https://wiki.evageeks.org/Evangelion_Unit-01"
     }
   },
   {
@@ -133,12 +104,7 @@
     "source": "eva_unit00",
     "target": "loc_nerv_hq",
     "attributes": {
-      "kind": "located_in",
-      "shortcodes": [
-        "unit00",
-        "nervHq"
-      ],
-      "notes": "Unit-00 is housed in the NERV HQ cages."
+      "kind": "located_in"
     }
   }
 ]

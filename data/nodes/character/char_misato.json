@@ -3,8 +3,14 @@
   "attributes": {
     "kind": "character",
     "displayName": "Misato Katsuragi",
+    "aliases": [
+      "Misato",
+      "Katsuragi Misato",
+      "Major Katsuragi",
+      "Katsuragi"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Misato_Katsuragi",
     "role": "NERV Operations Director",
-    "notes": "NERV Captain (later Major) and Operations Director. The voice on the comms during every angel battle --- the calm one, by training, while the city above her is being torn apart. Picks Shinji up the day he arrives in Tokyo-3 and takes him in. Drinks Yebisu like water; the apartment is too quiet otherwise.",
     "tags": [
       {
         "id": "dies-by-end-of-series",
@@ -12,28 +18,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "misato",
-      "kind": "CHARACTERS",
-      "displayName": "Misato Katsuragi",
-      "aliases": [
-        "Misato",
-        "Misato Katsuragi",
-        "Katsuragi Misato",
-        "Major Katsuragi"
-      ],
-      "notes": "NERV operations director. Purple hair, NERV jacket with red half-cross.",
-      "evageeksSlug": "Misato_Katsuragi"
-    },
-    "surname": {
-      "shortcode": "katsuragi",
-      "kind": "CHARACTERS",
-      "displayName": "Katsuragi (family)",
-      "aliases": [
-        "Katsuragi"
-      ],
-      "notes": "The Katsuragi family. Misato's surname."
-    }
+    ]
   }
 }

@@ -4,8 +4,7 @@
     "source": "angel_03_sachiel",
     "target": "angel_04_shamshel",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #3 (Sachiel) -> Angel #4 (Shamshel)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -13,12 +12,7 @@
     "source": "angel_03_sachiel",
     "target": "loc_tokyo3",
     "attributes": {
-      "kind": "attacked",
-      "shortcodes": [
-        "sachiel",
-        "tokyo3"
-      ],
-      "notes": "The Third Angel walks out of the bay into Tokyo-3 in the Ep. 1 cold open --- the first Angel attack of the series."
+      "kind": "attacked"
     }
   },
   {
@@ -27,16 +21,11 @@
     "target": "concept_berserk",
     "attributes": {
       "kind": "caused",
-      "shortcodes": [
-        "sachiel",
-        "berserk"
-      ],
-      "notes": "Sachiel's assault triggers Unit-01's first berserk awakening (Ep. 2).",
       "revealedAt": {
         "kind": "ep",
         "episode": 2
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Berserk --- Unit-01 'goes out of control during its first sortie, against Sachiel' (Ep. 2)"
+      "evageeks": "https://wiki.evageeks.org/Berserk"
     }
   }
 ]

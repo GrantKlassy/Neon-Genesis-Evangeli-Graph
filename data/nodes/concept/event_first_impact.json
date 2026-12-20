@@ -1,0 +1,15 @@
+{
+  "key": "event_first_impact",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "First Impact",
+    "aliases": [
+      "Giant Impact"
+    ],
+    "evageeks": "https://wiki.evageeks.org/First_Impact",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 21
+    }
+  }
+}

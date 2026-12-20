@@ -4,8 +4,7 @@
     "source": "angel_05_ramiel",
     "target": "angel_06_gaghiel",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #5 (Ramiel) -> Angel #6 (Gaghiel)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,11 @@
     "target": "loc_nerv_hq",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "ramiel",
-        "nervHq"
-      ],
-      "notes": "Ramiel drills through Tokyo-3's armor plating to reach NERV HQ in the Geofront below.",
       "revealedAt": {
         "kind": "ep",
         "episode": 5
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Ramiel --- 'a large drill-appendage to begin drilling through the armor plating of Tokyo-3 to reach Nerv HQ below in the GeoFront'"
+      "evageeks": "https://wiki.evageeks.org/Ramiel"
     }
   },
   {
@@ -32,16 +26,11 @@
     "target": "loc_tokyo3",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "ramiel",
-        "tokyo3"
-      ],
-      "notes": "Ramiel positions itself over Tokyo-3 and fires on anything that moves while it drills toward the Geofront (Ep. 5).",
       "revealedAt": {
         "kind": "ep",
         "episode": 5
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Ramiel --- the Fifth Angel besieges Tokyo-3 in Ep. 5"
+      "evageeks": "https://wiki.evageeks.org/Ramiel"
     }
   },
   {
@@ -50,16 +39,10 @@
     "target": "event_operation_yashima",
     "attributes": {
       "kind": "caused",
-      "shortcodes": [
-        "ramiel",
-        "operationYashima"
-      ],
-      "notes": "Ramiel's positron-beam siege forced Operation Yashima.",
       "revealedAt": {
         "kind": "ep",
         "episode": 6
-      },
-      "revealedAtSource": "Inherits Ramiel + Operation Yashima Ep. 5/6 gates"
+      }
     }
   }
 ]

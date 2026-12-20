@@ -3,22 +3,10 @@
   "attributes": {
     "kind": "concept",
     "displayName": "White Moon",
-    "name": "White Moon",
-    "notes": "Antarctic counterpart to the Black Moon. Adam's vessel; the Katsuragi Expedition cracked it open and triggered Second Impact.",
+    "evageeks": "https://wiki.evageeks.org/White_Moon",
     "revealedAt": {
       "kind": "ep",
       "episode": 21
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Antarctica + Katsuragi Expedition flashback; White Moon imagery lands here",
-    "identity": {
-      "shortcode": "whiteMoon",
-      "kind": "CONCEPTS",
-      "displayName": "White Moon",
-      "aliases": [
-        "White Moon"
-      ],
-      "notes": "The Antarctic counterpart to the Black Moon. Adam's vessel; the Katsuragi Expedition cracked it open and triggered Second Impact.",
-      "evageeksSlug": "White_Moon"
     }
   }
 }

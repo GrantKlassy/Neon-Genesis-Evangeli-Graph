@@ -4,17 +4,11 @@
     "source": "org_gehirn",
     "target": "org_nerv",
     "attributes": {
-      "kind": "institutional_link",
-      "shortcodes": [
-        "gehirn",
-        "nerv"
-      ],
-      "notes": "GEHIRN was the body that became NERV.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
-      },
-      "revealedAtSource": "Inherits GEHIRN's Ep. 21 gate"
+      }
     }
   },
   {
@@ -23,16 +17,10 @@
     "target": "loc_nerv_hq",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "gehirn",
-        "nervHq"
-      ],
-      "notes": "GEHIRN occupied the same building before the rebrand to NERV.",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
-      },
-      "revealedAtSource": "Inherits GEHIRN's Ep. 21 gate; same physical site as NERV HQ"
+      }
     }
   }
 ]

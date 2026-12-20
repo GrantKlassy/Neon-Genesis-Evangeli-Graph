@@ -5,8 +5,7 @@
     "target": "eva_unit04",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -15,15 +14,10 @@
     "target": "angel_01_adam",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "unit03",
-        "adam"
-      ],
-      "notes": "unit03 is cloned from Adam --- the canonical EVA-biology cleavage (Unit-01 is the lone Lilith exception).",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-01 --- 'Eva-01 has the same characteristics as an Adam-based (i.e., any other) Evangelion' (every non-01 EVA is Adam-cloned)"
+      "evageeks": "https://wiki.evageeks.org/Evangelion_Unit-01"
     }
   },
   {
@@ -32,16 +26,10 @@
     "target": "loc_matsushiro",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "unit03",
-        "matsushiro"
-      ],
-      "notes": "Unit-03 was activated inside the Matsushiro test cage (Ep. 18).",
       "revealedAt": {
         "kind": "ep",
         "episode": 18
-      },
-      "revealedAtSource": "Inherits Unit-03's Ep. 17 + Matsushiro's Ep. 18 gates"
+      }
     }
   }
 ]

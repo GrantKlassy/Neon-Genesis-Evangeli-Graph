@@ -1,0 +1,52 @@
+[
+  {
+    "key": "event_operation_yashima--event_context--char_rei",
+    "source": "event_operation_yashima",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 6
+      },
+      "evageeks": "https://wiki.evageeks.org/Episode_06"
+    }
+  },
+  {
+    "key": "event_operation_yashima--event_context--char_shinji",
+    "source": "event_operation_yashima",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 6
+      },
+      "evageeks": "https://wiki.evageeks.org/Episode_06"
+    }
+  },
+  {
+    "key": "event_operation_yashima--event_context--eva_unit00",
+    "source": "event_operation_yashima",
+    "target": "eva_unit00",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 6
+      }
+    }
+  },
+  {
+    "key": "event_operation_yashima--event_context--eva_unit01",
+    "source": "event_operation_yashima",
+    "target": "eva_unit01",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 6
+      }
+    }
+  }
+]

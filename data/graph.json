@@ -5,20 +5,18 @@
     "allowSelfLoops": true
   },
   "attributes": {
-    "schemaVersion": 2,
+    "schemaVersion": 3,
     "id": "evangelion",
-    "title": "Neon Genesis Evangelion --- canon graph",
+    "title": "Neon Genesis Evangelion",
     "source": "Neon Genesis Evangelion (TV, 1995) + End of Evangelion",
     "tagDefinitions": {
       "child": {
         "id": "child",
-        "displayName": "Child",
-        "description": "One of the designated Children / Eva pilots. Per-instance gates: Shinji/Rei open from Ep 1, Asuka from Ep 8, Toji from Ep 17 (Fourth-Child reveal), Kaworu from Ep 24 (Fifth-Child reveal)."
+        "displayName": "Child"
       },
       "dies-by-end-of-series": {
         "id": "dies-by-end-of-series",
         "displayName": "Dies by end of series",
-        "description": "Character is dead by the close of TV Ep 26 + End of Evangelion. Always gated to End of Evangelion --- the fact of the death is itself a finale-level spoiler.",
         "canonicalGate": {
           "kind": "eoe"
         }

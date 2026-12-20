@@ -5,16 +5,11 @@
     "target": "char_asuka",
     "attributes": {
       "kind": "afflicts",
-      "shortcodes": [
-        "rejection",
-        "asuka"
-      ],
-      "notes": "Kyoko mistook a doll for Asuka before her suicide. Asuka's overcompensating bravado is rejection-armor.",
       "revealedAt": {
         "kind": "ep",
         "episode": 22
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Arael --- Arael's Ep. 22 mind-attack pries open Asuka's mother-rejection backstory"
+      "evageeks": "https://wiki.evageeks.org/Arael"
     }
   },
   {
@@ -23,16 +18,11 @@
     "target": "char_rei",
     "attributes": {
       "kind": "afflicts",
-      "shortcodes": [
-        "rejection",
-        "rei"
-      ],
-      "notes": "Rei III walks past Rei II's clothes in the locker --- the replacement is the rejection.",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- Ep. 23 'Rei III' establishes the replacement chain"
+      "evageeks": "https://wiki.evageeks.org/Rei_Ayanami"
     }
   },
   {
@@ -41,16 +31,11 @@
     "target": "char_ritsuko",
     "attributes": {
       "kind": "afflicts",
-      "shortcodes": [
-        "rejection",
-        "ritsuko"
-      ],
-      "notes": "Ritsuko realizes Gendo has used and discarded her --- 'I've been discarded' (Ep. 23, 'Rei III').",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Ritsuko_Akagi --- the 'I've been discarded' confrontation lands in Ep. 23"
+      "evageeks": "https://wiki.evageeks.org/Ritsuko_Akagi"
     }
   },
   {
@@ -58,12 +43,7 @@
     "source": "concept_rejection",
     "target": "char_shinji",
     "attributes": {
-      "kind": "afflicts",
-      "shortcodes": [
-        "rejection",
-        "shinji"
-      ],
-      "notes": "Gendo abandoned Shinji at Yui's death and has rejected him every interaction since. The defining wound."
+      "kind": "afflicts"
     }
   }
 ]

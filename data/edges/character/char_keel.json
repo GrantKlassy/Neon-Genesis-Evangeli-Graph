@@ -4,17 +4,11 @@
     "source": "char_keel",
     "target": "org_seele",
     "attributes": {
-      "kind": "member_of_org",
-      "shortcodes": [
-        "keel",
-        "seele"
-      ],
-      "notes": "Keel Lorenz --- SEELE-01 chairman.",
+      "kind": "member_of",
       "revealedAt": {
         "kind": "ep",
         "episode": 14
-      },
-      "revealedAtSource": "Inherits Keel's Ep. 14 first-appearance gate"
+      }
     }
   },
   {
@@ -22,17 +16,12 @@
     "source": "char_keel",
     "target": "char_gendo",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "keel",
-        "gendo"
-      ],
-      "notes": "Keel chairs the committee Gendo answers to --- SEELE-01 over the NERV Commander, until Gendo stops taking the calls late in the show.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 14
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Keel_Lorenz --- Keel is the SEELE chairman directing Gendo's chain of command (first on screen Ep. 14)"
+      "evageeks": "https://wiki.evageeks.org/Keel_Lorenz"
     }
   },
   {
@@ -40,17 +29,11 @@
     "source": "char_keel",
     "target": "concept_dead_sea_scrolls",
     "attributes": {
-      "kind": "scenario",
-      "shortcodes": [
-        "keel",
-        "deadSeaScrolls"
-      ],
-      "notes": "Keel keeps the only complete copy of the Dead Sea Scrolls.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 14
-      },
-      "revealedAtSource": "Inherits Keel + Dead Sea Scrolls Ep. 14 gates"
+      }
     }
   },
   {
@@ -58,17 +41,12 @@
     "source": "char_keel",
     "target": "concept_human_instrumentality",
     "attributes": {
-      "kind": "scenario",
-      "shortcodes": [
-        "keel",
-        "humanInstrumentality"
-      ],
-      "notes": "Keel runs SEELE's Instrumentality scenario --- the forced evolution of humanity through a controlled Third Impact.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 14
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Human_Instrumentality_Project --- 'Seele's secret goal: the forced evolution of humanity through bringing about Third Impact under their own control'"
+      "evageeks": "https://wiki.evageeks.org/Human_Instrumentality_Project"
     }
   },
   {
@@ -76,17 +54,12 @@
     "source": "char_keel",
     "target": "concept_sound_only",
     "attributes": {
-      "kind": "scenario",
-      "shortcodes": [
-        "keel",
-        "soundOnly"
-      ],
-      "notes": "Keel convenes SEELE through the orange SOUND ONLY monolith --- no face, only a number and a voice.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 14
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Seele --- the committee meets via the SOUND ONLY monoliths, Keel as SEELE-01 (Ep. 14)"
+      "evageeks": "https://wiki.evageeks.org/Seele"
     }
   },
   {
@@ -94,16 +67,11 @@
     "source": "char_keel",
     "target": "concept_third_impact",
     "attributes": {
-      "kind": "scenario",
-      "shortcodes": [
-        "keel",
-        "thirdImpact"
-      ],
-      "notes": "Keel believes humanity is overdue to be reduced to a single soul --- Third Impact is the completion he chairs SEELE to reach.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Keel_Lorenz --- Keel drives the SEELE scenario toward Third Impact / Instrumentality"
+      "evageeks": "https://wiki.evageeks.org/Keel_Lorenz"
     }
   }
 ]

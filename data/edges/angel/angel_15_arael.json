@@ -4,8 +4,7 @@
     "source": "angel_15_arael",
     "target": "angel_16_armisael",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #15 (Arael) -> Angel #16 (Armisael)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,11 @@
     "target": "char_asuka",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "arael",
-        "asuka"
-      ],
-      "notes": "Arael attacks from orbit by piercing Asuka's mind --- the assault that collapses her sync ratio for the rest of the show.",
       "revealedAt": {
         "kind": "ep",
         "episode": 22
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Arael --- the bird-of-light Fifteenth Angel mind-attacks Asuka in Ep. 22"
+      "evageeks": "https://wiki.evageeks.org/Arael"
     }
   }
 ]

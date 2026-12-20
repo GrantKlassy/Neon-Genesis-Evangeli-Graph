@@ -3,23 +3,14 @@
   "attributes": {
     "kind": "concept",
     "displayName": "Watermelons",
-    "name": "Watermelons",
-    "notes": "Kaji's hobby. Triple-agent on three payrolls; on his off days he tends a NERV greenhouse plot of striped melons. A man running three jobs wants something that grows back.",
+    "aliases": [
+      "Watermelon",
+      "Kaji's watermelons"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Ryoji_Kaji",
     "revealedAt": {
       "kind": "ep",
       "episode": 17
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Ryoji_Kaji --- Kaji's NERV greenhouse watermelon plot is established as his off-hours hobby in Ep. 17",
-    "identity": {
-      "shortcode": "watermelons",
-      "kind": "CONCEPTS",
-      "displayName": "Watermelons",
-      "aliases": [
-        "Watermelons",
-        "Watermelon",
-        "Kaji's watermelons"
-      ],
-      "notes": "Kaji's hobby. He is a triple agent running ops for NERV, the Japanese government, and SEELE; on his off days he tends a NERV greenhouse plot of striped melons. A man who runs three jobs wants something that grows back."
     }
   }
 }

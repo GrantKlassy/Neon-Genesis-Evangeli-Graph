@@ -3,19 +3,11 @@
   "attributes": {
     "kind": "character",
     "displayName": "Makoto Hyuga",
-    "role": "Bridge crew (intel / sensors)",
-    "notes": "Lt. Hyuga. Bespectacled bridge analyst. Carries a quiet crush on Misato.",
-    "identity": {
-      "shortcode": "hyuga",
-      "kind": "CHARACTERS",
-      "displayName": "Makoto Hyuga",
-      "aliases": [
-        "Hyuga",
-        "Makoto Hyuga",
-        "Hyuga Makoto"
-      ],
-      "notes": "First Lieutenant. Bridge crew, intel analyst, glasses. Quiet crush on Misato.",
-      "evageeksSlug": "Makoto_Hyuga"
-    }
+    "aliases": [
+      "Hyuga",
+      "Hyuga Makoto"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Makoto_Hyuga",
+    "role": "Bridge crew (intel / sensors)"
   }
 }

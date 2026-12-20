@@ -4,12 +4,7 @@
     "source": "char_maya",
     "target": "loc_central_dogma",
     "attributes": {
-      "kind": "activity_at",
-      "shortcodes": [
-        "maya",
-        "centralDogma"
-      ],
-      "notes": "Maya mans the sync-ratio console on the Central Dogma bridge."
+      "kind": "activity_at"
     }
   },
   {
@@ -17,12 +12,7 @@
     "source": "char_maya",
     "target": "org_nerv",
     "attributes": {
-      "kind": "member_of_org",
-      "shortcodes": [
-        "maya",
-        "nerv"
-      ],
-      "notes": "Maya Ibuki --- NERV bridge crew."
+      "kind": "member_of"
     }
   },
   {
@@ -30,12 +20,7 @@
     "source": "char_maya",
     "target": "char_ritsuko",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "maya",
-        "ritsuko"
-      ],
-      "notes": "Maya adores Ritsuko --- her structural anchor on the bridge."
+      "kind": "related_to"
     }
   }
 ]

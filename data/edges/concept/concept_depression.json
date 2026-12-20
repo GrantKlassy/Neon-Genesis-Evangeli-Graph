@@ -4,12 +4,7 @@
     "source": "concept_depression",
     "target": "char_shinji",
     "attributes": {
-      "kind": "afflicts",
-      "shortcodes": [
-        "depression",
-        "shinji"
-      ],
-      "notes": "The defining carrier. 'I mustn't run away' as a depressive command, Ep. 16 acceptance of being eaten, Ep. 24 bathwater stillness, Ep. 25-26 surrender."
+      "kind": "afflicts"
     }
   }
 ]

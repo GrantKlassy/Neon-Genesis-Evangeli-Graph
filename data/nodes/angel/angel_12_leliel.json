@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Leliel",
-    "name": "Leliel",
-    "number": 12,
-    "introducedEpisode": "Ep. 16",
-    "notes": "Shadow / Dirac sea angel. Swallows Unit-01. The introspective bottle episode.",
+    "evageeks": "https://wiki.evageeks.org/Leliel",
     "revealedAt": {
       "kind": "ep",
       "episode": 16
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Leliel --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "leliel",
-      "kind": "ANGELS",
-      "displayName": "Leliel (12th Angel)",
-      "aliases": [
-        "Leliel"
-      ],
-      "notes": "Shadow / Dirac sea angel. Swallows Unit-01. The introspective bottle episode.",
-      "evageeksSlug": "Leliel"
-    }
+    "number": 12
   }
 }

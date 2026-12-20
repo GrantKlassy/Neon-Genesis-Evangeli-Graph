@@ -4,17 +4,11 @@
     "source": "loc_nerv2",
     "target": "org_nerv",
     "attributes": {
-      "kind": "institutional_link",
-      "shortcodes": [
-        "nerv2",
-        "nerv"
-      ],
-      "notes": "NERV-2 is NERV's Second Branch in the Nevada desert --- lost with Unit-04.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 18
-      },
-      "revealedAtSource": "Inherits NERV-2's Ep. 18 gate"
+      }
     }
   }
 ]

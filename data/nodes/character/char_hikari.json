@@ -3,25 +3,16 @@
   "attributes": {
     "kind": "character",
     "displayName": "Hikari Horaki",
-    "role": "Class representative",
-    "notes": "2-A's class rep. Asuka's best friend. Has an obvious soft spot for Toji.",
+    "aliases": [
+      "Hikari",
+      "Horaki Hikari",
+      "Class Rep"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Hikari_Horaki",
     "revealedAt": {
       "kind": "ep",
       "episode": 3
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Episode_03 --- introduces the three classmates (Kensuke, Toji, Hikari)",
-    "identity": {
-      "shortcode": "hikari",
-      "kind": "CHARACTERS",
-      "displayName": "Hikari Horaki",
-      "aliases": [
-        "Hikari",
-        "Hikari Horaki",
-        "Horaki Hikari",
-        "Class Rep"
-      ],
-      "notes": "Class representative for 2-A. Asuka's best friend, has an obvious soft spot for Toji.",
-      "evageeksSlug": "Hikari_Horaki"
-    }
+    "role": "Class representative"
   }
 }

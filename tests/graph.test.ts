@@ -59,7 +59,7 @@ describe("native Graphology interchange", () => {
     input.nodes[0]!.attributes.displayName = "Changed";
     input.edges.push({
       key: "test_operation", source: "char_shinji", target: "eva_unit01",
-      attributes: { kind: "operates", notes: "Separate action for the test." },
+      attributes: { kind: "operates" },
     });
     const graph = buildGraph(input);
     expect(graph.neighbors("char_shinji")).toEqual(["eva_unit01"]);

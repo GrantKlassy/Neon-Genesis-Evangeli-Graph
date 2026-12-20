@@ -2,20 +2,7 @@
   "key": "loc_tokyo3",
   "attributes": {
     "kind": "location",
-    "displayName": "Tokyo-3 (Location)",
-    "name": "Tokyo-3",
-    "notes": "Fortified replacement city built around the Geofront after Second Impact. Buildings retract underground when the alarm sounds.",
-    "identity": {
-      "shortcode": "tokyo3",
-      "kind": "LOCATIONS",
-      "displayName": "Tokyo-3",
-      "aliases": [
-        "Tokyo-3",
-        "Tokyo 3",
-        "Tokyo3"
-      ],
-      "notes": "The fortified replacement city built around the Geofront after Second Impact. Buildings retract underground when the alarm sounds.",
-      "evageeksSlug": "Tokyo-3"
-    }
+    "displayName": "Tokyo-3",
+    "evageeks": "https://wiki.evageeks.org/Tokyo-3"
   }
 }

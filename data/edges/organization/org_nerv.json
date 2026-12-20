@@ -4,12 +4,7 @@
     "source": "org_nerv",
     "target": "loc_central_dogma",
     "attributes": {
-      "kind": "activity_at",
-      "shortcodes": [
-        "nerv",
-        "centralDogma"
-      ],
-      "notes": "Central Dogma is NERV's command bridge --- the room the entire Angel war is fought from."
+      "kind": "activity_at"
     }
   },
   {
@@ -17,12 +12,7 @@
     "source": "org_nerv",
     "target": "loc_nerv_hq",
     "attributes": {
-      "kind": "located_in",
-      "shortcodes": [
-        "nerv",
-        "nervHq"
-      ],
-      "notes": "NERV's headquarters --- the building the org operates out of."
+      "kind": "located_in"
     }
   },
   {
@@ -30,12 +20,7 @@
     "source": "org_nerv",
     "target": "loc_tokyo3",
     "attributes": {
-      "kind": "located_in",
-      "shortcodes": [
-        "nerv",
-        "tokyo3"
-      ],
-      "notes": "NERV operates the Tokyo-3 fortress city around its HQ."
+      "kind": "located_in"
     }
   }
 ]

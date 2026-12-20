@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Ramiel",
-    "name": "Ramiel",
-    "number": 5,
-    "introducedEpisode": "Ep. 5",
-    "notes": "Giant blue octahedron with a positron beam. The Operation Yashima sniper episode.",
+    "evageeks": "https://wiki.evageeks.org/Ramiel",
     "revealedAt": {
       "kind": "ep",
       "episode": 5
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Ramiel --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "ramiel",
-      "kind": "ANGELS",
-      "displayName": "Ramiel (5th Angel)",
-      "aliases": [
-        "Ramiel"
-      ],
-      "notes": "Giant blue octahedron with a positron beam. The Operation Yashima sniper episode.",
-      "evageeksSlug": "Ramiel"
-    }
+    "number": 5
   }
 }

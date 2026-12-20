@@ -4,17 +4,12 @@
     "source": "angel_02_lilith",
     "target": "concept_lcl",
     "attributes": {
-      "kind": "angel_lore",
-      "shortcodes": [
-        "lilith",
-        "lcl"
-      ],
-      "notes": "LCL is literally Lilith's blood --- the Terminal Dogma 'LCL Plant' is a lake drained from the crucified Second Angel.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/LCL --- 'LCL is, in fact, the blood of the Second Angel, Lilith'"
+      "evageeks": "https://wiki.evageeks.org/LCL"
     }
   },
   {
@@ -22,8 +17,7 @@
     "source": "angel_02_lilith",
     "target": "angel_03_sachiel",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #2 (Lilith) -> Angel #3 (Sachiel)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -32,15 +26,10 @@
     "target": "concept_third_impact",
     "attributes": {
       "kind": "caused",
-      "shortcodes": [
-        "lilith",
-        "thirdImpact"
-      ],
-      "notes": "Lilith is the engine of Third Impact --- Rei's body fuses into a giant white Lilith-Rei to start it.",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- 'Lilith's body merge[s] [...] and transform[s] into a new Lilith [...] initiates Third Impact'"
+      "evageeks": "https://wiki.evageeks.org/Rei_Ayanami"
     }
   },
   {
@@ -49,16 +38,11 @@
     "target": "loc_terminal_dogma",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "lilith",
-        "terminalDogma"
-      ],
-      "notes": "Lilith hangs crucified at the bottom of Terminal Dogma.",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Lilith --- Lilith on the cross at the bottom of Terminal Dogma is the Ep. 23 reveal"
+      "evageeks": "https://wiki.evageeks.org/Lilith"
     }
   }
 ]

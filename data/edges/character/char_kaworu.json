@@ -5,16 +5,11 @@
     "target": "loc_terminal_dogma",
     "attributes": {
       "kind": "activity_at",
-      "shortcodes": [
-        "kaworu",
-        "terminalDogma"
-      ],
-      "notes": "Kaworu walks Unit-02 down to Terminal Dogma believing he will reach Adam --- finds Lilith instead and asks to be killed (Ep. 24).",
       "revealedAt": {
         "kind": "ep",
         "episode": 24
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- Kaworu's Ep. 24 descent to Terminal Dogma"
+      "evageeks": "https://wiki.evageeks.org/Kaworu_Nagisa"
     }
   },
   {
@@ -22,17 +17,12 @@
     "source": "char_kaworu",
     "target": "angel_02_lilith",
     "attributes": {
-      "kind": "angel_encounter",
-      "shortcodes": [
-        "kaworu",
-        "lilith"
-      ],
-      "notes": "Kaworu descends toward Lilith in Terminal Dogma --- realizes mid-descent it is Lilith, not Adam, and asks to be killed (Ep. 24).",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 24
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- Kaworu's Ep. 24 descent to Terminal Dogma to merge with Lilith"
+      "evageeks": "https://wiki.evageeks.org/Kaworu_Nagisa"
     }
   },
   {
@@ -40,16 +30,11 @@
     "source": "char_kaworu",
     "target": "angel_18_lilim",
     "attributes": {
-      "kind": "angel_encounter",
-      "shortcodes": [
-        "kaworu",
-        "lilim"
-      ],
-      "notes": "Tabris, wearing Kaworu's face, is the one who names humanity 'Lilim' --- the line the show flinches at (Ep. 24).",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Lilim --- Kaworu / Tabris coins the term 'Lilim' for humanity in Ep. 24"
+      "evageeks": "https://wiki.evageeks.org/Lilim"
     }
   },
   {
@@ -57,16 +42,11 @@
     "source": "char_kaworu",
     "target": "eva_mass_production",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "kaworu",
-        "massProduction"
-      ],
-      "notes": "Mass Production runs on dummy systems generated from Kaworu's thought patterns --- the Fifth Child's pattern, multiplied nine times.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/MP_Eva --- 'dummy systems generated from Kaworu Nagisa's thought patterns'"
+      "evageeks": "https://wiki.evageeks.org/MP_Eva"
     }
   },
   {
@@ -75,15 +55,10 @@
     "target": "angel_01_adam",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "kaworu",
-        "adam"
-      ],
-      "notes": "Kaworu's body carries Adam's salvaged soul --- in effect, Adam reborn.",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- 'Kaworu's body is a vessel for the salvaged soul of Adam itself'; the Adam-vessel layer is the EoE-level read"
+      "evageeks": "https://wiki.evageeks.org/Kaworu_Nagisa"
     }
   },
   {
@@ -92,16 +67,11 @@
     "target": "angel_17_tabris",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "kaworu",
-        "tabris"
-      ],
-      "notes": "Kaworu IS the Seventeenth Angel, Tabris (Ep. 24).",
       "revealedAt": {
         "kind": "ep",
         "episode": 24
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Tabris --- Kaworu = Tabris reveal lands in Ep. 24 ('The Final Messenger')"
+      "evageeks": "https://wiki.evageeks.org/Tabris"
     }
   },
   {
@@ -109,17 +79,12 @@
     "source": "char_kaworu",
     "target": "org_seele",
     "attributes": {
-      "kind": "member_of_org",
-      "shortcodes": [
-        "kaworu",
-        "seele"
-      ],
-      "notes": "Kaworu is SEELE's final messenger --- dispatched to NERV as the Fifth Child.",
+      "kind": "member_of",
       "revealedAt": {
         "kind": "ep",
         "episode": 24
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- 'Seele dispatches Kaworu to NERV' as the Fifth Child / final messenger (Ep. 24)"
+      "evageeks": "https://wiki.evageeks.org/Kaworu_Nagisa"
     }
   },
   {
@@ -128,16 +93,11 @@
     "target": "eva_unit02",
     "attributes": {
       "kind": "operates",
-      "shortcodes": [
-        "kaworu",
-        "unit02"
-      ],
-      "notes": "Kaworu takes manual control of Unit-02 and walks it down toward Terminal Dogma --- the unit barely resists him.",
       "revealedAt": {
         "kind": "ep",
         "episode": 24
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- during his Terminal Dogma descent 'Kaworu is manipulating Eva-02'"
+      "evageeks": "https://wiki.evageeks.org/Kaworu_Nagisa"
     }
   }
 ]

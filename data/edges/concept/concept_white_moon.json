@@ -5,16 +5,10 @@
     "target": "loc_antarctica",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "whiteMoon",
-        "antarctica"
-      ],
-      "notes": "The White Moon sits buried under Antarctica.",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
-      },
-      "revealedAtSource": "Inherits White Moon and Antarctica's Ep. 21 gates"
+      }
     }
   }
 ]

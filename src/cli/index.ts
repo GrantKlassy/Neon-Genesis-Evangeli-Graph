@@ -12,7 +12,7 @@ const help = `npm run graph -- <command> [argument] [--json]
   incoming <id>               Inbound edges, including mutual links
   outgoing <id>               Outbound edges, including mutual links
   schema <kind|header|graph>  JSON Schema for one record or document
-  search <query> [--limit N]  Names, aliases, IDs and notes (default 20)`;
+  search <query> [--limit N]  Names, aliases, IDs, kinds, roles and node links (default 20)`;
 
 function run() {
   const { positionals, values } = parseArgs({

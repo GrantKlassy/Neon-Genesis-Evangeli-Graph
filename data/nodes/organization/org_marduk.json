@@ -3,23 +3,13 @@
   "attributes": {
     "kind": "organization",
     "displayName": "Marduk Institute",
-    "name": "Marduk Institute",
-    "notes": "The committee that 'selects' the Children for the EVA program.",
+    "aliases": [
+      "Marduk"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Marduk_Institute",
     "revealedAt": {
       "kind": "ep",
       "episode": 4
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Episode_04 --- Gendo first references the Marduk Institute",
-    "identity": {
-      "shortcode": "marduk",
-      "kind": "ORGANIZATIONS",
-      "displayName": "Marduk Institute",
-      "aliases": [
-        "Marduk Institute",
-        "Marduk"
-      ],
-      "notes": "The committee that 'selects' the Children for the EVA program.",
-      "evageeksSlug": "Marduk_Institute"
     }
   }
 }

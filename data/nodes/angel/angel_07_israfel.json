@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Israfel",
-    "name": "Israfel",
-    "number": 7,
-    "introducedEpisode": "Ep. 9",
-    "notes": "Splits into two. Defeated by Shinji and Asuka in the choreographed dance.",
+    "evageeks": "https://wiki.evageeks.org/Israfel",
     "revealedAt": {
       "kind": "ep",
       "episode": 9
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Israfel --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "israfel",
-      "kind": "ANGELS",
-      "displayName": "Israfel (7th Angel)",
-      "aliases": [
-        "Israfel"
-      ],
-      "notes": "Splits into two. Defeated by Shinji and Asuka in the choreographed dance.",
-      "evageeksSlug": "Israfel"
-    }
+    "number": 7
   }
 }

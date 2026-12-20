@@ -15,11 +15,7 @@ export function checkRelationship(
   at: Origin,
   diagnostics: Diagnostics,
 ): void {
-  const { kind, shortcodes, revealedAt } = edge.attributes;
-  const codes = [from.identity.shortcode, to.identity.shortcode];
-  if (shortcodes && shortcodes.some((code, i) => code !== codes[i])) {
-    diagnostics.error(at, ".attributes.shortcodes", `Expected source then target identity codes ${JSON.stringify(codes)}`, shortcodes);
-  }
+  const { kind, revealedAt } = edge.attributes;
   // An omitted gate inherits both endpoints. Only explicit gates can contradict them.
   const latest = rank(from.revealedAt) > rank(to.revealedAt) ? from.revealedAt : to.revealedAt;
   if (revealedAt && rank(revealedAt) < rank(latest)) {
@@ -28,7 +24,7 @@ export function checkRelationship(
   if (kind === "angel_sequence" && from.kind === "angel" && to.kind === "angel" && to.number !== from.number + 1) {
     diagnostics.error(at, ".target", `Expected the next Angel, number ${from.number + 1}`, { target: edge.target, number: to.number });
   }
-  if (kind === "eva_peer" && from.kind === "eva" && to.kind === "eva" && (from.number === 99 || to.number === 99)) {
+  if (kind === "peer" && from.kind === "eva" && to.kind === "eva" && (from.number === 99 || to.number === 99)) {
     diagnostics.error(at, from.number === 99 ? ".source" : ".target", "Expected an individual unit in the Eva roster", 99);
   }
   if (kind === "pilots" && edge.source === "char_kaworu") {

@@ -26,7 +26,7 @@ it("returns machine-readable stats, types and generated schema references", () =
   });
   expect(query("types")).toMatchObject({
     nodes: expect.arrayContaining([expect.objectContaining({ kind: "eva" })]),
-    edges: expect.arrayContaining([expect.objectContaining({ kind: "magi_link", undirected: true })]),
+    edges: expect.arrayContaining([expect.objectContaining({ kind: "peer", undirected: true })]),
   });
   expect(query("schema", "pilots")).toEqual(schemaFor("pilots"));
 });
@@ -39,12 +39,20 @@ it("returns individual records and traverses native incoming and outgoing edges"
   expect(query("incoming", "eva_unit01")).toContainEqual(expect.objectContaining({ key, undirected: false }));
   expect(query("outgoing", "eva_unit01")).not.toContainEqual(expect.objectContaining({ key }));
   for (const direction of ["incoming", "outgoing"]) {
-    expect(query(direction, "magi_casper")).toContainEqual(expect.objectContaining({ kind: "magi_link", undirected: true }));
+    expect(query(direction, "magi_casper")).toContainEqual(expect.objectContaining({ kind: "peer", undirected: true }));
   }
 });
 
 it("ranks exact alias matches, supports surname aliases and caps results", () => {
   expect(query("search", "THIRD CHILD", "--limit", "1")).toMatchObject({ matches: [{ key: "char_shinji" }] });
+  expect(query("search", "unit00", "--limit", "1")).toMatchObject({ matches: [{ key: "eva_unit00" }] });
+  expect(query("search", "S2 engine", "--limit", "1")).toMatchObject({ matches: [{ key: "concept_s2_engine" }] });
+  expect(query("search", "Shinji Ikari", "--limit", "1")).toMatchObject({ matches: [{ key: "char_shinji" }] });
+  expect(query("search", "https://wiki.evageeks.org/Shinji_Ikari")).toMatchObject({
+    matches: expect.arrayContaining([
+      expect.objectContaining({ key: "char_shinji" }), expect.objectContaining({ key: "concept_depression" }),
+    ]),
+  });
   expect(query("search", "nagisa", "--limit", "1")).toMatchObject({ matches: [{ key: "char_kaworu" }] });
   expect(query("search", "missing-term-no-such-thing")).toEqual({ total: 0, matches: [] });
 });

@@ -1,0 +1,15 @@
+{
+  "key": "event_operation_yashima",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Operation Yashima",
+    "aliases": [
+      "Yashima Operation"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Episode_06",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 6
+    }
+  }
+}

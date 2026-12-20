@@ -3,8 +3,13 @@
   "attributes": {
     "kind": "character",
     "displayName": "Kozo Fuyutsuki",
+    "aliases": [
+      "Fuyutsuki",
+      "Fuyutsuki Kozo",
+      "Sub-Commander"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Kozo_Fuyutsuki",
     "role": "NERV Sub-Commander",
-    "notes": "NERV Sub-Commander. Stands at Gendo's shoulder on every bridge scene --- the only person in the building who has known him long enough to disagree out loud. Carries the kind of patience that comes from outliving most of the people who knew you when.",
     "tags": [
       {
         "id": "dies-by-end-of-series",
@@ -12,19 +17,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "fuyutsuki",
-      "kind": "CHARACTERS",
-      "displayName": "Kozo Fuyutsuki",
-      "aliases": [
-        "Fuyutsuki",
-        "Kozo Fuyutsuki",
-        "Fuyutsuki Kozo",
-        "Sub-Commander"
-      ],
-      "notes": "NERV Sub-Commander. Yui Ikari's former metaphysical biology professor. Recruited to the Artificial Evolution Lab and stays Gendo's reluctant conscience.",
-      "evageeksSlug": "Kozo_Fuyutsuki"
-    }
+    ]
   }
 }

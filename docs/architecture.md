@@ -12,7 +12,7 @@ The editable dataset lives entirely under `data/`. All files are UTF-8 JSON. A n
 | `data/edges/<source-kind>/<source>/<edge-kind>.json` | Optional replacement for the single array when a source grows large |
 | `schemas/` | Zod shapes, discriminator registries, endpoint rules and JSON Schema generation |
 | `src/graph/` | Browser-safe graph assembly, diagnostics, inferred types and native export |
-| `src/domain/` | Relationship semantics, identity uniqueness and canon-specific graph checks |
+| `src/domain/` | Relationship semantics, name uniqueness and canon-specific graph checks |
 | `src/io/` | Node-only file discovery, strict parsing, placement validation and atomic writes |
 | `src/cli/`, `scripts/` | Read-only inspection, build, validation and documentation entry points |
 | `migrations/` | Release-specific reconciliation tools and historical source annotations |
@@ -53,6 +53,6 @@ export function checkedCopy(document: unknown) {
 
 ## Evolution
 
-The concrete schemas are strict Zod objects. Shared identity, tag and reveal schemas keep common vocabulary consistent. Each edge definition pairs a schema with allowed endpoint kinds. The two discriminated unions drive TypeScript inference, runtime parsing, CLI introspection and the generated reference tables. The [Zod JSON Schema exporter](https://zod.dev/json-schema) covers local shapes. Cross-field refinements and graph-wide checks still require `npm run validate`.
+The concrete schemas are strict Zod objects. Shared name, link, tag and reveal schemas keep common vocabulary consistent. Each edge definition pairs a schema with allowed endpoint kinds. The two discriminated unions drive TypeScript inference, runtime parsing, CLI introspection and the generated reference tables. The [Zod JSON Schema exporter](https://zod.dev/json-schema) covers local shapes. Cross-field refinements and graph-wide checks still require `npm run validate`.
 
 Use optional typed fields for compatible additions. Reserve namespaced `extensions` for validated JSON that has no graph relationships of its own. Introduce a new schema version for incompatible storage or meaning changes. Retain the original revision and a reconciliation method, migrate all affected records as a unit and test old-version rejection. See [AGENTS.md](../AGENTS.md) for the edit sequence.

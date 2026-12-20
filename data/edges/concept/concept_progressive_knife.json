@@ -4,12 +4,7 @@
     "source": "concept_progressive_knife",
     "target": "eva_unit00",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "progressiveKnife",
-        "unit00"
-      ],
-      "notes": "Unit-00 carries a Progressive Knife as well --- standard close-combat armament for every Evangelion. (wiki/Progressive_Knife)"
+      "kind": "related_to"
     }
   },
   {
@@ -17,12 +12,7 @@
     "source": "concept_progressive_knife",
     "target": "eva_unit01",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "progressiveKnife",
-        "unit01"
-      ],
-      "notes": "Unit-01's prog knife stowed in the shoulder pylon."
+      "kind": "related_to"
     }
   },
   {
@@ -30,17 +20,12 @@
     "source": "concept_progressive_knife",
     "target": "eva_unit02",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "progressiveKnife",
-        "unit02"
-      ],
-      "notes": "Unit-02 stows a Progressive Knife in each shoulder pylon --- the close-quarters tool when the rifle is empty.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 8
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Progressive_Knife --- every Evangelion is equipped with a Progressive Knife"
+      "evageeks": "https://wiki.evageeks.org/Progressive_Knife"
     }
   }
 ]

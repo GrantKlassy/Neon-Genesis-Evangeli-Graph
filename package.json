@@ -1,6 +1,6 @@
 {
   "name": "neon-genesis-evangeli-graph",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "private": true,
   "description": "The Evangelion TV and film graph dataset, schemas and maintenance tools",
   "license": "0BSD",
@@ -15,7 +15,7 @@
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
     "check": "npm run typecheck && npm run validate && npm test && npm run build",
-    "verify:migration": "node migrations/verify-v1.ts",
+    "verify:migration": "node migrations/verify-v2.ts",
     "docs": "node scripts/update-ontology.ts"
   },
   "dependencies": {

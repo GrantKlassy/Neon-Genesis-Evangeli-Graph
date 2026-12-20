@@ -4,12 +4,7 @@
     "source": "loc_central_dogma",
     "target": "loc_nerv_hq",
     "attributes": {
-      "kind": "located_in",
-      "shortcodes": [
-        "centralDogma",
-        "nervHq"
-      ],
-      "notes": "Central Dogma is the command bridge inside NERV HQ."
+      "kind": "located_in"
     }
   }
 ]

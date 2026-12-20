@@ -5,15 +5,9 @@
     "target": "loc_nerv_hq",
     "attributes": {
       "kind": "activity_at",
-      "shortcodes": [
-        "jssdf",
-        "nervHq"
-      ],
-      "notes": "JSSDF assault on NERV HQ kicks off End of Evangelion.",
       "revealedAt": {
         "kind": "eoe"
-      },
-      "revealedAtSource": "End of Evangelion --- JSSDF assault"
+      }
     }
   },
   {
@@ -22,15 +16,9 @@
     "target": "concept_third_impact",
     "attributes": {
       "kind": "caused",
-      "shortcodes": [
-        "jssdf",
-        "thirdImpact"
-      ],
-      "notes": "JSSDF assault on NERV HQ kicks off Third Impact in End of Evangelion.",
       "revealedAt": {
         "kind": "eoe"
-      },
-      "revealedAtSource": "End of Evangelion --- JSSDF assault triggers Third Impact"
+      }
     }
   },
   {
@@ -38,16 +26,11 @@
     "source": "org_jssdf",
     "target": "char_misato",
     "attributes": {
-      "kind": "institutional_link",
-      "shortcodes": [
-        "jssdf",
-        "misato"
-      ],
-      "notes": "Misato is gunned down by JSSDF troops storming NERV in End of Evangelion, after getting Shinji to the plug.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Misato_Katsuragi --- Misato is shot by JSSDF forces during the End of Evangelion assault"
+      "evageeks": "https://wiki.evageeks.org/Misato_Katsuragi"
     }
   },
   {
@@ -55,16 +38,11 @@
     "source": "org_jssdf",
     "target": "org_nerv",
     "attributes": {
-      "kind": "institutional_link",
-      "shortcodes": [
-        "jssdf",
-        "nerv"
-      ],
-      "notes": "The JSSDF storms NERV in End of Evangelion on SEELE's order --- the slaughter that kills most of the staff.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/JSSDF --- the JSSDF is deployed against NERV in End of Evangelion"
+      "evageeks": "https://wiki.evageeks.org/JSSDF"
     }
   }
 ]

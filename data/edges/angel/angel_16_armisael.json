@@ -4,8 +4,7 @@
     "source": "angel_16_armisael",
     "target": "angel_17_tabris",
     "attributes": {
-      "kind": "angel_sequence",
-      "notes": "Angel #16 (Armisael) -> Angel #17 (Tabris)"
+      "kind": "angel_sequence"
     }
   },
   {
@@ -14,16 +13,11 @@
     "target": "char_rei",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "armisael",
-        "rei"
-      ],
-      "notes": "Armisael speaks to Rei mid-fusion with a child-like naivete, naming its loneliness only as 'pain' --- the exchange Rei answers by self-destructing Unit-00.",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Armisael --- 'Armisael's brief interchange with Rei establishes it as possessing a child-like naivete'"
+      "evageeks": "https://wiki.evageeks.org/Armisael"
     }
   },
   {
@@ -32,16 +26,11 @@
     "target": "eva_unit00",
     "attributes": {
       "kind": "attacked",
-      "shortcodes": [
-        "armisael",
-        "unit00"
-      ],
-      "notes": "Armisael undertakes biofusion with Unit-00 --- physically invading the unit's body with its own biomass.",
       "revealedAt": {
         "kind": "ep",
         "episode": 23
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Armisael --- 'Armisael begins to undertake biofusion, that is, physically invading the foreign body with its own biomass'"
+      "evageeks": "https://wiki.evageeks.org/Armisael"
     }
   }
 ]

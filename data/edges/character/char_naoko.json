@@ -4,12 +4,7 @@
     "source": "char_naoko",
     "target": "family_akagi",
     "attributes": {
-      "kind": "member_of_family",
-      "shortcodes": [
-        "naoko",
-        "akagi"
-      ],
-      "notes": "Naoko Akagi --- original Magi designer, Ritsuko's mother."
+      "kind": "member_of"
     }
   },
   {
@@ -17,12 +12,7 @@
     "source": "char_naoko",
     "target": "org_gehirn",
     "attributes": {
-      "kind": "member_of_org",
-      "shortcodes": [
-        "naoko",
-        "gehirn"
-      ],
-      "notes": "Naoko Akagi --- GEHIRN's Magi architect."
+      "kind": "member_of"
     }
   },
   {
@@ -30,17 +20,12 @@
     "source": "char_naoko",
     "target": "char_gendo",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "naoko",
-        "gendo"
-      ],
-      "notes": "Naoko Akagi's affair with Gendo --- the spark that ends in her strangling Rei and jumping from the Magi catwalk.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Director's Cut backstory: 'He also starts an affair with Naoko'"
+      "evageeks": "https://wiki.evageeks.org/Episode_21"
     }
   },
   {
@@ -48,17 +33,12 @@
     "source": "char_naoko",
     "target": "char_rei",
     "attributes": {
-      "kind": "relationship",
-      "shortcodes": [
-        "naoko",
-        "rei"
-      ],
-      "notes": "Naoko strangled Rei I in 2010 after Rei called her an 'old hag,' then jumped from the Magi catwalk. The original Rei dies here.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- the Naoko-strangles-Rei flashback lands in the Director's Cut backstory drop"
+      "evageeks": "https://wiki.evageeks.org/Episode_21"
     }
   }
 ]

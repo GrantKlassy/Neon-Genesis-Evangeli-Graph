@@ -2,6 +2,8 @@
 
 A typed graph of *Neon Genesis Evangelion* (the 1995 TV series) and *The End of Evangelion*. The data includes **unmarked spoilers**. This repository maintains the dataset, schemas and inspection tools.
 
+Version 3 uses one display name and one [EvaGeeks](https://wiki.evageeks.org/) link per node. The 90 nodes and 292 connections keep their keys. Consumers moving from v2 should read the [field and type changes](docs/migration.md).
+
 ## Start here
 
 Use Node.js 26 or Node.js 24.12+ on the 24.x line, with npm.
@@ -45,6 +47,6 @@ const graph = Graph.from(JSON.parse(readFileSync("dist/graph.json", "utf8")));
 console.log(graph.outNeighbors("char_shinji"));
 ```
 
-See [architecture](docs/architecture.md) for the browser-safe TypeScript API and [migration](docs/migration.md) for provenance, counts and the one-time `npm run verify:migration` audit.
+See [architecture](docs/architecture.md) for the browser-safe TypeScript API and [migration](docs/migration.md) for provenance, counts and the one-time `npm run verify:migration` audit in a clone with Git history.
 
 [0BSD license](LICENSE) · Copyright © 2026 Grant Klassy

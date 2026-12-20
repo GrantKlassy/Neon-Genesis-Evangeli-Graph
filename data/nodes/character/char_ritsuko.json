@@ -3,8 +3,13 @@
   "attributes": {
     "kind": "character",
     "displayName": "Ritsuko Akagi",
+    "aliases": [
+      "Ritsuko",
+      "Akagi Ritsuko",
+      "Dr. Akagi"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Ritsuko_Akagi",
     "role": "NERV Chief Scientist",
-    "notes": "NERV Chief Scientist. Lead engineer on the Evangelions and operator of the Magi system. Lab coat, blonde hair, ever-present cigarette. The only person on the bridge who can tell the Commander a number is wrong --- and the one who has to live with what the numbers say.",
     "tags": [
       {
         "id": "dies-by-end-of-series",
@@ -12,19 +17,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "ritsuko",
-      "kind": "CHARACTERS",
-      "displayName": "Ritsuko Akagi",
-      "aliases": [
-        "Ritsuko",
-        "Ritsuko Akagi",
-        "Akagi Ritsuko",
-        "Dr. Akagi"
-      ],
-      "notes": "NERV chief scientist. Blonde hair, lab coat, signature cigarette.",
-      "evageeksSlug": "Ritsuko_Akagi"
-    }
+    ]
   }
 }

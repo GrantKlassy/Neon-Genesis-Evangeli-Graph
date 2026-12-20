@@ -4,17 +4,12 @@
     "source": "concept_s2_engine",
     "target": "angel_01_adam",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "s2Engine",
-        "adam"
-      ],
-      "notes": "Every Angel runs on an S2 Engine --- the inexhaustible core that traces back to Adam, the progenitor of the Angels.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
       },
-      "revealedAtSource": "https://wiki.evageeks.org/S2_Engine --- the S2 Engine is the Angels' power organ, the line that descends from Adam"
+      "evageeks": "https://wiki.evageeks.org/S2_Engine"
     }
   },
   {
@@ -22,17 +17,12 @@
     "source": "concept_s2_engine",
     "target": "angel_04_shamshel",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "s2Engine",
-        "shamshel"
-      ],
-      "notes": "The first S2 Engine NERV ever recovered came mostly intact from Shamshel's corpse in the Ep. 5 autopsy.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 5
       },
-      "revealedAtSource": "https://wiki.evageeks.org/S2_Engine --- 'a mostly-intact S² Engine is obtained from the corpse of Shamshel'"
+      "evageeks": "https://wiki.evageeks.org/S2_Engine"
     }
   },
   {
@@ -40,17 +30,12 @@
     "source": "concept_s2_engine",
     "target": "angel_14_zeruel",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "s2Engine",
-        "zeruel"
-      ],
-      "notes": "Zeruel's S2 Engine is the one a berserk Unit-01 tears out and devours, going off-grid for good.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 19
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- Eva-01 'proceeded to consume the Angel's body, absorbing Zeruel's S² Engine in the process'"
+      "evageeks": "https://wiki.evageeks.org/Zeruel"
     }
   },
   {
@@ -58,17 +43,12 @@
     "source": "concept_s2_engine",
     "target": "eva_unit01",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "s2Engine",
-        "unit01"
-      ],
-      "notes": "Unit-01 absorbs Zeruel's S² and goes off-grid.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 19
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- Unit-01 berserks and absorbs Zeruel's S² in Ep. 19"
+      "evageeks": "https://wiki.evageeks.org/Zeruel"
     }
   },
   {
@@ -76,17 +56,12 @@
     "source": "concept_s2_engine",
     "target": "eva_unit04",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "s2Engine",
-        "unit04"
-      ],
-      "notes": "Unit-04 was lost when its S² engine activation went into uncontrolled feedback --- the entire EVA vanished into the Dirac Sea that opened.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 18
       },
-      "revealedAtSource": "https://wiki.evageeks.org/S2_Engine --- 'the disappearance of the Eva [...] swallowed by a Sea of Dirac'"
+      "evageeks": "https://wiki.evageeks.org/S2_Engine"
     }
   },
   {
@@ -94,17 +69,12 @@
     "source": "concept_s2_engine",
     "target": "loc_nerv2",
     "attributes": {
-      "kind": "equipment_link",
-      "shortcodes": [
-        "s2Engine",
-        "nerv2"
-      ],
-      "notes": "NERV-2 (Nevada) and an 89km radius around it were swallowed by the S² Mine's Dirac Sea --- everyone at the base died.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 18
       },
-      "revealedAtSource": "https://wiki.evageeks.org/S2_Engine --- 'related facilities, and everything else within an 89 kilometer radius, swallowed by a Sea of Dirac'"
+      "evageeks": "https://wiki.evageeks.org/S2_Engine"
     }
   }
 ]

@@ -1,0 +1,15 @@
+{
+  "key": "audience_you",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "You",
+    "aliases": [
+      "the viewer",
+      "audience-as-Lilim"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Lilim",
+    "revealedAt": {
+      "kind": "eoe"
+    }
+  }
+}

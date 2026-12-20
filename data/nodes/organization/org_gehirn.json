@@ -3,23 +3,10 @@
   "attributes": {
     "kind": "organization",
     "displayName": "GEHIRN",
-    "name": "GEHIRN",
-    "notes": "NERV's predecessor research body. Where Yui, Naoko, Gendo, and Fuyutsuki worked before NERV took over the Evangelion program.",
+    "evageeks": "https://wiki.evageeks.org/Gehirn",
     "revealedAt": {
       "kind": "ep",
       "episode": 21
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- 'GEHIRN appears multiple times: Ritsuko joins Gehirn, Gehirn is disbanded' (Director's Cut backstory drop)",
-    "identity": {
-      "shortcode": "gehirn",
-      "kind": "ORGANIZATIONS",
-      "displayName": "GEHIRN",
-      "aliases": [
-        "GEHIRN",
-        "Gehirn"
-      ],
-      "notes": "NERV's predecessor. UN-funded research body that became NERV after the Magi launched and the Evangelions moved into prototype. Yui, Naoko, Gendo, and Fuyutsuki all worked here.",
-      "evageeksSlug": "Gehirn"
     }
   }
 }

@@ -1,7 +1,8 @@
 import { DirectedGraph } from "graphology";
 import { willCreateCycle } from "graphology-dag";
 import type { Diagnostics, Origin } from "../graph/diagnostics.ts";
-import type { CanonGraph, NodeAttributes } from "../graph/types.ts";
+import type { CanonGraph } from "../graph/types.ts";
+import { normalizeName } from "./names.ts";
 
 export function checkIntegrity(
   graph: CanonGraph,
@@ -9,36 +10,29 @@ export function checkIntegrity(
   diagnostics: Diagnostics,
 ): void {
   const terms = new Map<string, Origin>();
-  const names = new Map<string, Origin>();
   const designations = new Map<string, Origin>();
   const containment = new DirectedGraph();
 
   function claim(index: Map<string, Origin>, term: string, at: Origin, field: string): void {
-    const previous = index.get(term.toLowerCase());
-    if (previous && previous !== at) {
+    const normalized = normalizeName(term);
+    const previous = index.get(normalized);
+    if (previous) {
       diagnostics.error(at, field, `Expected a unique value, already claimed by ${previous.entity} in ${previous.file} ${previous.path}`, term);
     } else {
-      index.set(term.toLowerCase(), at);
+      index.set(normalized, at);
     }
-  }
-
-  function checkIdentity(identity: NodeAttributes["identity"], at: Origin): void {
-    claim(terms, identity.shortcode, at, ".shortcode");
-    claim(names, identity.displayName, at, ".displayName");
-    // Multiple capitalizations within one entry (SEELE and Seele) are intentional.
-    identity.aliases.forEach((alias, i) => claim(terms, alias, at, `.aliases[${i}]`));
   }
 
   graph.forEachNode((key, node) => {
     const at = origins.get(key)!;
-    checkIdentity(node.identity, { ...at, path: at.path + ".attributes.identity" });
+    claim(terms, node.displayName, at, ".attributes.displayName");
+    node.aliases?.forEach((alias, i) => claim(terms, alias, at, `.attributes.aliases[${i}]`));
     if (graph.degree(key) === 0) {
       diagnostics.warn(at, ".key", "Review this isolated node for missing relationships", key);
     }
 
     switch (node.kind) {
       case "character": {
-        if (node.surname) checkIdentity(node.surname, { ...at, path: at.path + ".attributes.surname" });
         const child = node.tags?.findIndex((tag) => tag.id === "child") ?? -1;
         if (child >= 0 && key !== "char_kaworu" && !graph.someOutEdge(key, (_, edge) => edge.kind === "pilots")) {
           diagnostics.error(at, `.attributes.tags[${child}]`, "Expected a pilots edge for this designated Child", 0);
@@ -49,22 +43,25 @@ export function checkIntegrity(
       case "eva":
         claim(designations, `${node.kind} ${node.number}`, at, ".attributes.number");
         break;
-      case "audience":
-        claim(designations, node.kind, at, ".attributes.kind");
+      case "concept":
+        if (key !== "audience_you") break;
+        if (node.revealedAt?.kind !== "eoe") {
+          diagnostics.error(at, ".attributes.revealedAt", "Expected a finale gate for the viewer", node.revealedAt);
+        }
         if (!graph.someOutEdge(key, (_, edge, _s, _t, _from, to) =>
           edge.kind === "identity_reveal" && to.kind === "angel" && to.number === 18)) {
           diagnostics.error(at, ".attributes.kind", "Expected an identity_reveal to the 18th Angel", key);
         }
         break;
       case "family": {
-        const count = graph.filterInEdges(key, (_, edge) => edge.kind === "member_of_family").length;
-        if (count < 2) diagnostics.error(at, ".attributes.kind", "Expected at least two distinct member_of_family edges", count);
+        const count = graph.filterInEdges(key, (_, edge) => edge.kind === "member_of").length;
+        if (count < 2) diagnostics.error(at, ".attributes.kind", "Expected at least two distinct member_of edges", count);
         break;
       }
       case "magi": {
         claim(designations, node.personality, at, ".attributes.personality");
-        const count = graph.filterUndirectedEdges(key, (_, edge) => edge.kind === "magi_link").length;
-        if (count !== 2) diagnostics.error(at, ".attributes.kind", "Expected two magi_link peers in the triad", count);
+        const count = graph.filterUndirectedEdges(key, (_, edge) => edge.kind === "peer").length;
+        if (count !== 2) diagnostics.error(at, ".attributes.kind", "Expected two peers in the triad", count);
         break;
       }
       case "location":

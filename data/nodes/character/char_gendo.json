@@ -3,8 +3,13 @@
   "attributes": {
     "kind": "character",
     "displayName": "Gendo Ikari",
+    "aliases": [
+      "Gendo",
+      "Ikari Gendo",
+      "Commander Ikari"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Gendo_Ikari",
     "role": "NERV Commander",
-    "notes": "NERV Commander. Tinted glasses, gloved hands, immobile face. Summoned Shinji to Tokyo-3 the day NERV needed a Unit-01 pilot --- the first time he had addressed his son in years. Runs the angel war from the bridge, the Children from arm's length, and his own scenario from somewhere underneath both.",
     "tags": [
       {
         "id": "dies-by-end-of-series",
@@ -12,19 +17,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "gendo",
-      "kind": "CHARACTERS",
-      "displayName": "Gendo Ikari",
-      "aliases": [
-        "Gendo",
-        "Gendo Ikari",
-        "Ikari Gendo",
-        "Commander Ikari"
-      ],
-      "notes": "NERV commander. Dark suit, orange-tinted glasses, brown gloves.",
-      "evageeksSlug": "Gendo_Ikari"
-    }
+    ]
   }
 }

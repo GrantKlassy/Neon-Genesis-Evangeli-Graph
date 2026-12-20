@@ -3,13 +3,19 @@
   "attributes": {
     "kind": "character",
     "displayName": "Asuka Langley Soryu",
-    "role": "Second Child / Pilot of Unit-02",
-    "notes": "Pilot of Unit-02. Born in Germany to mixed Japanese-American-German parentage, college-graduated at fourteen, fluent in three languages. Arrives on the Pacific fleet from Berlin with Unit-02 in Ep. 8 ('Asuka Strikes'). The EVA program's golden child --- and convinced that being the best is the only thing keeping her safe.",
+    "aliases": [
+      "Asuka",
+      "Asuka Langley",
+      "Pilot of Unit-02",
+      "Langley",
+      "Soryu"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Asuka_Langley_Soryu",
     "revealedAt": {
       "kind": "ep",
       "episode": 8
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Asuka_Langley_Soryu --- arrives with Unit-02 on the Pacific fleet in Ep. 8 ('Asuka Strikes')",
+    "role": "Second Child",
     "tags": [
       {
         "id": "child"
@@ -20,30 +26,6 @@
           "kind": "eoe"
         }
       }
-    ],
-    "identity": {
-      "shortcode": "asuka",
-      "kind": "CHARACTERS",
-      "displayName": "Asuka Langley Soryu",
-      "aliases": [
-        "Asuka",
-        "Asuka Langley Soryu",
-        "Asuka Langley",
-        "Second Child",
-        "Pilot of Unit-02"
-      ],
-      "notes": "Pilot of Unit-02. Red plug suit, orange neural connectors, yellow A10 clips.",
-      "evageeksSlug": "Asuka_Langley_Soryu"
-    },
-    "surname": {
-      "shortcode": "langley",
-      "kind": "CHARACTERS",
-      "displayName": "Langley Soryu (lineage)",
-      "aliases": [
-        "Langley",
-        "Soryu"
-      ],
-      "notes": "Asuka's German-American lineage --- Langley Soryu."
-    }
+    ]
   }
 }

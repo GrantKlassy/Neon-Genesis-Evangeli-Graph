@@ -1,0 +1,15 @@
+[
+  {
+    "key": "event_second_impact--event_context--concept_white_moon",
+    "source": "event_second_impact",
+    "target": "concept_white_moon",
+    "attributes": {
+      "kind": "related_to",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "evageeks": "https://wiki.evageeks.org/White_Moon"
+    }
+  }
+]

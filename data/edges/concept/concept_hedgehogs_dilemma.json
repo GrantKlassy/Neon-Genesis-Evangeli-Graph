@@ -5,16 +5,11 @@
     "target": "char_asuka",
     "attributes": {
       "kind": "afflicts",
-      "shortcodes": [
-        "hedgehogsDilemma",
-        "asuka"
-      ],
-      "notes": "Pushes everyone away with rage; demands closeness with the same breath.",
       "revealedAt": {
         "kind": "ep",
         "episode": 9
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Episode_09 --- Asuka's push-pull lands in the Ep. 9 dance-training arc"
+      "evageeks": "https://wiki.evageeks.org/Episode_09"
     }
   },
   {
@@ -23,16 +18,11 @@
     "target": "char_misato",
     "attributes": {
       "kind": "afflicts",
-      "shortcodes": [
-        "hedgehogsDilemma",
-        "misato"
-      ],
-      "notes": "Ritsuko frames the dilemma about Misato in the Ep. 4 dialogue --- the Kaji push-pull is the adult version.",
       "revealedAt": {
         "kind": "ep",
         "episode": 4
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Hedgehog_Dilemma --- the Ep. 4 framing applies to Misato as well as Shinji"
+      "evageeks": "https://wiki.evageeks.org/Episode_04"
     }
   },
   {
@@ -41,16 +31,11 @@
     "target": "char_shinji",
     "attributes": {
       "kind": "afflicts",
-      "shortcodes": [
-        "hedgehogsDilemma",
-        "shinji"
-      ],
-      "notes": "The named subject of Ritsuko's Ep. 4 dialogue. Every approach toward intimacy ends in retreat.",
       "revealedAt": {
         "kind": "ep",
         "episode": 4
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Hedgehog_Dilemma --- named on screen in Ep. 4 about Shinji"
+      "evageeks": "https://wiki.evageeks.org/Episode_04"
     }
   },
   {
@@ -58,17 +43,12 @@
     "source": "concept_hedgehogs_dilemma",
     "target": "concept_trauma",
     "attributes": {
-      "kind": "concept_link",
-      "shortcodes": [
-        "hedgehogsDilemma",
-        "trauma"
-      ],
-      "notes": "Hedgehog's Dilemma is the trauma loop the cast keeps re-entering --- closer hurts more, distance hurts more.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 4
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Hedgehog_Dilemma --- named on screen by Ritsuko in Ep. 4"
+      "evageeks": "https://wiki.evageeks.org/Episode_04"
     }
   }
 ]

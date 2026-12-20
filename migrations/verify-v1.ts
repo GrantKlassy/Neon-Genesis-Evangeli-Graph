@@ -2,8 +2,7 @@ import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import { readFileSync } from "node:fs";
 import { z } from "zod";
-import { formatIssue, serializeGraph, type GraphDocument, type NodeAttributes } from "../src/graph/index.ts";
-import { loadGraph } from "../src/io/load.ts";
+import { snapshot, type Identity, type V2Document } from "./v2.ts";
 
 // Taken before migration. Only object keys and the top-level edge order are normalized.
 const original = "bc95c9d3bcc9a486b758aaf14c15c03602f122726d18967fd5126caa25bc3aa2";
@@ -24,10 +23,10 @@ function digest(value: unknown): string {
   return createHash("sha256").update(json).digest("hex");
 }
 
-export function recoverV1(document: GraphDocument) {
+export function recoverV1(document: V2Document) {
   const file = new URL("./v1-annotations.json", import.meta.url);
   const { paletteByShortcode, weightByKind } = annotations.parse(JSON.parse(readFileSync(file, "utf8")));
-  function restore(identity: NodeAttributes["identity"]) {
+  function restore(identity: Identity) {
     const palette = paletteByShortcode[identity.shortcode];
     assert(palette, `Missing v1 palette for ${identity.shortcode}`);
     delete paletteByShortcode[identity.shortcode];
@@ -61,7 +60,7 @@ export function recoverV1(document: GraphDocument) {
   return { $schema: "./graph.schema.json", ...document.attributes, schemaVersion: 1, nodes, edges };
 }
 
-export function verifyMigration(document: GraphDocument): void {
+export function verifyMigration(document: V2Document): void {
   assert.equal(digest(recoverV1(document)), original, "Content differs from the complete v1 source");
   const mappings = document.edges.map(({ key, source, target, attributes, undirected }) =>
     [key, source, target, attributes.kind, undirected ?? false]);
@@ -69,9 +68,7 @@ export function verifyMigration(document: GraphDocument): void {
 }
 
 if (import.meta.main) {
-  const result = loadGraph();
-  if (!result.ok) throw new Error(result.errors.map(formatIssue).join("\n"));
-  const document = serializeGraph(result.graph);
+  const document = snapshot();
   verifyMigration(document);
   console.log(`Verified all v1 fields and v2 edge mappings for ${document.nodes.length} nodes and ${document.edges.length} edges.`);
 }

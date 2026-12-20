@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Zeruel",
-    "name": "Zeruel",
-    "number": 14,
-    "introducedEpisode": "Ep. 19",
-    "notes": "Paper-ribbon angel. Tears through Tokyo-3. Triggers Unit-01's berserk feeding.",
+    "evageeks": "https://wiki.evageeks.org/Zeruel",
     "revealedAt": {
       "kind": "ep",
       "episode": 19
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "zeruel",
-      "kind": "ANGELS",
-      "displayName": "Zeruel (14th Angel)",
-      "aliases": [
-        "Zeruel"
-      ],
-      "notes": "Paper-ribbon angel. Tears through Tokyo-3. Triggers Unit-01's berserk feeding.",
-      "evageeksSlug": "Zeruel"
-    }
+    "number": 14
   }
 }

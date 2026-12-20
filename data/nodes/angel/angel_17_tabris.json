@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Tabris",
-    "name": "Tabris",
-    "number": 17,
-    "introducedEpisode": "Ep. 24",
-    "notes": "Seventeenth Angel --- the last to walk among the Lilim. Wears Kaworu Nagisa's face for one episode: learns piano, takes a bath with Shinji, asks to be ended. Crushed in Unit-01's grip on Shinji's command, Ep. 24.",
+    "evageeks": "https://wiki.evageeks.org/Tabris",
     "revealedAt": {
       "kind": "ep",
       "episode": 24
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Tabris --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "tabris",
-      "kind": "ANGELS",
-      "displayName": "Tabris (17th Angel)",
-      "aliases": [
-        "Tabris"
-      ],
-      "notes": "Final visible angel. Identity reveal is a major spoiler --- gated until unlocked.",
-      "evageeksSlug": "Tabris"
-    }
+    "number": 17
   }
 }

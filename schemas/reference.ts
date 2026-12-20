@@ -18,14 +18,6 @@ export function listTypes() {
 export function schemaFor(kind: string) {
   const options: z.core.ToJSONSchemaParams = {
     reused: kind === "graph" ? "ref" : "inline",
-    override({ jsonSchema }) {
-      if (jsonSchema.properties?.["revealedAtSource"]) {
-        jsonSchema.dependentRequired = {
-          revealedAt: ["revealedAtSource"],
-          revealedAtSource: ["revealedAt"],
-        };
-      }
-    },
   };
   if (kind === "graph") return z.toJSONSchema(serializedGraph, options);
   if (kind === "header") return z.toJSONSchema(graphHeader, options);

@@ -3,24 +3,11 @@
   "attributes": {
     "kind": "angel",
     "displayName": "Sandalphon",
-    "name": "Sandalphon",
-    "number": 8,
-    "introducedEpisode": "Ep. 10",
-    "notes": "Embryonic angel pulled out of Mt. Asama by Unit-02.",
+    "evageeks": "https://wiki.evageeks.org/Sandalphon",
     "revealedAt": {
       "kind": "ep",
       "episode": 10
     },
-    "revealedAtSource": "https://wiki.evageeks.org/Sandalphon --- canonical first-appearance per the angel's EvaWiki page",
-    "identity": {
-      "shortcode": "sandalphon",
-      "kind": "ANGELS",
-      "displayName": "Sandalphon (8th Angel)",
-      "aliases": [
-        "Sandalphon"
-      ],
-      "notes": "Embryonic angel pulled out of Mt. Asama by Unit-02.",
-      "evageeksSlug": "Sandalphon"
-    }
+    "number": 8
   }
 }

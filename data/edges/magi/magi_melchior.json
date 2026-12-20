@@ -5,16 +5,11 @@
     "target": "loc_tokyo3",
     "attributes": {
       "kind": "governs",
-      "shortcodes": [
-        "melchior",
-        "tokyo3"
-      ],
-      "notes": "Melchior-1 also governs Tokyo-3's municipal systems by majority vote.",
       "revealedAt": {
         "kind": "ep",
         "episode": 13
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Magi --- 'The three Magi run [...] the municipal government of Tokyo-3 by majority decision'"
+      "evageeks": "https://wiki.evageeks.org/Magi"
     }
   },
   {
@@ -23,16 +18,11 @@
     "target": "org_nerv",
     "attributes": {
       "kind": "governs",
-      "shortcodes": [
-        "melchior",
-        "nerv"
-      ],
-      "notes": "Melchior-1 votes on every NERV operation --- the Scientist console's vote in the majority.",
       "revealedAt": {
         "kind": "ep",
         "episode": 13
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Magi --- 'The three Magi run Nerv Headquarters [...] by majority decision'"
+      "evageeks": "https://wiki.evageeks.org/Magi"
     }
   },
   {
@@ -41,16 +31,11 @@
     "target": "char_naoko",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "melchior",
-        "naoko"
-      ],
-      "notes": "Melchior carries Naoko's Scientist aspect (Ep. 13).",
       "revealedAt": {
         "kind": "ep",
         "episode": 13
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Episode_13 --- Ritsuko's Magi-personality exposition splits Naoko into Woman, Scientist, Mother"
+      "evageeks": "https://wiki.evageeks.org/Episode_13"
     }
   }
 ]

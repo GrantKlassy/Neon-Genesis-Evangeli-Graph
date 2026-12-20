@@ -5,16 +5,11 @@
     "target": "loc_mt_asama",
     "attributes": {
       "kind": "activity_at",
-      "shortcodes": [
-        "unit02",
-        "mtAsama"
-      ],
-      "notes": "Unit-02 in Type-D equipment is lowered into the Mt. Asama caldera for the Sandalphon retrieval (Ep. 10).",
       "revealedAt": {
         "kind": "ep",
         "episode": 10
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Sandalphon --- Unit-02 in Type-D armor enters the caldera in Ep. 10"
+      "evageeks": "https://wiki.evageeks.org/Sandalphon"
     }
   },
   {
@@ -23,16 +18,11 @@
     "target": "angel_06_gaghiel",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit02",
-        "gaghiel"
-      ],
-      "notes": "Unit-02 pries open Gaghiel's jaws underwater and detonates the fleet's payload (Ep. 8).",
       "revealedAt": {
         "kind": "ep",
         "episode": 8
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Gaghiel"
+      "evageeks": "https://wiki.evageeks.org/Gaghiel"
     }
   },
   {
@@ -41,16 +31,11 @@
     "target": "angel_07_israfel",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit02",
-        "israfel"
-      ],
-      "notes": "Synchronized-dance kill --- Unit-02 lands the other simultaneous strike (Ep. 9).",
       "revealedAt": {
         "kind": "ep",
         "episode": 9
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Israfel"
+      "evageeks": "https://wiki.evageeks.org/Israfel"
     }
   },
   {
@@ -59,16 +44,11 @@
     "target": "angel_08_sandalphon",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit02",
-        "sandalphon"
-      ],
-      "notes": "Unit-02 retrieves the embryonic Sandalphon from the Mt. Asama caldera and destroys it (Ep. 10).",
       "revealedAt": {
         "kind": "ep",
         "episode": 10
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Sandalphon"
+      "evageeks": "https://wiki.evageeks.org/Sandalphon"
     }
   },
   {
@@ -77,16 +57,11 @@
     "target": "angel_10_sahaquiel",
     "attributes": {
       "kind": "eliminated",
-      "shortcodes": [
-        "unit02",
-        "sahaquiel"
-      ],
-      "notes": "Unit-02 (Asuka) drives the prog knife into Sahaquiel's exposed core --- the angel self-destructs (Ep. 12).",
       "revealedAt": {
         "kind": "ep",
         "episode": 12
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Sahaquiel"
+      "evageeks": "https://wiki.evageeks.org/Sahaquiel"
     }
   },
   {
@@ -95,8 +70,7 @@
     "target": "eva_unit03",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -105,8 +79,7 @@
     "target": "eva_unit04",
     "undirected": true,
     "attributes": {
-      "kind": "eva_peer",
-      "notes": ""
+      "kind": "peer"
     }
   },
   {
@@ -115,15 +88,10 @@
     "target": "angel_01_adam",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "unit02",
-        "adam"
-      ],
-      "notes": "unit02 is cloned from Adam --- the canonical EVA-biology cleavage (Unit-01 is the lone Lilith exception).",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-01 --- 'Eva-01 has the same characteristics as an Adam-based (i.e., any other) Evangelion' (every non-01 EVA is Adam-cloned)"
+      "evageeks": "https://wiki.evageeks.org/Evangelion_Unit-01"
     }
   },
   {
@@ -132,15 +100,10 @@
     "target": "char_kyoko",
     "attributes": {
       "kind": "identity_reveal",
-      "shortcodes": [
-        "unit02",
-        "kyoko"
-      ],
-      "notes": "Unit-02 carries Kyoko Soryu's soul --- the reason Asuka was selected. The Mama!-moment of Ep. 25'.",
       "revealedAt": {
         "kind": "eoe"
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-02 --- 'Eva-02's soul is that of Kyoko Zeppelin Soryu' (confirmed Ep. 25')"
+      "evageeks": "https://wiki.evageeks.org/Evangelion_Unit-02"
     }
   },
   {
@@ -149,16 +112,10 @@
     "target": "loc_nerv_hq",
     "attributes": {
       "kind": "located_in",
-      "shortcodes": [
-        "unit02",
-        "nervHq"
-      ],
-      "notes": "Unit-02 is housed at NERV HQ after arriving on the Pacific fleet (Ep. 8).",
       "revealedAt": {
         "kind": "ep",
         "episode": 8
-      },
-      "revealedAtSource": "Inherits Unit-02's Ep. 8 first-appearance gate"
+      }
     }
   }
 ]

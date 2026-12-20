@@ -3,24 +3,15 @@
   "attributes": {
     "kind": "organization",
     "displayName": "Japanese Government",
-    "name": "Japanese Government",
-    "notes": "Civilian government of Japan. Quietly investigating NERV behind the UN cover; runs Kaji as an intelligence asset.",
+    "aliases": [
+      "Government of Japan",
+      "Department of Home Affairs",
+      "japanGov"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Episode_15",
     "revealedAt": {
       "kind": "ep",
       "episode": 15
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Episode_15 --- Misato exposes Kaji's Department of Home Affairs allegiance at Terminal Dogma",
-    "identity": {
-      "shortcode": "japanGov",
-      "kind": "ORGANIZATIONS",
-      "displayName": "Japanese Government",
-      "aliases": [
-        "Japanese Government",
-        "Government of Japan",
-        "Department of Home Affairs"
-      ],
-      "notes": "Civilian government of Japan. Quietly investigating NERV behind the UN cover; runs Kaji as an intelligence asset.",
-      "evageeksSlug": "Japanese_Government"
     }
   }
 }

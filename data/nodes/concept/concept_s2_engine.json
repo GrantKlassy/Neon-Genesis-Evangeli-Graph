@@ -3,24 +3,13 @@
   "attributes": {
     "kind": "concept",
     "displayName": "S² Engine",
-    "name": "S² Engine",
-    "notes": "Super Solenoid power organ --- the angels' inexhaustible energy core. Recovered from Shamshel's corpse; later, Unit-01 absorbs Zeruel's S² and goes off-grid.",
+    "aliases": [
+      "Super Solenoid Engine"
+    ],
+    "evageeks": "https://wiki.evageeks.org/S2_Engine",
     "revealedAt": {
       "kind": "ep",
       "episode": 5
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/S2_Engine --- 'the location of the S² Engine is strongly intimated in Episode 05 during Shamshel's autopsy'",
-    "identity": {
-      "shortcode": "s2Engine",
-      "kind": "CONCEPTS",
-      "displayName": "S² Engine",
-      "aliases": [
-        "S² Engine",
-        "S2 Engine",
-        "Super Solenoid Engine"
-      ],
-      "notes": "Super Solenoid power organ --- the angels' inexhaustible energy core. Unit-01 absorbs Zeruel's S² and goes off-grid: an EVA that no longer needs an umbilical.",
-      "evageeksSlug": "S2_Engine"
     }
   }
 }

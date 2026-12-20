@@ -3,25 +3,15 @@
   "attributes": {
     "kind": "concept",
     "displayName": "Berserk Mode",
-    "name": "Berserk Mode",
-    "notes": "What happens when an EVA's umbilical drops, the sync ratio spikes past 100, and the soul inside decides it has had enough. Unit-01 goes there in Eps. 2 (Sachiel), 16 (Leliel), and 19 (Zeruel) --- it bites, it screams, it eats S² engines.",
+    "aliases": [
+      "Berserk",
+      "F-Type",
+      "berserker"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Berserk",
     "revealedAt": {
       "kind": "ep",
       "episode": 2
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Berserk --- Unit-01 first goes berserk in Ep. 2 finishing off Sachiel with bare hands after umbilical disconnect",
-    "identity": {
-      "shortcode": "berserk",
-      "kind": "CONCEPTS",
-      "displayName": "Berserk Mode",
-      "aliases": [
-        "Berserk",
-        "Berserk Mode",
-        "F-Type",
-        "berserker"
-      ],
-      "notes": "What happens when the umbilical detaches and Yui decides she's had enough. Unit-01 enters this state in Eps. 2 (Sachiel), 16 (Leliel), and 19 (Zeruel) --- it bites, it screams, it eats S² engines.",
-      "evageeksSlug": "Berserk"
     }
   }
 }

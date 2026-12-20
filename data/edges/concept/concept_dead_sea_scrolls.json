@@ -4,17 +4,12 @@
     "source": "concept_dead_sea_scrolls",
     "target": "angel_01_adam",
     "attributes": {
-      "kind": "angel_lore",
-      "shortcodes": [
-        "deadSeaScrolls",
-        "adam"
-      ],
-      "notes": "The Scrolls predict the Angels in order and name Adam and the two Moons --- the prophecy SEELE checks every move against.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 21
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Dead_Sea_Scrolls --- the Scrolls predict the Angels and name Adam / the Moons"
+      "evageeks": "https://wiki.evageeks.org/Dead_Sea_Scrolls"
     }
   },
   {
@@ -22,17 +17,12 @@
     "source": "concept_dead_sea_scrolls",
     "target": "concept_human_instrumentality",
     "attributes": {
-      "kind": "concept_link",
-      "shortcodes": [
-        "deadSeaScrolls",
-        "humanInstrumentality"
-      ],
-      "notes": "The Dead Sea Scrolls lay out the Instrumentality scenario step by step --- SEELE just executes the prophecy.",
+      "kind": "related_to",
       "revealedAt": {
         "kind": "ep",
         "episode": 14
       },
-      "revealedAtSource": "https://wiki.evageeks.org/Dead_Sea_Scrolls --- the Scrolls describe the scenario that ends in Instrumentality"
+      "evageeks": "https://wiki.evageeks.org/Dead_Sea_Scrolls"
     }
   }
 ]

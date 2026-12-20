@@ -2,24 +2,14 @@
   "key": "loc_antarctica",
   "attributes": {
     "kind": "location",
-    "displayName": "Antarctica (Location)",
-    "name": "Antarctica",
-    "notes": "Site of the Katsuragi Expedition's contact experiment with Adam --- the trigger of Second Impact. Now a frozen red sea.",
+    "displayName": "Antarctica",
+    "aliases": [
+      "South Pole"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Antarctica",
     "revealedAt": {
       "kind": "ep",
       "episode": 21
-    },
-    "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- 'Antarctica (via flashbacks of the Katsuragi Expedition investigating Second Impact)'",
-    "identity": {
-      "shortcode": "antarctica",
-      "kind": "LOCATIONS",
-      "displayName": "Antarctica",
-      "aliases": [
-        "Antarctica",
-        "South Pole"
-      ],
-      "notes": "Site of the Katsuragi Expedition's 2000 contact experiment with Adam --- the trigger of Second Impact. Now a frozen red sea.",
-      "evageeksSlug": "Antarctica"
     }
   }
 }

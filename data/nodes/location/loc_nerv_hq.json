@@ -2,19 +2,10 @@
   "key": "loc_nerv_hq",
   "attributes": {
     "kind": "location",
-    "displayName": "NERV HQ (Location)",
-    "name": "NERV HQ",
-    "notes": "NERV's underground headquarters beneath Tokyo-3, set inside the Geofront cavity.",
-    "identity": {
-      "shortcode": "nervHq",
-      "kind": "LOCATIONS",
-      "displayName": "NERV HQ",
-      "aliases": [
-        "NERV HQ",
-        "NERV Headquarters"
-      ],
-      "notes": "NERV's underground headquarters beneath Tokyo-3, set inside the Geofront cavity.",
-      "evageeksSlug": "Nerv_HQ"
-    }
+    "displayName": "NERV HQ",
+    "aliases": [
+      "NERV Headquarters"
+    ],
+    "evageeks": "https://wiki.evageeks.org/Nerv_HQ"
   }
 }
