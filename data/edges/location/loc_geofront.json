@@ -1,0 +1,15 @@
+[
+  {
+    "key": "loc_geofront--located_in--loc_tokyo3",
+    "source": "loc_geofront",
+    "target": "loc_tokyo3",
+    "attributes": {
+      "kind": "located_in",
+      "shortcodes": [
+        "geofront",
+        "tokyo3"
+      ],
+      "notes": "Geofront cavity sits beneath Tokyo-3."
+    }
+  }
+]

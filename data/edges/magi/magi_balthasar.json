@@ -1,0 +1,76 @@
+[
+  {
+    "key": "magi_balthasar--governs--loc_tokyo3",
+    "source": "magi_balthasar",
+    "target": "loc_tokyo3",
+    "attributes": {
+      "kind": "governs",
+      "shortcodes": [
+        "balthasar",
+        "tokyo3"
+      ],
+      "notes": "Balthasar-2 also governs Tokyo-3's municipal systems by majority vote.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Magi --- 'The three Magi run [...] the municipal government of Tokyo-3 by majority decision'"
+    }
+  },
+  {
+    "key": "magi_balthasar--governs--org_nerv",
+    "source": "magi_balthasar",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "governs",
+      "shortcodes": [
+        "balthasar",
+        "nerv"
+      ],
+      "notes": "Balthasar-2 votes on every NERV operation --- the Mother console's vote in the majority.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Magi --- 'The three Magi run Nerv Headquarters [...] by majority decision'"
+    }
+  },
+  {
+    "key": "magi_balthasar--identity_reveal--char_naoko",
+    "source": "magi_balthasar",
+    "target": "char_naoko",
+    "attributes": {
+      "kind": "identity_reveal",
+      "shortcodes": [
+        "balthasar",
+        "naoko"
+      ],
+      "notes": "Balthasar carries Naoko's Mother aspect (Ep. 13).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_13 --- Ritsuko's Magi-personality exposition splits Naoko into Woman, Scientist, Mother"
+    }
+  },
+  {
+    "key": "magi_balthasar--magi_link--magi_casper",
+    "source": "magi_balthasar",
+    "target": "magi_casper",
+    "undirected": true,
+    "attributes": {
+      "kind": "magi_link",
+      "notes": "Balthasar <-> Casper (3-in-1)"
+    }
+  },
+  {
+    "key": "magi_balthasar--magi_link--magi_melchior",
+    "source": "magi_balthasar",
+    "target": "magi_melchior",
+    "undirected": true,
+    "attributes": {
+      "kind": "magi_link",
+      "notes": "Melchior <-> Balthasar (3-in-1)"
+    }
+  }
+]

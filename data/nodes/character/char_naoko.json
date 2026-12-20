@@ -1,0 +1,27 @@
+{
+  "key": "char_naoko",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Naoko Akagi",
+    "role": "Magi designer (lost)",
+    "notes": "Original architect of the Magi system. Ritsuko's late mother. Split her own psyche into three personality fragments --- Woman, Scientist, Mother --- and burned them into Casper, Melchior, and Balthasar respectively. The three Magi still vote on every NERV operation in her voice.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 13
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_13 --- Ritsuko's Magi-personality exposition names her late mother as the Magi architect",
+    "identity": {
+      "shortcode": "naoko",
+      "kind": "CHARACTERS",
+      "displayName": "Naoko Akagi",
+      "aliases": [
+        "Naoko",
+        "Naoko Akagi",
+        "Akagi Naoko",
+        "Dr. Naoko Akagi"
+      ],
+      "notes": "Original Magi designer and Ritsuko's mother. Took her own life on the Magi launch day; her three personalities live on as Casper, Melchior, and Balthasar.",
+      "evageeksSlug": "Naoko_Akagi"
+    }
+  }
+}

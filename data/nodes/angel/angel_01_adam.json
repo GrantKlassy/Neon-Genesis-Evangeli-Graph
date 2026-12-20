@@ -1,0 +1,26 @@
+{
+  "key": "angel_01_adam",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Adam",
+    "name": "Adam",
+    "number": 1,
+    "introducedEpisode": "Backstory / Ep. 21",
+    "notes": "First Angel. Recovered as an embryo from the White Moon in Antarctica. The trigger of Second Impact via the Katsuragi Expedition's contact experiment.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 21
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Adam --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "adam",
+      "kind": "ANGELS",
+      "displayName": "Adam (1st Angel)",
+      "aliases": [
+        "Adam"
+      ],
+      "notes": "First Angel. Source of the Second Impact.",
+      "evageeksSlug": "Adam"
+    }
+  }
+}

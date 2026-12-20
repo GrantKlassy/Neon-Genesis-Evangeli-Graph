@@ -1,0 +1,18 @@
+{
+  "key": "family_ikari",
+  "attributes": {
+    "kind": "family",
+    "displayName": "Ikari (Family)",
+    "name": "Ikari",
+    "notes": "The Ikari family --- Shinji (Third Child), Gendo (NERV Commander), and Yui (lost to Unit-01).",
+    "identity": {
+      "shortcode": "ikari",
+      "kind": "CHARACTERS",
+      "displayName": "Ikari (family)",
+      "aliases": [
+        "Ikari"
+      ],
+      "notes": "The Ikari family --- Shinji (Third Child), Gendo (NERV Commander), and Yui (lost to Unit-01). Color borrows Unit-01 purple, the family's defining vehicle."
+    }
+  }
+}

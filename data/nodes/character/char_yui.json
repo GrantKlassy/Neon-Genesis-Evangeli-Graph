@@ -1,0 +1,26 @@
+{
+  "key": "char_yui",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Yui Ikari",
+    "role": "Lost researcher (Unit-01 contact experiment)",
+    "notes": "Shinji's mother. Metaphysical-biology researcher under Fuyutsuki at Kyoto, married into the Ikari family, volunteered for the 2004 Unit-01 contact experiment. The unit took her whole. Shinji was four and watched it happen. Her soul is what makes Unit-01 fight.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 20
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Yui_Ikari --- Director's Cut Ep. 20 ('Weaving a Story 2: oral stage') drops the Yui-in-Unit-01 backstory",
+    "identity": {
+      "shortcode": "yui",
+      "kind": "CHARACTERS",
+      "displayName": "Yui Ikari",
+      "aliases": [
+        "Yui",
+        "Yui Ikari",
+        "Ikari Yui"
+      ],
+      "notes": "Shinji's mother. Lost to a contact experiment with Unit-01. Late-show reveal grounds the Ikari arc.",
+      "evageeksSlug": "Yui_Ikari"
+    }
+  }
+}

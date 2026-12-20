@@ -1,0 +1,26 @@
+{
+  "key": "concept_dead_sea_scrolls",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Dead Sea Scrolls",
+    "name": "Dead Sea Scrolls",
+    "notes": "The prophecy SEELE runs the world by. Predicts the angels in numerical order, names the two Moons, and lays out the Instrumentality scenario. Keel keeps the only complete copy.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 14
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_14 --- 'first mention of Seele's use of the Dead Sea Scrolls as a guide for their scenario'",
+    "identity": {
+      "shortcode": "deadSeaScrolls",
+      "kind": "CONCEPTS",
+      "displayName": "Dead Sea Scrolls",
+      "aliases": [
+        "Dead Sea Scrolls",
+        "Secret Dead Sea Scrolls",
+        "Scrolls"
+      ],
+      "notes": "The prophecy SEELE runs the world by. They predict the angels in numerical order, name the two Moons, and lay out the scenario that ends in Instrumentality. Keel keeps the only complete copy.",
+      "evageeksSlug": "Dead_Sea_Scrolls"
+    }
+  }
+}

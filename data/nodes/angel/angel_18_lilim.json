@@ -1,0 +1,25 @@
+{
+  "key": "angel_18_lilim",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Lilim",
+    "name": "Lilim",
+    "number": 18,
+    "introducedEpisode": "End of Evangelion",
+    "notes": "Humanity itself --- the Eighteenth Angel. Tabris speaks the word once and the show flinches. Every face in the audience is one. Recognized in End of Evangelion as the species that killed every one of its older siblings to inherit the Earth.",
+    "revealedAt": {
+      "kind": "eoe"
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Lilim --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "lilim",
+      "kind": "ANGELS",
+      "displayName": "Lilim (18th Angel)",
+      "aliases": [
+        "Lilim"
+      ],
+      "notes": "Humanity itself, the Eighteenth Angel. Revealed as the Instrumentality conclusion.",
+      "evageeksSlug": "Lilim"
+    }
+  }
+}

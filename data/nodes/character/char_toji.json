@@ -1,0 +1,37 @@
+{
+  "key": "char_toji",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Toji Suzuhara",
+    "role": "Classmate",
+    "notes": "Shinji's classmate. Athletic, gruff, fiercely loyal once you're in. His little sister was hospitalized when Sachiel went down on Tokyo-3 --- he punches Shinji for it on the morning they meet, and reverses the moment Unit-01 puts itself between Shamshel and the rooftop he's standing on.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 3
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_03 --- introduces the three classmates (Toji, Kensuke, Hikari)",
+    "tags": [
+      {
+        "id": "child",
+        "revealedAt": {
+          "kind": "ep",
+          "episode": 17
+        }
+      }
+    ],
+    "identity": {
+      "shortcode": "toji",
+      "kind": "CHARACTERS",
+      "displayName": "Toji Suzuhara",
+      "aliases": [
+        "Toji",
+        "Toji Suzuhara",
+        "Suzuhara Toji",
+        "Suzuhara",
+        "Fourth Child"
+      ],
+      "notes": "Shinji's classmate and the Fourth Child. Athletic, gruff, becomes the Unit-03 pilot.",
+      "evageeksSlug": "Toji_Suzuhara"
+    }
+  }
+}

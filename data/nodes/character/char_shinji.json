@@ -1,0 +1,28 @@
+{
+  "key": "char_shinji",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Shinji Ikari",
+    "role": "Third Child / Pilot of Unit-01",
+    "notes": "The protagonist. Fourteen, summoned to Tokyo-3 by the father who abandoned him after his mother died. Pilots Unit-01 because saying yes hurts less than saying no, and saying no means Rei gets wheeled back into the broken plug. Believes the only way to be loved is to be useful.",
+    "tags": [
+      {
+        "id": "child"
+      }
+    ],
+    "identity": {
+      "shortcode": "shinji",
+      "kind": "CHARACTERS",
+      "displayName": "Shinji Ikari",
+      "aliases": [
+        "Shinji",
+        "Shinji Ikari",
+        "Ikari Shinji",
+        "Third Child",
+        "Pilot of Unit-01"
+      ],
+      "notes": "Pilot of Unit-01. Deep navy plug suit with white and light blue accents.",
+      "evageeksSlug": "Shinji_Ikari"
+    }
+  }
+}

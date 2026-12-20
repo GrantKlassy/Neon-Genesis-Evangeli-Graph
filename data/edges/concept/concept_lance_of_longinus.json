@@ -1,0 +1,91 @@
+[
+  {
+    "key": "concept_lance_of_longinus--equipment_link--angel_02_lilith",
+    "source": "concept_lance_of_longinus",
+    "target": "angel_02_lilith",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "lanceOfLonginus",
+        "lilith"
+      ],
+      "notes": "The Lance pins Lilith to the cross at the bottom of Terminal Dogma.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 23
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Lance_of_Longinus --- the Lance is shown alongside Lilith in Terminal Dogma in Ep. 23"
+    }
+  },
+  {
+    "key": "concept_lance_of_longinus--equipment_link--angel_15_arael",
+    "source": "concept_lance_of_longinus",
+    "target": "angel_15_arael",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "lanceOfLonginus",
+        "arael"
+      ],
+      "notes": "Rei hurls the Lance from Unit-00 and it pierces Arael's A.T. Field, destroying the Fifteenth Angel from orbit.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 22
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Arael --- the Spear of Longinus 'pierced Arael's A.T. Field and destroyed the Angel'"
+    }
+  },
+  {
+    "key": "concept_lance_of_longinus--equipment_link--eva_mass_production",
+    "source": "concept_lance_of_longinus",
+    "target": "eva_mass_production",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "lanceOfLonginus",
+        "massProduction"
+      ],
+      "notes": "Mass Production wields Lance of Longinus replicas --- the gray swords that crucify Unit-02 in End of Evangelion.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/MP_Eva --- MP units 'carry no armament except for replicas of the Spear of Longinus'"
+    }
+  },
+  {
+    "key": "concept_lance_of_longinus--equipment_link--loc_antarctica",
+    "source": "concept_lance_of_longinus",
+    "target": "loc_antarctica",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "lanceOfLonginus",
+        "antarctica"
+      ],
+      "notes": "The Lance is shipped up from the Antarctic and first appears under wraps on the carrier deck (Ep. 12).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Lance_of_Longinus --- 'transported from the Antarctic to Nerv' (origin shown in the Ep. 21 Katsuragi-Expedition backstory)"
+    }
+  },
+  {
+    "key": "concept_lance_of_longinus--equipment_link--loc_terminal_dogma",
+    "source": "concept_lance_of_longinus",
+    "target": "loc_terminal_dogma",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "lanceOfLonginus",
+        "terminalDogma"
+      ],
+      "notes": "The Lance rests against Lilith in Terminal Dogma.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 23
+      },
+      "revealedAtSource": "Inherits Terminal Dogma's Ep. 23 first-labeled gate; Lance shown alongside Lilith"
+    }
+  }
+]

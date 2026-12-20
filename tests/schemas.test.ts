@@ -1,0 +1,172 @@
+import { readdirSync } from "node:fs";
+import { describe, expect, expectTypeOf, it } from "vitest";
+import { edgeRecord, graphHeader, nodeRecord, serializedGraph } from "../schemas/graph.ts";
+import { listTypes, schemaFor } from "../schemas/reference.ts";
+import { edgeDefinitions, nodeSchemas } from "../schemas/registry.ts";
+import { extensions } from "../schemas/shared/values.ts";
+import { buildGraph, type EdgeAttributes, type NodeAttributes } from "../src/graph/index.ts";
+import { full, sample } from "./fixtures.ts";
+
+const document = full();
+
+describe("registered schemas", () => {
+  it("registers every kind module under its filename and reserves the document schema names", () => {
+    const registry = listTypes();
+    for (const group of ["nodes", "edges"] as const) {
+      const files = readdirSync(`schemas/${group}`).filter((file) => file.endsWith(".ts") && file !== "index.ts");
+      const names = registry[group].map(({ kind }) => kind);
+      expect(names).not.toContain("graph");
+      expect(names).not.toContain("header");
+      expect(names.map((kind) => `${kind}.ts`).sort()).toEqual(files.sort());
+    }
+  });
+
+  for (const schema of nodeSchemas) {
+    const kind = schema.shape.kind.value;
+    it(`accepts a ${kind} node, rejects extra fields and publishes its reference`, () => {
+      const node = document.nodes.find((n) => n.attributes.kind === kind)!;
+      expect(schema.parse(node.attributes)).toEqual(node.attributes);
+      expect(schema.safeParse({ ...node.attributes, unexpected: 1 }).success).toBe(false);
+      expect(schema.safeParse({ ...node.attributes, identity: { ...node.attributes.identity, aliases: [] } }).success).toBe(false);
+      expect(schemaFor(kind)).toMatchObject({ type: "object", required: ["key", "attributes"], additionalProperties: false });
+    });
+  }
+  for (const { schema, endpoints } of edgeDefinitions) {
+    const kind = schema.shape.kind.value;
+    it(`accepts a ${kind} edge, rejects unknown fields and publishes endpoint rules`, () => {
+      const edge = document.edges.find((e) => e.attributes.kind === kind)!;
+      expect(schema.parse(edge.attributes)).toEqual(edge.attributes);
+      expect(schema.safeParse({ ...edge.attributes, extra: 1 }).success).toBe(false);
+      expect(schema.safeParse({ ...edge.attributes, notes: undefined }).success).toBe(false);
+      expect(schemaFor(kind)).toMatchObject({ "x-endpoints": endpoints, additionalProperties: false });
+    });
+  }
+
+  it("exposes unique names, descriptions and an exportable schema for each registered kind", () => {
+    const { nodes, edges } = listTypes();
+    const kinds = [...nodes, ...edges].map((type) => type.kind);
+    expect(new Set(kinds).size).toBe(kinds.length);
+    expect([...nodes, ...edges].every(({ description }) => Boolean(description))).toBe(true);
+    expect(schemaFor("header")).toMatchObject({ required: ["options", "attributes"] });
+    expect(schemaFor("graph")).toMatchObject({ required: ["options", "attributes", "nodes", "edges"] });
+    expect(() => schemaFor("typo")).toThrow("Unknown kind");
+  });
+
+  it("documents paired gates, alias uniqueness, direction and multiplicity", () => {
+    expect(schemaFor("character")).toMatchObject({
+      properties: {
+        attributes: {
+          dependentRequired: { revealedAt: ["revealedAtSource"], revealedAtSource: ["revealedAt"] },
+          properties: { identity: { properties: { aliases: { uniqueItems: true } } } },
+        },
+      },
+    });
+    expect(schemaFor("magi_link")).toMatchObject({
+      properties: { undirected: { const: true } },
+      required: expect.arrayContaining(["undirected"]),
+      "x-uniqueBy": "pair",
+    });
+    expect(schemaFor("located_in")).toMatchObject({ "x-uniqueBy": "orderedPair" });
+    expect(schemaFor("attacked")).toMatchObject({ "x-uniqueBy": "incident", "x-allowSelfLoops": false });
+  });
+
+  it("infers discriminated types without widening or accepting unknown kinds", () => {
+    expectTypeOf<Extract<NodeAttributes, { kind: "character" }>["role"]>().toBeString();
+    expectTypeOf<Extract<EdgeAttributes, { kind: "attacked" }>["incident"]>().not.toBeAny();
+    expectTypeOf<string>().not.toExtend<NodeAttributes["kind"]>();
+    expectTypeOf<string>().not.toExtend<EdgeAttributes["kind"]>();
+    const input = sample();
+    for (const kind of ["unexpected", "", null, undefined, 1]) {
+      expect(nodeRecord.safeParse({ key: "char_test", attributes: { ...input.nodes[0]!.attributes, kind } }).success).toBe(false);
+      expect(edgeRecord.safeParse({ ...input.edges[0], attributes: { ...input.edges[0]!.attributes, kind } }).success).toBe(false);
+    }
+  });
+});
+
+describe("strict v2 contracts", () => {
+  it.each([1, 3, "2", null, undefined])("rejects schema version %s", (schemaVersion) => {
+    const { attributes, options } = sample();
+    expect(graphHeader.safeParse({ options, attributes: { ...attributes, schemaVersion } }).success).toBe(false);
+  });
+
+  it("rejects extra graph fields, invalid options, missing sources and empty graphs", () => {
+    const input = sample();
+    const fails = (changes: object) => expect(serializedGraph.safeParse({ ...input, ...changes }).success).toBe(false);
+    fails({ color: "pink" });
+    fails({ options: { ...input.options, type: "directed" } });
+    fails({ options: { ...input.options, multi: false } });
+    fails({ attributes: { ...input.attributes, source: "  " } });
+    fails({ nodes: [] });
+    fails({ edges: {} });
+    fails({ attributes: { ...input.attributes, tagDefinitions: {} } });
+  });
+
+  it.each(["", "One", "node__", "char/abc", "no spaces", "_node", "char-shinji", 1])("rejects invalid node key %s", (key) => {
+    expect(nodeRecord.safeParse({ ...sample().nodes[0], key }).success).toBe(false);
+  });
+
+  it("requires explicit edge keys, notes, valid code tuples and proper scalar types", () => {
+    const edge = sample().edges[0]!;
+    for (const key of [undefined, "", 1, "Edge Bad", "almost!"]) {
+      expect(edgeRecord.safeParse({ ...edge, key }).success).toBe(false);
+    }
+    for (const change of [{ shortcodes: ["a"] }, { shortcodes: ["a", 1] }, { notes: " " }, { notes: null }]) {
+      expect(edgeRecord.safeParse({ ...edge, attributes: { ...edge.attributes, ...change } }).success).toBe(false);
+    }
+    expect(edgeRecord.safeParse({ ...edge, undirected: "false" }).success).toBe(false);
+  });
+
+  it("validates the nested identity, exact spellings and surname groups", () => {
+    const character = sample().nodes[0]!;
+    const { attributes } = character;
+    for (const change of [
+      { kind: "ANGELS" }, { shortcode: "Bad Code" }, { notes: " " }, { aliases: ["A", "A"] },
+      { aliases: [1] }, { evageeksSlug: "/root" }, { evageeksSlug: "Bad Slug" }, { evageeksSlug: "https://example.org" },
+      { color: "#123456" },
+    ]) {
+      const identity = { ...attributes.identity, ...change };
+      expect(nodeRecord.safeParse({ ...character, attributes: { ...attributes, identity } }).success).toBe(false);
+    }
+    const surname = { ...attributes.identity, kind: "MAGI" };
+    expect(nodeRecord.safeParse({ ...character, attributes: { ...attributes, surname } }).success).toBe(false);
+  });
+
+  it("requires sourced gates in both directions and validates episode bounds", () => {
+    const input = sample();
+    for (const entity of [input.nodes[0]!, input.edges[0]!]) {
+      entity.attributes.revealedAtSource = "Evidence";
+      expect(() => buildGraph(input)).toThrow("Provide both");
+      for (const episode of [-1, 0, 1.1, 27]) {
+        entity.attributes.revealedAt = { kind: "ep", episode };
+        expect(() => buildGraph(input)).toThrow("episode");
+      }
+      entity.attributes.revealedAt = { kind: "ep", episode: 26 };
+      delete entity.attributes.revealedAtSource;
+      expect(() => buildGraph(input)).toThrow("revealedAtSource");
+      delete entity.attributes.revealedAt;
+    }
+  });
+
+  it("enforces the finale tag gate, valid tags and one tag per ID", () => {
+    const node = sample().nodes[0]!;
+    for (const tags of [
+      [{ id: "child" }, { id: "child", revealedAt: { kind: "ep", episode: 7 } }],
+      [{ id: "dies-by-end-of-series" }],
+      [{ id: "dies-by-end-of-series", revealedAt: { kind: "ep", episode: 26 } }],
+      [{ id: "unknown" }],
+    ]) {
+      expect(nodeRecord.safeParse({ ...node, attributes: { ...node.attributes, tags } }).success).toBe(false);
+    }
+  });
+
+  it("rejects non-JSON extensions, cyclic metadata, unsafe names and invalid namespaces", () => {
+    const cycle: Record<string, unknown> = {};
+    cycle["self"] = cycle;
+    for (const value of [
+      { research: 1n }, { research: NaN }, { research: new Date() }, { research: [undefined] }, { "bad namespace": {} },
+      JSON.parse('{"research":[{"__proto__":42}]}'), { research: cycle },
+    ]) {
+      expect(extensions.safeParse(value).success).toBe(false);
+    }
+  });
+});

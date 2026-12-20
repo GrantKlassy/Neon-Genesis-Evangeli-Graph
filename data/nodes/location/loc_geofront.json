@@ -1,0 +1,20 @@
+{
+  "key": "loc_geofront",
+  "attributes": {
+    "kind": "location",
+    "displayName": "Geofront (Location)",
+    "name": "Geofront",
+    "notes": "Cavernous green-tinted void beneath Tokyo-3. Houses NERV HQ.",
+    "identity": {
+      "shortcode": "geofront",
+      "kind": "LOCATIONS",
+      "displayName": "Geofront",
+      "aliases": [
+        "Geofront",
+        "Geo-Front"
+      ],
+      "notes": "Cavernous green-tinted void beneath Tokyo-3. Houses NERV HQ; revealed late in the show to be the upper hull of the Black Moon.",
+      "evageeksSlug": "Geofront"
+    }
+  }
+}

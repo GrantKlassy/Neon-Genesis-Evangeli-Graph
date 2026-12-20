@@ -1,0 +1,25 @@
+{
+  "key": "concept_dummy_plug",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Dummy Plug",
+    "name": "Dummy Plug",
+    "notes": "Autopilot module that runs an EVA on a captive copy of someone's psyche. Crushes Unit-03 with Toji aboard --- the Bardiel kill.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 18
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Dummy_Plug --- 'Nerv successfully uses it only once, when Gendo has it seize control of Eva-01 from Shinji in Episode 18'",
+    "identity": {
+      "shortcode": "dummyPlug",
+      "kind": "CONCEPTS",
+      "displayName": "Dummy Plug",
+      "aliases": [
+        "Dummy Plug",
+        "Dummy System"
+      ],
+      "notes": "Autopilot module that runs an EVA on a captive copy of someone's psyche. Unit-01 under Dummy Plug control crushes Unit-03 with Toji aboard --- the Bardiel kill.",
+      "evageeksSlug": "Dummy_Plug"
+    }
+  }
+}

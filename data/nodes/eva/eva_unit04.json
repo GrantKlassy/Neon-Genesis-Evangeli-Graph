@@ -1,0 +1,27 @@
+{
+  "key": "eva_unit04",
+  "attributes": {
+    "kind": "eva",
+    "displayName": "Unit-04",
+    "name": "Unit-04",
+    "number": 4,
+    "notes": "Silver prototype. Lost with the Nevada branch in the S2 engine experiment.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 18
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-04 --- the S² engine experiment / Nevada-branch loss is referenced in Ep. 18",
+    "identity": {
+      "shortcode": "unit04",
+      "kind": "EVA",
+      "displayName": "Unit-04 (Lost)",
+      "aliases": [
+        "Unit-04",
+        "Unit 04",
+        "EVA-04"
+      ],
+      "notes": "Silver prototype. Lost with the Nevada branch in the S2 engine experiment.",
+      "evageeksSlug": "Evangelion_Unit-04"
+    }
+  }
+}

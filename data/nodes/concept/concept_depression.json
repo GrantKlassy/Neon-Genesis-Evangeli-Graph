@@ -1,0 +1,18 @@
+{
+  "key": "concept_depression",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Depression",
+    "name": "Depression",
+    "notes": "Shinji's defining affliction. 'I mustn't run away' as a depressive command. The bathwater stillness, the LCL passivity, the Ep. 16 acceptance of being eaten by Leliel, the Ep. 24 'I don't want to do anything' bath scene with Kaworu, the Ep. 25-26 closing surrender. He carries it the entire run and never names it.",
+    "identity": {
+      "shortcode": "depression",
+      "kind": "CONCEPTS",
+      "displayName": "Depression",
+      "aliases": [
+        "Depression"
+      ],
+      "notes": "Shinji's defining affliction. The 'I mustn't run away' as a depressive command, the bathwater stillness, the LCL passivity, the closing 'show me your truth' surrender."
+    }
+  }
+}

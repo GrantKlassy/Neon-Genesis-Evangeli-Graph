@@ -1,0 +1,21 @@
+{
+  "key": "concept_at_field",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "AT Field",
+    "name": "AT Field",
+    "notes": "Absolute Terror Field. The wall between self and other. Angels project them as visible hexagonal red shields; EVAs neutralize an angel's field with their own and punch through. Late in the show the term widens to mean the same wall every person builds against every other person.",
+    "identity": {
+      "shortcode": "atField",
+      "kind": "CONCEPTS",
+      "displayName": "AT Field",
+      "aliases": [
+        "AT Field",
+        "AT-Field",
+        "Absolute Terror Field"
+      ],
+      "notes": "Absolute Terror Field. Hexagonal red barrier projected by every soul.",
+      "evageeksSlug": "A.T._Field"
+    }
+  }
+}

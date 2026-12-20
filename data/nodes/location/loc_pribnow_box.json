@@ -1,0 +1,25 @@
+{
+  "key": "loc_pribnow_box",
+  "attributes": {
+    "kind": "location",
+    "displayName": "Pribnow Box (Location)",
+    "name": "Pribnow Box",
+    "notes": "Test facility deep inside NERV HQ. Houses the Evangelion simulation bodies and their plug controls. Iruel infiltrates the building through a contaminated 87th protein wall installed here in Ep. 13.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 13
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Pribnow_box --- the test facility Iruel infiltrates in Ep. 13 ('Lilliputian Hitcher')",
+    "identity": {
+      "shortcode": "pribnowBox",
+      "kind": "LOCATIONS",
+      "displayName": "Pribnow Box",
+      "aliases": [
+        "Pribnow Box",
+        "Sigma Unit"
+      ],
+      "notes": "Test facility deep inside NERV HQ that houses the Evangelion simulation bodies and their plug controls. Iruel infiltrates NERV through a contaminated 87th protein wall installed here in Ep. 13. Named after the prokaryote DNA promoter site --- biology nerds, not theologians.",
+      "evageeksSlug": "Pribnow_box"
+    }
+  }
+}

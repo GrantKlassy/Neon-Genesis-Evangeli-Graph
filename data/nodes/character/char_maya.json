@@ -1,0 +1,21 @@
+{
+  "key": "char_maya",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Maya Ibuki",
+    "role": "Bridge crew (sync ratio console)",
+    "notes": "Lt. Ibuki. Watches the sync-ratio readouts, adores Ritsuko, breaks down at the worst moments.",
+    "identity": {
+      "shortcode": "maya",
+      "kind": "CHARACTERS",
+      "displayName": "Maya Ibuki",
+      "aliases": [
+        "Maya",
+        "Maya Ibuki",
+        "Ibuki Maya"
+      ],
+      "notes": "First Lieutenant. Bridge crew, Ritsuko's protege, mans the sync-ratio console. Dependable softie of the bridge trio.",
+      "evageeksSlug": "Maya_Ibuki"
+    }
+  }
+}

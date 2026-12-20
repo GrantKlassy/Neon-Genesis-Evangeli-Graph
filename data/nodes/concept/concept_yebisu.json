@@ -1,0 +1,24 @@
+{
+  "key": "concept_yebisu",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Yebisu",
+    "name": "Yebisu",
+    "notes": "Misato's drink. A 500ml gold-label can opened over the head, drained in three seconds flat, finished with the loudest 'PUHAAA!' on Japanese television. Load-bearing structural element of the Katsuragi apartment.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 2
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Misato_Katsuragi --- Misato's Yebisu can introduces the apartment in Ep. 2",
+    "identity": {
+      "shortcode": "yebisu",
+      "kind": "CONCEPTS",
+      "displayName": "Yebisu",
+      "aliases": [
+        "Yebisu",
+        "Yebisu beer"
+      ],
+      "notes": "Misato's drink. A 500ml gold-label can opened over the head, drained in three seconds flat, followed by the most theatrical 'PUHAAA!' on Japanese television. Basically a load-bearing structural element of the Katsuragi apartment."
+    }
+  }
+}

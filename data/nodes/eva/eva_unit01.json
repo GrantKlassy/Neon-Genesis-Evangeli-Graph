@@ -1,0 +1,22 @@
+{
+  "key": "eva_unit01",
+  "attributes": {
+    "kind": "eva",
+    "displayName": "Unit-01",
+    "name": "Unit-01",
+    "number": 1,
+    "notes": "Test type. Iconic violet body, green chest plate, single orange horn. The temperamental one --- it sometimes moves without input from the bridge. Shinji's unit.",
+    "identity": {
+      "shortcode": "unit01",
+      "kind": "EVA",
+      "displayName": "Unit-01 (Test Type)",
+      "aliases": [
+        "Unit-01",
+        "Unit 01",
+        "EVA-01"
+      ],
+      "notes": "Shinji's EVA. Iconic purple body, green chest plate, single orange horn.",
+      "evageeksSlug": "Evangelion_Unit-01"
+    }
+  }
+}

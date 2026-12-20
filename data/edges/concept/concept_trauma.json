@@ -1,0 +1,105 @@
+[
+  {
+    "key": "concept_trauma--afflicts--char_asuka",
+    "source": "concept_trauma",
+    "target": "char_asuka",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "trauma",
+        "asuka"
+      ],
+      "notes": "The doll. The hospital. The mother who didn't recognize her. Asuka's whole sync ratio collapses around it in Ep. 22.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 22
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Arael --- the Kyoko trauma surfaces under Arael's mind-attack (Ep. 22)"
+    }
+  },
+  {
+    "key": "concept_trauma--afflicts--char_gendo",
+    "source": "concept_trauma",
+    "target": "char_gendo",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "trauma",
+        "gendo"
+      ],
+      "notes": "The contact experiment took Yui whole while he watched. Every gloved-hand silence after is the same room.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 20
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Yui_Ikari --- Gendo's witnessing of the contact experiment surfaces in Ep. 20"
+    }
+  },
+  {
+    "key": "concept_trauma--afflicts--char_misato",
+    "source": "concept_trauma",
+    "target": "char_misato",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "trauma",
+        "misato"
+      ],
+      "notes": "Sole survivor of the Katsuragi Expedition. Mute for years after Second Impact. The Yebisu and the Kaji are the painkiller.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 12
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Misato_Katsuragi --- the Antarctica survival trauma surfaces in Ep. 12"
+    }
+  },
+  {
+    "key": "concept_trauma--afflicts--char_rei",
+    "source": "concept_trauma",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "trauma",
+        "rei"
+      ],
+      "notes": "Strangled by Naoko in 2010, replaced after each death --- the trauma is being replaceable.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Naoko strangling Rei is the Director's Cut backstory drop"
+    }
+  },
+  {
+    "key": "concept_trauma--afflicts--char_ritsuko",
+    "source": "concept_trauma",
+    "target": "char_ritsuko",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "trauma",
+        "ritsuko"
+      ],
+      "notes": "Mother's suicide, mother's affair, the role she stepped into. Ritsuko inherits Naoko's place in Gendo's bed and at the Magi terminal.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ritsuko_Akagi --- the Naoko backstory surfaces in Ep. 21"
+    }
+  },
+  {
+    "key": "concept_trauma--afflicts--char_shinji",
+    "source": "concept_trauma",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "trauma",
+        "shinji"
+      ],
+      "notes": "Watched Unit-01 swallow his mother at age four. Carries it into every entry plug."
+    }
+  }
+]

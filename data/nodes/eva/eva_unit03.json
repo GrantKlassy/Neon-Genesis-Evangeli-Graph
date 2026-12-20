@@ -1,0 +1,27 @@
+{
+  "key": "eva_unit03",
+  "attributes": {
+    "kind": "eva",
+    "displayName": "Unit-03",
+    "name": "Unit-03",
+    "number": 3,
+    "notes": "Black-bodied production EVA shipped from the NERV-2 (US) branch in Ep. 17. Activated inside a Matsushiro test cage in Ep. 18 --- the activation goes wrong from the first second and Unit-01 is sent in to handle it.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 17
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-03 --- ships from the US branch in Ep. 17 (the Fourth Child reveal episode), activated in Ep. 18",
+    "identity": {
+      "shortcode": "unit03",
+      "kind": "EVA",
+      "displayName": "Unit-03 (Bardiel host)",
+      "aliases": [
+        "Unit-03",
+        "Unit 03",
+        "EVA-03"
+      ],
+      "notes": "Toji's EVA. Black body, possessed by the 13th Angel Bardiel on activation.",
+      "evageeksSlug": "Evangelion_Unit-03"
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "key": "event_operation_yashima",
+  "attributes": {
+    "kind": "event",
+    "displayName": "Operation Yashima",
+    "name": "Operation Yashima",
+    "notes": "Ep. 6. Every spare watt in the Japanese archipelago drains into a single positron rifle so Unit-01 can shoot the Fifth Angel through the head from outside its AT field range. Rei in Unit-00 holds the heat shield, Shinji takes the shot, and the show stops being about giant robots and starts being about the kids.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 6
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Operation_Yashima --- the positron sniper op against Ramiel that defines Ep. 6",
+    "identity": {
+      "shortcode": "operationYashima",
+      "kind": "EVENTS",
+      "displayName": "Operation Yashima",
+      "aliases": [
+        "Operation Yashima",
+        "Yashima Operation"
+      ],
+      "notes": "Ep. 6. Every spare watt of electricity in the Japanese archipelago drains into a single positron rifle so Unit-01 can shoot the Fifth Angel through the head from outside its AT field. Rei in Unit-00 holds the heat shield. The first time the show stops being about the giant robots and starts being about the kids.",
+      "evageeksSlug": "Operation_Yashima"
+    }
+  }
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "key": "concept_at_field--caused--concept_third_impact",
+    "source": "concept_at_field",
+    "target": "concept_third_impact",
+    "attributes": {
+      "kind": "caused",
+      "shortcodes": [
+        "atField",
+        "thirdImpact"
+      ],
+      "notes": "Third Impact IS the collapse of every A.T. Field at once --- the Anti-A.T.-Field reverts all of humanity to LCL.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/A.T._Field --- the Rei/Adam/Lilith being generates 'a massive Anti A.T. Field which neutralizes all A.T. Fields across the world, causing all of humanity to revert into [...] LCL'"
+    }
+  },
+  {
+    "key": "concept_at_field--concept_link--concept_hedgehogs_dilemma",
+    "source": "concept_at_field",
+    "target": "concept_hedgehogs_dilemma",
+    "attributes": {
+      "kind": "concept_link",
+      "shortcodes": [
+        "atField",
+        "hedgehogsDilemma"
+      ],
+      "notes": "Every person's A.T. Field is the wall the Hedgehog's Dilemma names --- it 'holds individual beings' egos together, separating individuals.' (wiki/A.T._Field)"
+    }
+  },
+  {
+    "key": "concept_at_field--concept_link--concept_human_instrumentality",
+    "source": "concept_at_field",
+    "target": "concept_human_instrumentality",
+    "attributes": {
+      "kind": "concept_link",
+      "shortcodes": [
+        "atField",
+        "humanInstrumentality"
+      ],
+      "notes": "Instrumentality is the deliberate collapse of every A.T. Field at once --- the Anti-A.T.-Field that dissolves the walls between souls.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/A.T._Field --- the EoE Anti-A.T.-Field 'neutralizes all A.T. Fields across the world'; Instrumentality is the project that wields it"
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--angel_03_sachiel",
+    "source": "concept_at_field",
+    "target": "angel_03_sachiel",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "sachiel"
+      ],
+      "notes": "Sachiel raises an octahedral A.T. Field over Tokyo-3 in the Ep. 1 cold open --- the first Absolute Terror Field the series ever shows."
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--angel_05_ramiel",
+    "source": "concept_at_field",
+    "target": "angel_05_ramiel",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "ramiel"
+      ],
+      "notes": "Ramiel carries one of the strongest A.T. Fields of any Angel --- 180 million kilowatts were needed to punch through it at Operation Yashima.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 5
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ramiel --- 'one of the strongest A.T. Fields of all the Angels'"
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--angel_18_lilim",
+    "source": "concept_at_field",
+    "target": "angel_18_lilim",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "lilim"
+      ],
+      "notes": "Every one of the Lilim manifests a personal A.T. Field --- the wall between souls that Instrumentality collapses all at once.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/A.T._Field --- the Anti-A.T.-Field 'neutralizes all A.T. Fields across the world,' i.e. every human's own field"
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--char_kaworu",
+    "source": "concept_at_field",
+    "target": "char_kaworu",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "kaworu"
+      ],
+      "notes": "Kaworu controls his A.T. Field at will --- the only being who lowers it consciously, letting Unit-01 close its hand around him.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 24
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- the Seventeenth Angel manipulates his A.T. Field and drops it of his own accord (Ep. 24)"
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--char_rei",
+    "source": "concept_at_field",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "rei"
+      ],
+      "notes": "Rei-as-Lilith generates the Anti-A.T. Field that dissolves every barrier at Third Impact --- the field made absolute.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/A.T._Field --- the Rei/Adam/Lilith being generates 'a massive Anti A.T. Field which neutralizes all A.T. Fields across the world'"
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--eva_unit00",
+    "source": "concept_at_field",
+    "target": "eva_unit00",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "unit00"
+      ],
+      "notes": "Unit-00 projects its own A.T. Field --- Rei deploys it as a heat shield at Operation Yashima and as a barrier across the show."
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--eva_unit01",
+    "source": "concept_at_field",
+    "target": "eva_unit01",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "unit01"
+      ],
+      "notes": "Evangelions project an A.T. Field of their own --- the same barrier the Angels manifest, strong enough to erode an Angel's field on contact and punch through. (wiki/A.T._Field)"
+    }
+  },
+  {
+    "key": "concept_at_field--manifests--eva_unit02",
+    "source": "concept_at_field",
+    "target": "eva_unit02",
+    "attributes": {
+      "kind": "manifests",
+      "shortcodes": [
+        "atField",
+        "unit02"
+      ],
+      "notes": "Unit-02 deploys an A.T. Field of its own and erodes an Angel's field on contact --- standard Evangelion ordnance.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/A.T._Field --- Evangelions manifest A.T. Fields like the Angels they fight"
+    }
+  }
+]

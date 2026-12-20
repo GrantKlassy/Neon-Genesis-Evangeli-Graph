@@ -1,0 +1,26 @@
+{
+  "key": "angel_10_sahaquiel",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Sahaquiel",
+    "name": "Sahaquiel",
+    "number": 10,
+    "introducedEpisode": "Ep. 12",
+    "notes": "Orbital angel that body-checks Tokyo-3. Caught by all three EVAs.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 12
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Sahaquiel --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "sahaquiel",
+      "kind": "ANGELS",
+      "displayName": "Sahaquiel (10th Angel)",
+      "aliases": [
+        "Sahaquiel"
+      ],
+      "notes": "Orbital angel that body-checks Tokyo-3. Caught by all three EVAs.",
+      "evageeksSlug": "Sahaquiel"
+    }
+  }
+}

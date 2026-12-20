@@ -1,0 +1,19 @@
+[
+  {
+    "key": "concept_lcl--concept_link--concept_third_impact",
+    "source": "concept_lcl",
+    "target": "concept_third_impact",
+    "attributes": {
+      "kind": "concept_link",
+      "shortcodes": [
+        "lcl",
+        "thirdImpact"
+      ],
+      "notes": "LCL is the medium of Third Impact --- humanity dissolves into Tang during Instrumentality.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "Inherits Third Impact's EoE gate; LCL = Tang is the Instrumentality medium"
+    }
+  }
+]

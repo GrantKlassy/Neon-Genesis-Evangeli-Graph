@@ -1,0 +1,109 @@
+[
+  {
+    "key": "org_seele--caused--concept_human_instrumentality",
+    "source": "org_seele",
+    "target": "concept_human_instrumentality",
+    "attributes": {
+      "kind": "caused",
+      "shortcodes": [
+        "seele",
+        "humanInstrumentality"
+      ],
+      "notes": "SEELE owns the Instrumentality Project blueprint.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_14 --- SEELE's Human Instrumentality Committee meets on screen for the first time"
+    }
+  },
+  {
+    "key": "org_seele--event_context--event_second_impact",
+    "source": "org_seele",
+    "target": "event_second_impact",
+    "attributes": {
+      "kind": "event_context",
+      "shortcodes": [
+        "seele",
+        "secondImpact"
+      ],
+      "notes": "SEELE engineered Second Impact through the Adam contact experiment and buried it under a meteorite cover story.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Second_Impact --- Second Impact was deliberately triggered under SEELE's direction and concealed"
+    }
+  },
+  {
+    "key": "org_seele--institutional_link--org_nerv",
+    "source": "org_seele",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "institutional_link",
+      "shortcodes": [
+        "seele",
+        "nerv"
+      ],
+      "notes": "SEELE is NERV's parent committee.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "Inherits SEELE's Ep. 14 gate"
+    }
+  },
+  {
+    "key": "org_seele--scenario--concept_dead_sea_scrolls",
+    "source": "org_seele",
+    "target": "concept_dead_sea_scrolls",
+    "attributes": {
+      "kind": "scenario",
+      "shortcodes": [
+        "seele",
+        "deadSeaScrolls"
+      ],
+      "notes": "SEELE's scenario is whatever the Dead Sea Scrolls predict.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "Inherits SEELE + Dead Sea Scrolls Ep. 14 gates"
+    }
+  },
+  {
+    "key": "org_seele--scenario--concept_sound_only",
+    "source": "org_seele",
+    "target": "concept_sound_only",
+    "attributes": {
+      "kind": "scenario",
+      "shortcodes": [
+        "seele",
+        "soundOnly"
+      ],
+      "notes": "SEELE conducts every meeting through the SOUND ONLY monoliths.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "Inherits SEELE + SOUND ONLY Ep. 14 gates"
+    }
+  },
+  {
+    "key": "org_seele--scenario--concept_third_impact",
+    "source": "org_seele",
+    "target": "concept_third_impact",
+    "attributes": {
+      "kind": "scenario",
+      "shortcodes": [
+        "seele",
+        "thirdImpact"
+      ],
+      "notes": "SEELE's whole scenario drives toward a controlled Third Impact --- Instrumentality on their terms.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Human_Instrumentality_Project --- 'the forced evolution of humanity through bringing about Third Impact under their own control'"
+    }
+  }
+]

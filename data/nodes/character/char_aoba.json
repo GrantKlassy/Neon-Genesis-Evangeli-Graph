@@ -1,0 +1,21 @@
+{
+  "key": "char_aoba",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Shigeru Aoba",
+    "role": "Bridge crew (sensors / comms)",
+    "notes": "Lt. Aoba. Sensor officer with the longest hair on the bridge; plays guitar between angel attacks.",
+    "identity": {
+      "shortcode": "aoba",
+      "kind": "CHARACTERS",
+      "displayName": "Shigeru Aoba",
+      "aliases": [
+        "Aoba",
+        "Shigeru Aoba",
+        "Aoba Shigeru"
+      ],
+      "notes": "First Lieutenant. Bridge crew, sensor officer, plays guitar between angel attacks. Long hair on the bridge.",
+      "evageeksSlug": "Shigeru_Aoba"
+    }
+  }
+}

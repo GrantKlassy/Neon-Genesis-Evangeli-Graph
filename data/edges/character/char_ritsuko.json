@@ -1,0 +1,154 @@
+[
+  {
+    "key": "char_ritsuko--angel_encounter--angel_11_iruel",
+    "source": "char_ritsuko",
+    "target": "angel_11_iruel",
+    "attributes": {
+      "kind": "angel_encounter",
+      "shortcodes": [
+        "ritsuko",
+        "iruel"
+      ],
+      "notes": "Ritsuko defeated Iruel by self-reprogramming the Magi from inside (Ep. 13) --- the only canonical kill without an EVA on the kill chain.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Iruel --- 'Ritsuko Akagi defeats Iruel by self-modifying Casper-3 to attack Iruel from within' (Ep. 13)"
+    }
+  },
+  {
+    "key": "char_ritsuko--member_of_family--family_akagi",
+    "source": "char_ritsuko",
+    "target": "family_akagi",
+    "attributes": {
+      "kind": "member_of_family",
+      "shortcodes": [
+        "ritsuko",
+        "akagi"
+      ],
+      "notes": "Ritsuko Akagi --- NERV chief scientist, Naoko's daughter."
+    }
+  },
+  {
+    "key": "char_ritsuko--member_of_org--org_nerv",
+    "source": "char_ritsuko",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "ritsuko",
+        "nerv"
+      ],
+      "notes": "Ritsuko Akagi --- NERV Chief Scientist."
+    }
+  },
+  {
+    "key": "char_ritsuko--operates--magi_balthasar",
+    "source": "char_ritsuko",
+    "target": "magi_balthasar",
+    "attributes": {
+      "kind": "operates",
+      "shortcodes": [
+        "ritsuko",
+        "balthasar"
+      ],
+      "notes": "Ritsuko operates Balthasar --- the Mother console.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "Inherits Magi Ep. 13 gate; Ritsuko's operator role established alongside the personality-split exposition"
+    }
+  },
+  {
+    "key": "char_ritsuko--operates--magi_casper",
+    "source": "char_ritsuko",
+    "target": "magi_casper",
+    "attributes": {
+      "kind": "operates",
+      "shortcodes": [
+        "ritsuko",
+        "casper"
+      ],
+      "notes": "Ritsuko inherited Naoko's role and operates Casper --- she reprograms it from inside to defeat Iruel (Ep. 13).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_13 --- Ritsuko's reprogramming of Casper to attack Iruel from within establishes the operator role"
+    }
+  },
+  {
+    "key": "char_ritsuko--operates--magi_melchior",
+    "source": "char_ritsuko",
+    "target": "magi_melchior",
+    "attributes": {
+      "kind": "operates",
+      "shortcodes": [
+        "ritsuko",
+        "melchior"
+      ],
+      "notes": "Ritsuko operates Melchior --- the Scientist console.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "Inherits Magi Ep. 13 gate; Ritsuko's operator role established alongside the personality-split exposition"
+    }
+  },
+  {
+    "key": "char_ritsuko--relationship--char_gendo",
+    "source": "char_ritsuko",
+    "target": "char_gendo",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "ritsuko",
+        "gendo"
+      ],
+      "notes": "Ritsuko Akagi's affair with Gendo --- the daughter retracing her mother's steps. Ends in 'I've been discarded' (Ep. 23).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 23
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ritsuko_Akagi --- the Ritsuko/Gendo affair surfaces alongside the Ep. 23 'Rei III' tank-room destruction"
+    }
+  },
+  {
+    "key": "char_ritsuko--relationship--char_kaji",
+    "source": "char_ritsuko",
+    "target": "char_kaji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "ritsuko",
+        "kaji"
+      ],
+      "notes": "Ritsuko knew Kaji at Tokyo-2 college as Misato's boyfriend --- the third corner of the university triangle.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ritsuko_Akagi --- 'Ritsuko met Misato Katsuragi in college at Tokyo-2, as well as Misato's boyfriend Ryoji Kaji'"
+    }
+  },
+  {
+    "key": "char_ritsuko--relationship--char_rei",
+    "source": "char_ritsuko",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "ritsuko",
+        "rei"
+      ],
+      "notes": "Ritsuko maintains the Rei clones --- and in Ep. 23 destroys the Dummy Plant tank of spare Reis, insisting what she really killed was Rei, her rival.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 23
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ritsuko_Akagi --- 'Ritsuko destroyed the Dummy System and with it the mindless Rei clones'"
+    }
+  }
+]

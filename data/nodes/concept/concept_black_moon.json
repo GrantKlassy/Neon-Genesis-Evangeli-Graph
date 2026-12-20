@@ -1,0 +1,23 @@
+{
+  "key": "concept_black_moon",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Black Moon",
+    "name": "Black Moon",
+    "notes": "The egg-shaped vessel buried under Tokyo-3. The Geofront is its hollow upper shell; Lilith was its passenger. Named in End of Evangelion.",
+    "revealedAt": {
+      "kind": "eoe"
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Black_Moon --- 'In Episode 26', the Black Moon emerged out of the ground' (EoE)",
+    "identity": {
+      "shortcode": "blackMoon",
+      "kind": "CONCEPTS",
+      "displayName": "Black Moon",
+      "aliases": [
+        "Black Moon"
+      ],
+      "notes": "The egg-shaped vessel buried under Tokyo-3. The Geofront is its hollow upper shell; Lilith was its passenger.",
+      "evageeksSlug": "Black_Moon"
+    }
+  }
+}

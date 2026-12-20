@@ -1,0 +1,149 @@
+[
+  {
+    "key": "char_misato--activity_at--loc_antarctica",
+    "source": "char_misato",
+    "target": "loc_antarctica",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "misato",
+        "antarctica"
+      ],
+      "notes": "Misato was at Antarctica during Second Impact --- her father sealed her in an escape pod.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "Inherits Antarctica's Ep. 21 gate; Misato's flashback lands here"
+    }
+  },
+  {
+    "key": "char_misato--activity_at--loc_central_dogma",
+    "source": "char_misato",
+    "target": "loc_central_dogma",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "misato",
+        "centralDogma"
+      ],
+      "notes": "Misato directs every Angel operation from Central Dogma as Operations Director."
+    }
+  },
+  {
+    "key": "char_misato--event_context--event_second_impact",
+    "source": "char_misato",
+    "target": "event_second_impact",
+    "attributes": {
+      "kind": "event_context",
+      "shortcodes": [
+        "misato",
+        "secondImpact"
+      ],
+      "notes": "Misato survived Second Impact at Antarctica --- the sole survivor of the Katsuragi Expedition.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 12
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Misato_Katsuragi --- 'sole survivor of his expedition, otherwise wiped out as a result of Second Impact'"
+    }
+  },
+  {
+    "key": "char_misato--member_of_org--org_nerv",
+    "source": "char_misato",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "misato",
+        "nerv"
+      ],
+      "notes": "Misato Katsuragi --- NERV Operations Director."
+    }
+  },
+  {
+    "key": "char_misato--motif--concept_yebisu",
+    "source": "char_misato",
+    "target": "concept_yebisu",
+    "attributes": {
+      "kind": "motif",
+      "shortcodes": [
+        "misato",
+        "yebisu"
+      ],
+      "notes": "Misato opens a Yebisu over her head every other scene in the apartment.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 2
+      },
+      "revealedAtSource": "Inherits Yebisu Ep. 2 first-appearance gate"
+    }
+  },
+  {
+    "key": "char_misato--relationship--char_asuka",
+    "source": "char_misato",
+    "target": "char_asuka",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "misato",
+        "asuka"
+      ],
+      "notes": "Asuka moves into Misato's apartment in Ep. 9 ('Both of you, dance!').",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 9
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_09 --- Asuka moves into the Katsuragi apartment for the synchronized-dance training arc"
+    }
+  },
+  {
+    "key": "char_misato--relationship--char_kaji",
+    "source": "char_misato",
+    "target": "char_kaji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "misato",
+        "kaji"
+      ],
+      "notes": "Misato and Kaji --- exes from college.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ryoji_Kaji --- Ep. 8 reintroduction reveals their college relationship"
+    }
+  },
+  {
+    "key": "char_misato--relationship--char_ritsuko",
+    "source": "char_misato",
+    "target": "char_ritsuko",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "misato",
+        "ritsuko"
+      ],
+      "notes": "College friends from Tokyo-2 (where Misato was dating Kaji). The bridge's operations/science double act, drifting apart as Ritsuko keeps NERV's secrets. (wiki/Ritsuko_Akagi)"
+    }
+  },
+  {
+    "key": "char_misato--relationship--char_shinji",
+    "source": "char_misato",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "misato",
+        "shinji"
+      ],
+      "notes": "Misato is Shinji's guardian --- he moves into her apartment in Ep. 2.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 2
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Misato_Katsuragi --- Shinji moves into the Katsuragi apartment in Ep. 2 ('The Beast')"
+    }
+  }
+]

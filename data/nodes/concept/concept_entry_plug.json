@@ -1,0 +1,19 @@
+{
+  "key": "concept_entry_plug",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Entry Plug",
+    "name": "Entry Plug",
+    "notes": "Cylindrical capsule a pilot rides in. Slots into the EVA's spine, floods with LCL, transmits the pilot's nerves to the unit's body.",
+    "identity": {
+      "shortcode": "entryPlug",
+      "kind": "CONCEPTS",
+      "displayName": "Entry Plug",
+      "aliases": [
+        "Entry Plug"
+      ],
+      "notes": "The cylindrical capsule a pilot rides in. Slots into the EVA's spine, floods with LCL, transmits the pilot's nerves to the unit's giant body.",
+      "evageeksSlug": "Entry_Plug"
+    }
+  }
+}

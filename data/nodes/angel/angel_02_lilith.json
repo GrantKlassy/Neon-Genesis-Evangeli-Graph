@@ -1,0 +1,26 @@
+{
+  "key": "angel_02_lilith",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Lilith",
+    "name": "Lilith",
+    "number": 2,
+    "introducedEpisode": "Backstory / Ep. 23",
+    "notes": "Second Angel. Crucified at the bottom of NERV's Terminal Dogma, with the Lance of Longinus pinning her to the wall.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 23
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Lilith --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "lilith",
+      "kind": "ANGELS",
+      "displayName": "Lilith (2nd Angel)",
+      "aliases": [
+        "Lilith"
+      ],
+      "notes": "Second Angel. Crucified at the bottom of NERV in Terminal Dogma.",
+      "evageeksSlug": "Lilith"
+    }
+  }
+}

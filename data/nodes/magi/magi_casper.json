@@ -1,0 +1,26 @@
+{
+  "key": "magi_casper",
+  "attributes": {
+    "kind": "magi",
+    "displayName": "Casper-3",
+    "name": "Casper-3",
+    "personality": "Woman",
+    "notes": "Carries the Woman aspect. The terminal-green default Magi node.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 13
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_13 --- Ritsuko's Iruel-attack monologue exposes the three personality fragments (Woman / Scientist / Mother)",
+    "identity": {
+      "shortcode": "casper",
+      "kind": "MAGI",
+      "displayName": "Casper-3",
+      "aliases": [
+        "Casper",
+        "Casper-3"
+      ],
+      "notes": "Magi node carrying Naoko Akagi's woman personality. Default terminal green.",
+      "evageeksSlug": "Magi"
+    }
+  }
+}

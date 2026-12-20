@@ -1,0 +1,21 @@
+{
+  "key": "angel_03_sachiel",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Sachiel",
+    "name": "Sachiel",
+    "number": 3,
+    "introducedEpisode": "Ep. 1",
+    "notes": "First Angel encountered on screen --- bone-mask face, beaked head, broken wings. Walks out of Tokyo Bay onto Tokyo-3 in Ep. 1, the cold open of the entire series. Defeated in Tokyo-3 by Unit-01.",
+    "identity": {
+      "shortcode": "sachiel",
+      "kind": "ANGELS",
+      "displayName": "Sachiel (3rd Angel)",
+      "aliases": [
+        "Sachiel"
+      ],
+      "notes": "First Angel encountered on screen. Defeated in Tokyo-3 by Unit-01.",
+      "evageeksSlug": "Sachiel"
+    }
+  }
+}

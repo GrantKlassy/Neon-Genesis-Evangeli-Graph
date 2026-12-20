@@ -1,0 +1,73 @@
+[
+  {
+    "key": "concept_dummy_plug--equipment_link--char_gendo",
+    "source": "concept_dummy_plug",
+    "target": "char_gendo",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "dummyPlug",
+        "gendo"
+      ],
+      "notes": "Gendo orders the Dummy Plug to seize Unit-01 from Shinji and crush the possessed Unit-03 --- Toji still aboard (Ep. 18).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 18
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Dummy_Plug --- 'Gendo has it seize control of Eva-01 from Shinji in Episode 18'"
+    }
+  },
+  {
+    "key": "concept_dummy_plug--equipment_link--char_rei",
+    "source": "concept_dummy_plug",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "dummyPlug",
+        "rei"
+      ],
+      "notes": "The Dummy Plug runs on Rei-derived psyche copies.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 20
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Dummy_Plug --- the Rei-derived personality data is revealed mid-show; Ep. 20 marks the reveal of Yui-in-Unit-01 / Rei lineage"
+    }
+  },
+  {
+    "key": "concept_dummy_plug--equipment_link--eva_mass_production",
+    "source": "concept_dummy_plug",
+    "target": "eva_mass_production",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "dummyPlug",
+        "massProduction"
+      ],
+      "notes": "The nine Mass Production units fly autonomously on dummy systems --- the Dummy Plug taken to its mass-built conclusion.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/MP_Eva --- the MP series runs on 'dummy systems generated from Kaworu Nagisa's thought patterns'"
+    }
+  },
+  {
+    "key": "concept_dummy_plug--equipment_link--eva_unit01",
+    "source": "concept_dummy_plug",
+    "target": "eva_unit01",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "dummyPlug",
+        "unit01"
+      ],
+      "notes": "Unit-01 under Dummy Plug control destroys the possessed Unit-03.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 18
+      },
+      "revealedAtSource": "Inherits Dummy Plug's Ep. 18 first-use gate"
+    }
+  }
+]

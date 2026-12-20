@@ -1,0 +1,47 @@
+{
+  "key": "char_kaworu",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Kaworu Nagisa",
+    "role": "Fifth Child",
+    "notes": "The Fifth Child. Silver-grey hair, red eyes, calm voice. Arrives in Ep. 24 already knowing things he should not, plays Beethoven from memory, takes a bath with Shinji. The first person to tell Shinji he is loved. Crushed in Unit-01's grip on his own request before the credits roll.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 24
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Kaworu_Nagisa --- arrives in Ep. 24 ('The Final Messenger') as the Fifth Child / Tabris",
+    "tags": [
+      {
+        "id": "child"
+      },
+      {
+        "id": "dies-by-end-of-series",
+        "revealedAt": {
+          "kind": "eoe"
+        }
+      }
+    ],
+    "identity": {
+      "shortcode": "kaworu",
+      "kind": "CHARACTERS",
+      "displayName": "Kaworu Nagisa",
+      "aliases": [
+        "Kaworu",
+        "Kaworu Nagisa",
+        "Nagisa Kaworu",
+        "Fifth Child"
+      ],
+      "notes": "Fifth Child / Tabris. Silver-gray hair, red eyes, light gray plug suit.",
+      "evageeksSlug": "Kaworu_Nagisa"
+    },
+    "surname": {
+      "shortcode": "nagisa",
+      "kind": "CHARACTERS",
+      "displayName": "Nagisa (alias)",
+      "aliases": [
+        "Nagisa"
+      ],
+      "notes": "Surname carried by Kaworu (Fifth Child / Tabris)."
+    }
+  }
+}

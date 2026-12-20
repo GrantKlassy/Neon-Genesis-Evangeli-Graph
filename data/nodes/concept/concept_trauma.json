@@ -1,0 +1,18 @@
+{
+  "key": "concept_trauma",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Trauma",
+    "name": "Trauma",
+    "notes": "Unhealed wounds the cast carries into every interaction. Shinji's father, Asuka's mother, Misato's father, Rei's nature.",
+    "identity": {
+      "shortcode": "trauma",
+      "kind": "CONCEPTS",
+      "displayName": "Trauma",
+      "aliases": [
+        "Trauma"
+      ],
+      "notes": "The unhealed wounds the cast carries --- Shinji's father, Asuka's mother, Misato's father, Rei's nature."
+    }
+  }
+}

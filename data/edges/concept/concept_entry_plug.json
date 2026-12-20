@@ -1,0 +1,59 @@
+[
+  {
+    "key": "concept_entry_plug--equipment_link--concept_lcl",
+    "source": "concept_entry_plug",
+    "target": "concept_lcl",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "entryPlug",
+        "lcl"
+      ],
+      "notes": "The entry plug floods with LCL on activation."
+    }
+  },
+  {
+    "key": "concept_entry_plug--equipment_link--eva_unit00",
+    "source": "concept_entry_plug",
+    "target": "eva_unit00",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "entryPlug",
+        "unit00"
+      ],
+      "notes": "Rei rides an entry plug into Unit-00 --- the capsule slots into the spine and floods with LCL on activation."
+    }
+  },
+  {
+    "key": "concept_entry_plug--equipment_link--eva_unit01",
+    "source": "concept_entry_plug",
+    "target": "eva_unit01",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "entryPlug",
+        "unit01"
+      ],
+      "notes": "The entry plug is the capsule the pilot rides --- it slots into Unit-01's spine and floods with LCL on activation. (wiki/Entry_Plug)"
+    }
+  },
+  {
+    "key": "concept_entry_plug--equipment_link--eva_unit02",
+    "source": "concept_entry_plug",
+    "target": "eva_unit02",
+    "attributes": {
+      "kind": "equipment_link",
+      "shortcodes": [
+        "entryPlug",
+        "unit02"
+      ],
+      "notes": "Asuka's entry plug slots into Unit-02's spine and floods with LCL --- the same capsule every unit uses.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "Inherits Unit-02's Ep. 8 first-appearance gate"
+    }
+  }
+]

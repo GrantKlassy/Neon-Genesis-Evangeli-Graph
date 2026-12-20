@@ -1,0 +1,26 @@
+{
+  "key": "concept_sound_only",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Sound Only",
+    "name": "Sound Only",
+    "notes": "The orange 'SOUND ONLY' monolith. SEELE's twelve members appear to Gendo as numbered red triangles plus this one black-on-orange slab; nobody on the bridge ever sees a face. The most stylish committee meeting in anime.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 14
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_14 --- the SEELE clip-show meeting introduces the SOUND ONLY monolith presentation",
+    "identity": {
+      "shortcode": "soundOnly",
+      "kind": "CONCEPTS",
+      "displayName": "Sound Only",
+      "aliases": [
+        "Sound Only",
+        "SOUND ONLY",
+        "SEELE Monolith"
+      ],
+      "notes": "The orange 'SOUND ONLY' monolith. SEELE's twelve members appear to Gendo as numbered red triangles plus this one black-on-orange slab; nobody on the bridge ever sees a face. The most stylish committee meeting in anime history.",
+      "evageeksSlug": "Seele"
+    }
+  }
+}

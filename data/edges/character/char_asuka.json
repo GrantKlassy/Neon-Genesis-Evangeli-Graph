@@ -1,0 +1,56 @@
+[
+  {
+    "key": "char_asuka--activity_at--loc_mt_asama",
+    "source": "char_asuka",
+    "target": "loc_mt_asama",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "asuka",
+        "mtAsama"
+      ],
+      "notes": "Asuka abseils into the Mt. Asama caldera in heat-resistant Type-D armor to pull the embryonic Sandalphon out of the magma (Ep. 10).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 10
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Sandalphon --- Asuka in Unit-02 descends into the Mt. Asama caldera in Ep. 10"
+    }
+  },
+  {
+    "key": "char_asuka--pilots--eva_unit02",
+    "source": "char_asuka",
+    "target": "eva_unit02",
+    "attributes": {
+      "kind": "pilots",
+      "shortcodes": [
+        "asuka",
+        "unit02"
+      ],
+      "notes": "Asuka pilots Unit-02 (arrives Ep. 8).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "Inherits Asuka and Unit-02 Ep. 8 first-appearance gates"
+    }
+  },
+  {
+    "key": "char_asuka--relationship--char_kyoko",
+    "source": "char_asuka",
+    "target": "char_kyoko",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "asuka",
+        "kyoko"
+      ],
+      "notes": "Asuka's mother --- the doll, the hospital, the 'die with me.' Every Asuka collapse is this wound resurfacing.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 22
+      },
+      "revealedAtSource": "Inherits Kyoko's Ep. 22 first-surfacing gate"
+    }
+  }
+]

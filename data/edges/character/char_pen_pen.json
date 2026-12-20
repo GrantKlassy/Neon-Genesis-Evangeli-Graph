@@ -1,0 +1,15 @@
+[
+  {
+    "key": "char_pen_pen--relationship--char_misato",
+    "source": "char_pen_pen",
+    "target": "char_misato",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "penPen",
+        "misato"
+      ],
+      "notes": "Pen Pen lives in Misato's apartment."
+    }
+  }
+]

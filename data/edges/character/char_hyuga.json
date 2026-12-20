@@ -1,0 +1,41 @@
+[
+  {
+    "key": "char_hyuga--activity_at--loc_central_dogma",
+    "source": "char_hyuga",
+    "target": "loc_central_dogma",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "hyuga",
+        "centralDogma"
+      ],
+      "notes": "Hyuga works the intel and sensors station on the Central Dogma bridge."
+    }
+  },
+  {
+    "key": "char_hyuga--member_of_org--org_nerv",
+    "source": "char_hyuga",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "hyuga",
+        "nerv"
+      ],
+      "notes": "Makoto Hyuga --- NERV bridge crew."
+    }
+  },
+  {
+    "key": "char_hyuga--relationship--char_misato",
+    "source": "char_hyuga",
+    "target": "char_misato",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "hyuga",
+        "misato"
+      ],
+      "notes": "Hyuga carries a quiet crush on Misato across every bridge scene."
+    }
+  }
+]

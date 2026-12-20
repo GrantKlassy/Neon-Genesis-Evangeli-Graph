@@ -1,0 +1,26 @@
+{
+  "key": "char_kensuke",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Kensuke Aida",
+    "role": "Classmate (military otaku)",
+    "notes": "Shinji's classmate. Camera glued to his hand; would trade a kidney to pilot an EVA.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 3
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_03 --- introduces the three classmates (Kensuke, Toji, Hikari)",
+    "identity": {
+      "shortcode": "kensuke",
+      "kind": "CHARACTERS",
+      "displayName": "Kensuke Aida",
+      "aliases": [
+        "Kensuke",
+        "Kensuke Aida",
+        "Aida Kensuke"
+      ],
+      "notes": "Shinji's classmate, military otaku, camera glued to his hand. Desperately wants to pilot an EVA.",
+      "evageeksSlug": "Kensuke_Aida"
+    }
+  }
+}

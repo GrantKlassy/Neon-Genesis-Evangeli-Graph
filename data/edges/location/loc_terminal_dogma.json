@@ -1,0 +1,20 @@
+[
+  {
+    "key": "loc_terminal_dogma--located_in--loc_nerv_hq",
+    "source": "loc_terminal_dogma",
+    "target": "loc_nerv_hq",
+    "attributes": {
+      "kind": "located_in",
+      "shortcodes": [
+        "terminalDogma",
+        "nervHq"
+      ],
+      "notes": "Terminal Dogma is the deepest sublevel of NERV HQ.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 23
+      },
+      "revealedAtSource": "Inherits Terminal Dogma's Ep. 23 first-labeled gate"
+    }
+  }
+]

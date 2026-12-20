@@ -1,0 +1,19 @@
+{
+  "key": "concept_hedgehogs_dilemma",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Hedgehog's Dilemma",
+    "name": "Hedgehog's Dilemma",
+    "notes": "Two hedgehogs huddling for warmth wound each other with their spines --- the closer the cast tries to get, the more they hurt each other. Named in Episode 4.",
+    "identity": {
+      "shortcode": "hedgehogsDilemma",
+      "kind": "CONCEPTS",
+      "displayName": "Hedgehog's Dilemma",
+      "aliases": [
+        "Hedgehog's Dilemma",
+        "Hedgehog Dilemma"
+      ],
+      "notes": "The closer two people draw, the more they hurt each other --- the central interpersonal motif framed in Episode 4."
+    }
+  }
+}

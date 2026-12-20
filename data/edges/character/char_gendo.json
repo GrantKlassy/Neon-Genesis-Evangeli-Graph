@@ -1,0 +1,187 @@
+[
+  {
+    "key": "char_gendo--activity_at--loc_central_dogma",
+    "source": "char_gendo",
+    "target": "loc_central_dogma",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "gendo",
+        "centralDogma"
+      ],
+      "notes": "Gendo presides over Central Dogma from his elevated, steepled-hands command seat."
+    }
+  },
+  {
+    "key": "char_gendo--angel_encounter--angel_01_adam",
+    "source": "char_gendo",
+    "target": "angel_01_adam",
+    "attributes": {
+      "kind": "angel_encounter",
+      "shortcodes": [
+        "gendo",
+        "adam"
+      ],
+      "notes": "Adam is fused into Gendo's right palm --- Kaworu touches it and recognizes Adam's presence (Ep. 24).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 24
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Adam --- Gendo has Adam fused into his right palm; Kaworu confirms its presence on screen via touch in Ep. 24"
+    }
+  },
+  {
+    "key": "char_gendo--member_of_family--family_ikari",
+    "source": "char_gendo",
+    "target": "family_ikari",
+    "attributes": {
+      "kind": "member_of_family",
+      "shortcodes": [
+        "gendo",
+        "ikari"
+      ],
+      "notes": "Gendo Ikari --- NERV commander, Shinji's father."
+    }
+  },
+  {
+    "key": "char_gendo--member_of_org--org_gehirn",
+    "source": "char_gendo",
+    "target": "org_gehirn",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "gendo",
+        "gehirn"
+      ],
+      "notes": "Gendo Ikari --- GEHIRN, then NERV."
+    }
+  },
+  {
+    "key": "char_gendo--member_of_org--org_nerv",
+    "source": "char_gendo",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "gendo",
+        "nerv"
+      ],
+      "notes": "Gendo Ikari --- NERV Commander."
+    }
+  },
+  {
+    "key": "char_gendo--member_of_org--org_seele",
+    "source": "char_gendo",
+    "target": "org_seele",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "gendo",
+        "seele"
+      ],
+      "notes": "Gendo answers to the SEELE committee until he doesn't.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_14 --- SEELE committee + Keel Lorenz on screen for the first time, Gendo's chain-of-command made explicit"
+    }
+  },
+  {
+    "key": "char_gendo--relationship--char_fuyutsuki",
+    "source": "char_gendo",
+    "target": "char_fuyutsuki",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "gendo",
+        "fuyutsuki"
+      ],
+      "notes": "Commander and Sub-Commander. Fuyutsuki has stood at Gendo's shoulder since the GEHIRN days --- the one man who knew Yui and still disagrees with Gendo out loud."
+    }
+  },
+  {
+    "key": "char_gendo--relationship--char_rei",
+    "source": "char_gendo",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "gendo",
+        "rei"
+      ],
+      "notes": "Gendo's pseudo-paternal bond with Rei --- the one person he treats with tenderness.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 5
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- the Gendo-Rei dynamic surfaces during the Ep. 5/6 Ramiel arc"
+    }
+  },
+  {
+    "key": "char_gendo--relationship--char_shinji",
+    "source": "char_gendo",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "gendo",
+        "shinji"
+      ],
+      "notes": "Father and son. Gendo summoned Shinji to Tokyo-3 the day NERV needed a Unit-01 pilot --- the first time he had addressed him in years. The wound the whole show turns on."
+    }
+  },
+  {
+    "key": "char_gendo--scenario--concept_dead_sea_scrolls",
+    "source": "char_gendo",
+    "target": "concept_dead_sea_scrolls",
+    "attributes": {
+      "kind": "scenario",
+      "shortcodes": [
+        "gendo",
+        "deadSeaScrolls"
+      ],
+      "notes": "Gendo runs NERV against SEELE's copy of the Scrolls --- following the scenario right up until he diverges from it.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Gendo_Ikari --- Gendo works from SEELE's Dead Sea Scrolls scenario before breaking with it"
+    }
+  },
+  {
+    "key": "char_gendo--scenario--concept_human_instrumentality",
+    "source": "char_gendo",
+    "target": "concept_human_instrumentality",
+    "attributes": {
+      "kind": "scenario",
+      "shortcodes": [
+        "gendo",
+        "humanInstrumentality"
+      ],
+      "notes": "Gendo lets SEELE think he follows their plan while running his own --- using Instrumentality to reunite with Yui.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 14
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Human_Instrumentality_Project --- 'Gendo allows Seele to believe he is following their plan, but actually sticks to his own: he wishes to use Instrumentality to reunite with his wife Yui'"
+    }
+  },
+  {
+    "key": "char_gendo--scenario--concept_third_impact",
+    "source": "char_gendo",
+    "target": "concept_third_impact",
+    "attributes": {
+      "kind": "scenario",
+      "shortcodes": [
+        "gendo",
+        "thirdImpact"
+      ],
+      "notes": "Gendo intends to trigger Third Impact on his own terms --- a private Instrumentality to reach Yui, not SEELE's.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Human_Instrumentality_Project --- 'he wishes to use Instrumentality to reunite with his wife Yui'"
+    }
+  }
+]

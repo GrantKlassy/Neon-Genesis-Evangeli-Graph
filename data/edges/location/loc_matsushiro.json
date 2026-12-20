@@ -1,0 +1,20 @@
+[
+  {
+    "key": "loc_matsushiro--institutional_link--org_nerv",
+    "source": "loc_matsushiro",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "institutional_link",
+      "shortcodes": [
+        "matsushiro",
+        "nerv"
+      ],
+      "notes": "Matsushiro is NERV's Second Branch in Nagano Prefecture.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 18
+      },
+      "revealedAtSource": "Inherits Matsushiro's Ep. 18 gate"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "key": "char_pen_pen",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Pen Pen",
+    "role": "Hot-spring penguin / Misato's roommate",
+    "notes": "Misato's hot-spring penguin. Lives in the second fridge, drinks beer, judges Shinji silently.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 2
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_02 --- 'first appearance of Pen Pen, Misato's warm water penguin'",
+    "identity": {
+      "shortcode": "penPen",
+      "kind": "CHARACTERS",
+      "displayName": "Pen Pen",
+      "aliases": [
+        "Pen Pen",
+        "Pen-Pen",
+        "PenPen"
+      ],
+      "notes": "Misato's hot-spring penguin. Lives in the second fridge, drinks beer, judges Shinji silently.",
+      "evageeksSlug": "Pen_Pen"
+    }
+  }
+}

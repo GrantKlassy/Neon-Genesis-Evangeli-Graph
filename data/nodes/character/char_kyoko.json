@@ -1,0 +1,26 @@
+{
+  "key": "char_kyoko",
+  "attributes": {
+    "kind": "character",
+    "displayName": "Kyoko Zeppelin Soryu",
+    "role": "Asuka's mother / Unit-02 contact-experiment subject (lost)",
+    "notes": "Asuka's mother. Underwent the Unit-02 contact experiment and lost her mind --- mistook a rag doll for her daughter, asked young Asuka to die with her, hanged herself with the doll while Asuka was offstage celebrating her selection as the Second Child. Her soul lives on inside Unit-02. The wound that drives every Asuka beat.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 22
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Asuka_Langley_Soryu --- Kyoko's contact-experiment psychosis, doll obsession, and suicide are exposed under Arael's Ep. 22 mind-attack",
+    "identity": {
+      "shortcode": "kyoko",
+      "kind": "CHARACTERS",
+      "displayName": "Kyoko Zeppelin Soryu",
+      "aliases": [
+        "Kyoko",
+        "Kyoko Zeppelin Soryu",
+        "Kyoko Soryu",
+        "Asuka's mother"
+      ],
+      "notes": "Asuka's mother. Underwent the Unit-02 contact experiment and lost her mind; her soul fused into the unit. Hanged herself with a rag doll she mistook for Asuka. Surfaced in flashback only."
+    }
+  }
+}

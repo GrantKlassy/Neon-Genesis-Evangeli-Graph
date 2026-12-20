@@ -1,0 +1,101 @@
+[
+  {
+    "key": "angel_14_zeruel--angel_sequence--angel_15_arael",
+    "source": "angel_14_zeruel",
+    "target": "angel_15_arael",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #14 (Zeruel) -> Angel #15 (Arael)"
+    }
+  },
+  {
+    "key": "angel_14_zeruel--attacked--eva_unit00",
+    "source": "angel_14_zeruel",
+    "target": "eva_unit00",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "zeruel",
+        "unit00"
+      ],
+      "notes": "Zeruel incapacitates Unit-00 (Rei's unit) during its rampage through NERV HQ.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 19
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- Eva-00 'was also incapacitated' during Zeruel's descent to Central Dogma"
+    }
+  },
+  {
+    "key": "angel_14_zeruel--attacked--eva_unit02",
+    "source": "angel_14_zeruel",
+    "target": "eva_unit02",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "zeruel",
+        "unit02"
+      ],
+      "notes": "Zeruel cuts off Unit-02's arms and head in seconds on its way down to Central Dogma.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 19
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- Zeruel 'cut off Eva-02's arms' and head before reaching the command center"
+    }
+  },
+  {
+    "key": "angel_14_zeruel--attacked--loc_central_dogma",
+    "source": "angel_14_zeruel",
+    "target": "loc_central_dogma",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "zeruel",
+        "centralDogma"
+      ],
+      "notes": "Zeruel breaches NERV HQ and tears all the way down into Central Dogma, breaking into the command center itself.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 19
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- 'breached Nerv headquarters and descended to Central Dogma, breaking through the wall into the command center's central display area'"
+    }
+  },
+  {
+    "key": "angel_14_zeruel--attacked--loc_nerv_hq",
+    "source": "angel_14_zeruel",
+    "target": "loc_nerv_hq",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "zeruel",
+        "nervHq"
+      ],
+      "notes": "Zeruel breaches NERV HQ and carves down through it toward Central Dogma, shrugging off the whole defensive line (Ep. 19).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 19
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Zeruel --- the Fourteenth Angel 'breached Nerv headquarters' in Ep. 19"
+    }
+  },
+  {
+    "key": "angel_14_zeruel--caused--concept_berserk",
+    "source": "angel_14_zeruel",
+    "target": "concept_berserk",
+    "attributes": {
+      "kind": "caused",
+      "shortcodes": [
+        "zeruel",
+        "berserk"
+      ],
+      "notes": "Unit-01 berserks again, devours Zeruel's S² engine, dissolves Shinji into LCL (Ep. 19).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 19
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Berserk --- Unit-01 'mauls and devours Zeruel' under battery-drained conditions (Ep. 19)"
+    }
+  }
+]

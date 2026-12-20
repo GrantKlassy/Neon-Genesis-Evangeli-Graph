@@ -1,0 +1,20 @@
+{
+  "key": "loc_central_dogma",
+  "attributes": {
+    "kind": "location",
+    "displayName": "Central Dogma (Location)",
+    "name": "Central Dogma",
+    "notes": "NERV's command bridge. Misato calls the angel ops, the bridge bunnies man the consoles, the Magi vote.",
+    "identity": {
+      "shortcode": "centralDogma",
+      "kind": "LOCATIONS",
+      "displayName": "Central Dogma",
+      "aliases": [
+        "Central Dogma",
+        "Command Center"
+      ],
+      "notes": "NERV's command bridge. Misato calls the angel ops, the bridge bunnies man the consoles, and the Magi vote on every tough call.",
+      "evageeksSlug": "Central_Dogma"
+    }
+  }
+}

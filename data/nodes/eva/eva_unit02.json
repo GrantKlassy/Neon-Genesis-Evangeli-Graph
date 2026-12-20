@@ -1,0 +1,27 @@
+{
+  "key": "eva_unit02",
+  "attributes": {
+    "kind": "eva",
+    "displayName": "Unit-02",
+    "name": "Unit-02",
+    "number": 2,
+    "notes": "The first true production-spec EVA. Bright red body, four-eyed visor, twin orange shoulder pylons. Asuka's unit. Arrives on the Pacific fleet from Berlin in Ep. 8 and immediately drops underwater to pry Gaghiel's jaws open.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 8
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-02 --- arrives with Asuka on the Pacific fleet in Ep. 8",
+    "identity": {
+      "shortcode": "unit02",
+      "kind": "EVA",
+      "displayName": "Unit-02 (Production Type)",
+      "aliases": [
+        "Unit-02",
+        "Unit 02",
+        "EVA-02"
+      ],
+      "notes": "Asuka's EVA. Bright red body with orange shoulder pylons and four eyes.",
+      "evageeksSlug": "Evangelion_Unit-02"
+    }
+  }
+}

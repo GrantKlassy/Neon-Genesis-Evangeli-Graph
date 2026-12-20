@@ -1,0 +1,33 @@
+[
+  {
+    "key": "char_kensuke--relationship--char_shinji",
+    "source": "char_kensuke",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "kensuke",
+        "shinji"
+      ],
+      "notes": "Classmate. Camera glued to his hand."
+    }
+  },
+  {
+    "key": "char_kensuke--relationship--char_toji",
+    "source": "char_kensuke",
+    "target": "char_toji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "kensuke",
+        "toji"
+      ],
+      "notes": "Classmate.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 3
+      },
+      "revealedAtSource": "Inherits Kensuke + Toji Ep. 3 introduction"
+    }
+  }
+]

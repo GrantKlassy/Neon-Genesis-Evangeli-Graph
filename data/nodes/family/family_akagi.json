@@ -1,0 +1,18 @@
+{
+  "key": "family_akagi",
+  "attributes": {
+    "kind": "family",
+    "displayName": "Akagi (Family)",
+    "name": "Akagi",
+    "notes": "The Akagi family --- Ritsuko (NERV chief scientist) and her late mother Naoko (original Magi designer).",
+    "identity": {
+      "shortcode": "akagi",
+      "kind": "CHARACTERS",
+      "displayName": "Akagi (family)",
+      "aliases": [
+        "Akagi"
+      ],
+      "notes": "The Akagi family --- Ritsuko, NERV chief scientist, and her late mother Naoko (Magi designer)."
+    }
+  }
+}

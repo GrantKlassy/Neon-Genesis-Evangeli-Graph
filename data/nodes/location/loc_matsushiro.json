@@ -1,0 +1,26 @@
+{
+  "key": "loc_matsushiro",
+  "attributes": {
+    "kind": "location",
+    "displayName": "Matsushiro (Location)",
+    "name": "Matsushiro",
+    "notes": "NERV's Second Branch in Nagano Prefecture. Repurposed as the Unit-03 activation test site in Ep. 18 --- where Bardiel takes the unit and the Dummy Plug takes Unit-01.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 18
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Matsushiro --- NERV's Second (Japanese) Branch in Nagano, used for Unit-03's activation test in Ep. 18",
+    "identity": {
+      "shortcode": "matsushiro",
+      "kind": "LOCATIONS",
+      "displayName": "Matsushiro",
+      "aliases": [
+        "Matsushiro",
+        "Matsushiro Test Center",
+        "Second Branch"
+      ],
+      "notes": "NERV's Second Branch in Nagano Prefecture, repurposed as the Unit-03 activation test site (Ep. 18). Bardiel's possession of Unit-03 begins here, and the cages around it become the kill site moments later.",
+      "evageeksSlug": "Matsushiro"
+    }
+  }
+}

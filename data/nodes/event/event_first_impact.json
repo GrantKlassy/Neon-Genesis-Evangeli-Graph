@@ -1,0 +1,25 @@
+{
+  "key": "event_first_impact",
+  "attributes": {
+    "kind": "event",
+    "displayName": "First Impact",
+    "name": "First Impact",
+    "notes": "Pre-history collision that formed the Moon and stranded the White Moon (Adam's vessel) in Antarctica. Backstory only; the show drips it out across the late-teens episodes.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 21
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Director's Cut backstory drop covering First Impact / Katsuragi Expedition",
+    "identity": {
+      "shortcode": "firstImpact",
+      "kind": "EVENTS",
+      "displayName": "First Impact",
+      "aliases": [
+        "First Impact",
+        "Giant Impact"
+      ],
+      "notes": "Pre-history collision that formed the Moon and stranded the White Moon (Adam's vessel) in Antarctica. Backstory only; the show drips it out across the late-teens episodes.",
+      "evageeksSlug": "First_Impact"
+    }
+  }
+}

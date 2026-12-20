@@ -1,0 +1,65 @@
+[
+  {
+    "key": "angel_12_leliel--angel_sequence--angel_13_bardiel",
+    "source": "angel_12_leliel",
+    "target": "angel_13_bardiel",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #12 (Leliel) -> Angel #13 (Bardiel)"
+    }
+  },
+  {
+    "key": "angel_12_leliel--attacked--eva_unit01",
+    "source": "angel_12_leliel",
+    "target": "eva_unit01",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "leliel",
+        "unit01"
+      ],
+      "notes": "Leliel swallows Unit-01 whole into its shadow --- the Dirac Sea that becomes Shinji's hour-long introspection.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 16
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Leliel --- Eva-01 is 'sucked down into Leliel's real shadow-body and communication was lost'"
+    }
+  },
+  {
+    "key": "angel_12_leliel--attacked--loc_tokyo3",
+    "source": "angel_12_leliel",
+    "target": "loc_tokyo3",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "leliel",
+        "tokyo3"
+      ],
+      "notes": "Leliel manifests as a vast striped sphere over Tokyo-3, its true body the shadow beneath it (Ep. 16).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 16
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Leliel --- the Twelfth Angel appears above Tokyo-3 in Ep. 16"
+    }
+  },
+  {
+    "key": "angel_12_leliel--caused--concept_berserk",
+    "source": "angel_12_leliel",
+    "target": "concept_berserk",
+    "attributes": {
+      "kind": "caused",
+      "shortcodes": [
+        "leliel",
+        "berserk"
+      ],
+      "notes": "Unit-01 berserks out of Leliel's shadow with Shinji blacked out (Ep. 16).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 16
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Berserk --- Unit-01 'brings about Leliel's gruesome destruction' from inside the Dirac sea (Ep. 16)"
+    }
+  }
+]

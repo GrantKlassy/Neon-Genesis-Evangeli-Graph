@@ -1,0 +1,59 @@
+[
+  {
+    "key": "char_fuyutsuki--activity_at--loc_central_dogma",
+    "source": "char_fuyutsuki",
+    "target": "loc_central_dogma",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "fuyutsuki",
+        "centralDogma"
+      ],
+      "notes": "Fuyutsuki stands at Gendo's shoulder on the Central Dogma bridge in every command scene."
+    }
+  },
+  {
+    "key": "char_fuyutsuki--member_of_org--org_gehirn",
+    "source": "char_fuyutsuki",
+    "target": "org_gehirn",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "fuyutsuki",
+        "gehirn"
+      ],
+      "notes": "Kozo Fuyutsuki --- GEHIRN, then NERV."
+    }
+  },
+  {
+    "key": "char_fuyutsuki--member_of_org--org_nerv",
+    "source": "char_fuyutsuki",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "fuyutsuki",
+        "nerv"
+      ],
+      "notes": "Kozo Fuyutsuki --- NERV Sub-Commander."
+    }
+  },
+  {
+    "key": "char_fuyutsuki--relationship--char_yui",
+    "source": "char_fuyutsuki",
+    "target": "char_yui",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "fuyutsuki",
+        "yui"
+      ],
+      "notes": "Yui Ikari was Fuyutsuki's metaphysical-biology student.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Director's Cut backstory drop establishes Fuyutsuki/Yui mentor-student relationship"
+    }
+  }
+]

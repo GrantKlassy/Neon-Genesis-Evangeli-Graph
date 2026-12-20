@@ -1,0 +1,24 @@
+{
+  "key": "org_jssdf",
+  "attributes": {
+    "kind": "organization",
+    "displayName": "JSSDF",
+    "name": "JSSDF",
+    "notes": "Japan Strategic Self Defense Force. Deployed by SEELE to seize NERV HQ in End of Evangelion.",
+    "revealedAt": {
+      "kind": "eoe"
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/JSSDF --- present from Ep. 1 as UN forces, but the NERV-assault role gated to End of Evangelion",
+    "identity": {
+      "shortcode": "jssdf",
+      "kind": "ORGANIZATIONS",
+      "displayName": "JSSDF",
+      "aliases": [
+        "JSSDF",
+        "Strategic Self Defense Force"
+      ],
+      "notes": "Japan Strategic Self Defense Force. Deployed by SEELE to seize NERV HQ in End of Evangelion. The reason most NERV staff don't survive the finale.",
+      "evageeksSlug": "JSSDF"
+    }
+  }
+}

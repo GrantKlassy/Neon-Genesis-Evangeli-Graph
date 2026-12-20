@@ -1,0 +1,38 @@
+[
+  {
+    "key": "event_first_impact--event_context--concept_white_moon",
+    "source": "event_first_impact",
+    "target": "concept_white_moon",
+    "attributes": {
+      "kind": "event_context",
+      "shortcodes": [
+        "firstImpact",
+        "whiteMoon"
+      ],
+      "notes": "First Impact, the giant collision that formed the Moon, stranded the White Moon and its passenger Adam in Antarctica.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/First_Impact --- the Giant Impact strands the White Moon (Adam's vessel) on Earth"
+    }
+  },
+  {
+    "key": "event_first_impact--event_context--loc_antarctica",
+    "source": "event_first_impact",
+    "target": "loc_antarctica",
+    "attributes": {
+      "kind": "event_context",
+      "shortcodes": [
+        "firstImpact",
+        "antarctica"
+      ],
+      "notes": "First Impact left the White Moon buried in what became Antarctica --- the seed of everything the show turns on.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "Inherits First Impact + Antarctica's Ep. 21 backstory gates"
+    }
+  }
+]

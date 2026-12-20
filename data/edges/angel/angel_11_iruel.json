@@ -1,0 +1,29 @@
+[
+  {
+    "key": "angel_11_iruel--angel_sequence--angel_12_leliel",
+    "source": "angel_11_iruel",
+    "target": "angel_12_leliel",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #11 (Iruel) -> Angel #12 (Leliel)"
+    }
+  },
+  {
+    "key": "angel_11_iruel--located_in--loc_pribnow_box",
+    "source": "angel_11_iruel",
+    "target": "loc_pribnow_box",
+    "attributes": {
+      "kind": "located_in",
+      "shortcodes": [
+        "iruel",
+        "pribnowBox"
+      ],
+      "notes": "Iruel breaches NERV through the Pribnow Box test facility (Ep. 13).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Iruel --- 'enters NERV HQ via a contaminated 87th protein wall installed in the Pribnow Box' (Ep. 13)"
+    }
+  }
+]

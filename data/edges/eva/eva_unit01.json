@@ -1,0 +1,260 @@
+[
+  {
+    "key": "eva_unit01--eliminated--angel_03_sachiel",
+    "source": "eva_unit01",
+    "target": "angel_03_sachiel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "sachiel"
+      ],
+      "notes": "Unit-01 berserks and finishes the Third Angel in Tokyo-3 (Ep. 2).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 2
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Sachiel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_04_shamshel",
+    "source": "eva_unit01",
+    "target": "angel_04_shamshel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "shamshel"
+      ],
+      "notes": "Unit-01 cuts down the tendril-whip Fourth Angel with prog knives (Ep. 3).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 3
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Shamshel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_05_ramiel",
+    "source": "eva_unit01",
+    "target": "angel_05_ramiel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "ramiel"
+      ],
+      "notes": "Operation Yashima --- Unit-01 lands the positron rifle shot, Unit-00 holds the heat shield (Ep. 6).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 6
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ramiel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_07_israfel",
+    "source": "eva_unit01",
+    "target": "angel_07_israfel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "israfel"
+      ],
+      "notes": "Synchronized-dance kill --- Unit-01 lands one of the simultaneous strikes (Ep. 9).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 9
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Israfel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_09_matarael",
+    "source": "eva_unit01",
+    "target": "angel_09_matarael",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "matarael"
+      ],
+      "notes": "Manual operation during the Tokyo-3 blackout --- Unit-01 lands the kill shot on Matarael's eye (Ep. 11).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 11
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Matarael"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_10_sahaquiel",
+    "source": "eva_unit01",
+    "target": "angel_10_sahaquiel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "sahaquiel"
+      ],
+      "notes": "Unit-01 (Shinji) holds the falling Tenth Angel up so the others can land the kill (Ep. 12).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 12
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Sahaquiel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_12_leliel",
+    "source": "eva_unit01",
+    "target": "angel_12_leliel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "leliel"
+      ],
+      "notes": "Unit-01 berserks out of Leliel's Dirac sea, splitting the shadow from inside (Ep. 16).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 16
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Leliel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_13_bardiel",
+    "source": "eva_unit01",
+    "target": "angel_13_bardiel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "bardiel"
+      ],
+      "notes": "Unit-01 under Dummy Plug control destroys the possessed Unit-03, killing Bardiel (Ep. 18).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 18
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Bardiel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_14_zeruel",
+    "source": "eva_unit01",
+    "target": "angel_14_zeruel",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "zeruel"
+      ],
+      "notes": "Unit-01 berserks again and consumes Zeruel's S2 organ (Ep. 19).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 19
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Zeruel"
+    }
+  },
+  {
+    "key": "eva_unit01--eliminated--angel_17_tabris",
+    "source": "eva_unit01",
+    "target": "angel_17_tabris",
+    "attributes": {
+      "kind": "eliminated",
+      "shortcodes": [
+        "unit01",
+        "tabris"
+      ],
+      "notes": "Unit-01 crushes Kaworu / Tabris in its hand at Shinji's request (Ep. 24).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 24
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Tabris"
+    }
+  },
+  {
+    "key": "eva_unit01--eva_peer--eva_unit02",
+    "source": "eva_unit01",
+    "target": "eva_unit02",
+    "undirected": true,
+    "attributes": {
+      "kind": "eva_peer",
+      "notes": ""
+    }
+  },
+  {
+    "key": "eva_unit01--eva_peer--eva_unit03",
+    "source": "eva_unit01",
+    "target": "eva_unit03",
+    "undirected": true,
+    "attributes": {
+      "kind": "eva_peer",
+      "notes": ""
+    }
+  },
+  {
+    "key": "eva_unit01--eva_peer--eva_unit04",
+    "source": "eva_unit01",
+    "target": "eva_unit04",
+    "undirected": true,
+    "attributes": {
+      "kind": "eva_peer",
+      "notes": ""
+    }
+  },
+  {
+    "key": "eva_unit01--identity_reveal--angel_02_lilith",
+    "source": "eva_unit01",
+    "target": "angel_02_lilith",
+    "attributes": {
+      "kind": "identity_reveal",
+      "shortcodes": [
+        "unit01",
+        "lilith"
+      ],
+      "notes": "Unit-01 is Lilith's clone --- the only EVA derived from the Second Angel rather than Adam.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Evangelion_Unit-01 --- 'its body was generated directly from the body of Lilith [...] referred to as Lilith's offspring or clone'"
+    }
+  },
+  {
+    "key": "eva_unit01--located_in--loc_nerv_hq",
+    "source": "eva_unit01",
+    "target": "loc_nerv_hq",
+    "attributes": {
+      "kind": "located_in",
+      "shortcodes": [
+        "unit01",
+        "nervHq"
+      ],
+      "notes": "Unit-01 is housed in the NERV HQ cages --- the temperamental violet body in Cage 5."
+    }
+  },
+  {
+    "key": "eva_unit01--motif--concept_berserk",
+    "source": "eva_unit01",
+    "target": "concept_berserk",
+    "attributes": {
+      "kind": "motif",
+      "shortcodes": [
+        "unit01",
+        "berserk"
+      ],
+      "notes": "Unit-01 goes berserk in Eps. 2, 16, and 19.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 2
+      },
+      "revealedAtSource": "Inherits Berserk Ep. 2 first-occurrence gate"
+    }
+  }
+]

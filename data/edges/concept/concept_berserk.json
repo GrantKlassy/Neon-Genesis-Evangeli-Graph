@@ -1,0 +1,38 @@
+[
+  {
+    "key": "concept_berserk--motif--char_shinji",
+    "source": "concept_berserk",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "motif",
+      "shortcodes": [
+        "berserk",
+        "shinji"
+      ],
+      "notes": "When Unit-01 goes berserk Shinji is a passenger --- blacked out or dissolved into LCL while the unit fights on its own.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 2
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Berserk --- Unit-01 acts without Shinji's input during its berserk awakenings"
+    }
+  },
+  {
+    "key": "concept_berserk--motif--char_yui",
+    "source": "concept_berserk",
+    "target": "char_yui",
+    "attributes": {
+      "kind": "motif",
+      "shortcodes": [
+        "berserk",
+        "yui"
+      ],
+      "notes": "Berserk mode is Yui's soul in Unit-01 finally moving on its own --- the mother in the machine deciding she has had enough.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 20
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Berserk --- the will inside Unit-01 (Yui, per the Ep. 20 contact-experiment reveal) drives the berserk state"
+    }
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "key": "angel_13_bardiel",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Bardiel",
+    "name": "Bardiel",
+    "number": 13,
+    "introducedEpisode": "Ep. 18",
+    "notes": "Possesses Unit-03 with Toji aboard. Forces Unit-01 into a brutal fight.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 18
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Bardiel --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "bardiel",
+      "kind": "ANGELS",
+      "displayName": "Bardiel (13th Angel)",
+      "aliases": [
+        "Bardiel"
+      ],
+      "notes": "Possesses Unit-03 with Toji aboard. Forces Unit-01 into a brutal fight.",
+      "evageeksSlug": "Bardiel"
+    }
+  }
+}

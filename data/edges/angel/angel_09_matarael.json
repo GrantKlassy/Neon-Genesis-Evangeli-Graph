@@ -1,0 +1,29 @@
+[
+  {
+    "key": "angel_09_matarael--angel_sequence--angel_10_sahaquiel",
+    "source": "angel_09_matarael",
+    "target": "angel_10_sahaquiel",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #9 (Matarael) -> Angel #10 (Sahaquiel)"
+    }
+  },
+  {
+    "key": "angel_09_matarael--attacked--loc_geofront",
+    "source": "angel_09_matarael",
+    "target": "loc_geofront",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "matarael",
+        "geofront"
+      ],
+      "notes": "Matarael hangs above the Geofront and secretes corrosive acid to dissolve its way down to the Evangelions.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 11
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Matarael --- 'moved into a position above the Geofront and began to secrete corrosive acid from its central eye to breach the armor below'"
+    }
+  }
+]

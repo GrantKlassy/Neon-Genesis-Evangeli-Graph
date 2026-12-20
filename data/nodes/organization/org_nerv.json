@@ -1,0 +1,19 @@
+{
+  "key": "org_nerv",
+  "attributes": {
+    "kind": "organization",
+    "displayName": "NERV",
+    "name": "NERV",
+    "notes": "UN special agency tasked with fighting the Angels and operating the Evangelions.",
+    "identity": {
+      "shortcode": "nerv",
+      "kind": "ORGANIZATIONS",
+      "displayName": "NERV",
+      "aliases": [
+        "NERV"
+      ],
+      "notes": "UN special agency. Iconic red half-leaf emblem on black background.",
+      "evageeksSlug": "Nerv"
+    }
+  }
+}

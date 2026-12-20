@@ -1,0 +1,65 @@
+[
+  {
+    "key": "angel_01_adam--angel_lore--concept_white_moon",
+    "source": "angel_01_adam",
+    "target": "concept_white_moon",
+    "attributes": {
+      "kind": "angel_lore",
+      "shortcodes": [
+        "adam",
+        "whiteMoon"
+      ],
+      "notes": "Adam was the passenger of the White Moon --- the vessel cracked open by the Katsuragi Expedition.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "Inherits Adam + White Moon Ep. 21 gates"
+    }
+  },
+  {
+    "key": "angel_01_adam--angel_sequence--angel_02_lilith",
+    "source": "angel_01_adam",
+    "target": "angel_02_lilith",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #1 (Adam) -> Angel #2 (Lilith)"
+    }
+  },
+  {
+    "key": "angel_01_adam--caused--event_second_impact",
+    "source": "angel_01_adam",
+    "target": "event_second_impact",
+    "attributes": {
+      "kind": "caused",
+      "shortcodes": [
+        "adam",
+        "secondImpact"
+      ],
+      "notes": "Contact with Adam triggered Second Impact.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Adam contact / Katsuragi Expedition revealed as the trigger of Second Impact"
+    }
+  },
+  {
+    "key": "angel_01_adam--located_in--loc_antarctica",
+    "source": "angel_01_adam",
+    "target": "loc_antarctica",
+    "attributes": {
+      "kind": "located_in",
+      "shortcodes": [
+        "adam",
+        "antarctica"
+      ],
+      "notes": "Adam was recovered from the Dead Sea that Antarctica became after Second Impact.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Adam --- Adam recovered from Antarctica by SEELE post-Second-Impact"
+    }
+  }
+]

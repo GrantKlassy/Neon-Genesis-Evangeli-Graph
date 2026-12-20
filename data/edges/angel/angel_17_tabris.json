@@ -1,0 +1,11 @@
+[
+  {
+    "key": "angel_17_tabris--angel_sequence--angel_18_lilim",
+    "source": "angel_17_tabris",
+    "target": "angel_18_lilim",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #17 (Tabris) -> Angel #18 (Lilim)"
+    }
+  }
+]

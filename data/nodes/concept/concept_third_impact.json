@@ -1,0 +1,25 @@
+{
+  "key": "concept_third_impact",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Third Impact",
+    "name": "Third Impact",
+    "notes": "Instrumentality. The pink-orange tang of dissolved humanity. Unfolds across End of Evangelion (and abstractly in TV ep 25-26).",
+    "revealedAt": {
+      "kind": "eoe"
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Third_Impact --- 'unfolds across End of Evangelion (and abstractly in TV ep 25-26)'",
+    "identity": {
+      "shortcode": "thirdImpact",
+      "kind": "CONCEPTS",
+      "displayName": "Third Impact / Tang",
+      "aliases": [
+        "Third Impact",
+        "Tang",
+        "Instrumentality"
+      ],
+      "notes": "Instrumentality. Pink-orange tang of dissolved humanity.",
+      "evageeksSlug": "Third_Impact"
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "key": "concept_abandonment",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Abandonment",
+    "name": "Abandonment",
+    "notes": "Parents who left, parents who are absent in the room. The through-line under every Ikari and Akagi mother arc.",
+    "identity": {
+      "shortcode": "abandonment",
+      "kind": "CONCEPTS",
+      "displayName": "Abandonment",
+      "aliases": [
+        "Abandonment"
+      ],
+      "notes": "Parents who left, parents who are absent in the room --- the through-line under every Ikari and Akagi mother arc."
+    }
+  }
+}

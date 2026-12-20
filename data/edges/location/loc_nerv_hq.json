@@ -1,0 +1,15 @@
+[
+  {
+    "key": "loc_nerv_hq--located_in--loc_geofront",
+    "source": "loc_nerv_hq",
+    "target": "loc_geofront",
+    "attributes": {
+      "kind": "located_in",
+      "shortcodes": [
+        "nervHq",
+        "geofront"
+      ],
+      "notes": "NERV HQ is built inside the Geofront."
+    }
+  }
+]

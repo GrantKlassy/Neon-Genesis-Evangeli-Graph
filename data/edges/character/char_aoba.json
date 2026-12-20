@@ -1,0 +1,28 @@
+[
+  {
+    "key": "char_aoba--activity_at--loc_central_dogma",
+    "source": "char_aoba",
+    "target": "loc_central_dogma",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "aoba",
+        "centralDogma"
+      ],
+      "notes": "Aoba runs the sensor and comms console on the Central Dogma bridge."
+    }
+  },
+  {
+    "key": "char_aoba--member_of_org--org_nerv",
+    "source": "char_aoba",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "aoba",
+        "nerv"
+      ],
+      "notes": "Shigeru Aoba --- NERV bridge crew."
+    }
+  }
+]

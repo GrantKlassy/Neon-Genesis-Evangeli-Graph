@@ -1,0 +1,11 @@
+[
+  {
+    "key": "angel_06_gaghiel--angel_sequence--angel_07_israfel",
+    "source": "angel_06_gaghiel",
+    "target": "angel_07_israfel",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #6 (Gaghiel) -> Angel #7 (Israfel)"
+    }
+  }
+]

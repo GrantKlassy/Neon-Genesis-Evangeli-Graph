@@ -1,0 +1,64 @@
+[
+  {
+    "key": "char_yui--identity_reveal--eva_unit01",
+    "source": "char_yui",
+    "target": "eva_unit01",
+    "attributes": {
+      "kind": "identity_reveal",
+      "shortcodes": [
+        "yui",
+        "unit01"
+      ],
+      "notes": "Yui's soul is what makes Unit-01 tick (Ep. 20 contact-experiment reveal).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 20
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Yui_Ikari --- Director's Cut Ep. 20 establishes Yui's soul fused into Unit-01 during the contact experiment"
+    }
+  },
+  {
+    "key": "char_yui--member_of_family--family_ikari",
+    "source": "char_yui",
+    "target": "family_ikari",
+    "attributes": {
+      "kind": "member_of_family",
+      "shortcodes": [
+        "yui",
+        "ikari"
+      ],
+      "notes": "Yui Ikari --- Shinji's mother, lost to Unit-01."
+    }
+  },
+  {
+    "key": "char_yui--member_of_org--org_gehirn",
+    "source": "char_yui",
+    "target": "org_gehirn",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "yui",
+        "gehirn"
+      ],
+      "notes": "Yui Ikari --- GEHIRN researcher; lost to Unit-01 during contact."
+    }
+  },
+  {
+    "key": "char_yui--relationship--char_gendo",
+    "source": "char_yui",
+    "target": "char_gendo",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "yui",
+        "gendo"
+      ],
+      "notes": "Yui Ikari --- Gendo's wife, lost to Unit-01 during the contact experiment.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 20
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Yui_Ikari --- Director's Cut Ep. 20 establishes the Yui/Gendo marriage alongside the contact-experiment backstory"
+    }
+  }
+]

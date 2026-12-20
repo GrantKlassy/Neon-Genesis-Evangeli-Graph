@@ -1,0 +1,66 @@
+[
+  {
+    "key": "magi_casper--governs--loc_tokyo3",
+    "source": "magi_casper",
+    "target": "loc_tokyo3",
+    "attributes": {
+      "kind": "governs",
+      "shortcodes": [
+        "casper",
+        "tokyo3"
+      ],
+      "notes": "Casper-3 also governs Tokyo-3's municipal systems --- the city retracts, the alarms fire, the buildings sink, all on Magi vote.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Magi --- 'The three Magi run [...] the municipal government of Tokyo-3 by majority decision'"
+    }
+  },
+  {
+    "key": "magi_casper--governs--org_nerv",
+    "source": "magi_casper",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "governs",
+      "shortcodes": [
+        "casper",
+        "nerv"
+      ],
+      "notes": "Casper-3 votes on every NERV operation --- one third of the majority that runs the org.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Magi --- 'The three Magi run Nerv Headquarters [...] by majority decision'"
+    }
+  },
+  {
+    "key": "magi_casper--identity_reveal--char_naoko",
+    "source": "magi_casper",
+    "target": "char_naoko",
+    "attributes": {
+      "kind": "identity_reveal",
+      "shortcodes": [
+        "casper",
+        "naoko"
+      ],
+      "notes": "Casper carries Naoko's Woman aspect (Ep. 13).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 13
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_13 --- Ritsuko's Magi-personality exposition splits Naoko into Woman, Scientist, Mother"
+    }
+  },
+  {
+    "key": "magi_casper--magi_link--magi_melchior",
+    "source": "magi_casper",
+    "target": "magi_melchior",
+    "undirected": true,
+    "attributes": {
+      "kind": "magi_link",
+      "notes": "Casper <-> Melchior (3-in-1)"
+    }
+  }
+]

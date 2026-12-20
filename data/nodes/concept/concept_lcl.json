@@ -1,0 +1,20 @@
+{
+  "key": "concept_lcl",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "LCL",
+    "name": "LCL",
+    "notes": "Link Connect Liquid. Orange amniotic fluid filling the entry plug; the medium pilots breathe and through which neural sync happens.",
+    "identity": {
+      "shortcode": "lcl",
+      "kind": "CONCEPTS",
+      "displayName": "LCL",
+      "aliases": [
+        "LCL",
+        "Link Connect Liquid"
+      ],
+      "notes": "Link Connect Liquid. Orange amniotic fluid filling the entry plug.",
+      "evageeksSlug": "LCL"
+    }
+  }
+}

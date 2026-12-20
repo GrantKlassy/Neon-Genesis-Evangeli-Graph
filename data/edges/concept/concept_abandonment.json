@@ -1,0 +1,110 @@
+[
+  {
+    "key": "concept_abandonment--afflicts--char_asuka",
+    "source": "concept_abandonment",
+    "target": "char_asuka",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "abandonment",
+        "asuka"
+      ],
+      "notes": "Kyoko Zeppelin Soryu's psychotic break and suicide left Asuka raised by stepmother and EVA program.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 22
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Arael --- the Kyoko-suicide backstory surfaces during Arael's Ep. 22 mind-attack"
+    }
+  },
+  {
+    "key": "concept_abandonment--afflicts--char_gendo",
+    "source": "concept_abandonment",
+    "target": "char_gendo",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "abandonment",
+        "gendo"
+      ],
+      "notes": "Yui's loss to Unit-01 is the wound Gendo organizes the entire Instrumentality scenario around. He runs the war to reach her.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 20
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Yui_Ikari --- the contact-experiment loss surfaces in the Ep. 20 Director's Cut backstory"
+    }
+  },
+  {
+    "key": "concept_abandonment--afflicts--char_misato",
+    "source": "concept_abandonment",
+    "target": "char_misato",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "abandonment",
+        "misato"
+      ],
+      "notes": "Misato's father sealed her in an escape pod and died at Antarctica. The grief drives her drinking and the Kaji push-pull.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 12
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Misato_Katsuragi --- her father's loss surfaces in the Ep. 12 Sahaquiel breakdown"
+    }
+  },
+  {
+    "key": "concept_abandonment--afflicts--char_rei",
+    "source": "concept_abandonment",
+    "target": "char_rei",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "abandonment",
+        "rei"
+      ],
+      "notes": "Rei lives alone in a barren apartment off-base. No parents, no family, no home --- abandonment as default state.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 5
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Rei_Ayanami --- Rei's solitary apartment is established in Ep. 5"
+    }
+  },
+  {
+    "key": "concept_abandonment--afflicts--char_ritsuko",
+    "source": "concept_abandonment",
+    "target": "char_ritsuko",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "abandonment",
+        "ritsuko"
+      ],
+      "notes": "Naoko's suicide off the Magi catwalk left Ritsuko an orphan and chasing her mother's role at NERV.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- the Naoko-suicide flashback lands in the Director's Cut backstory drop"
+    }
+  },
+  {
+    "key": "concept_abandonment--afflicts--char_shinji",
+    "source": "concept_abandonment",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "afflicts",
+      "shortcodes": [
+        "abandonment",
+        "shinji"
+      ],
+      "notes": "Gendo placed Shinji with a teacher after Yui's death and did not see him again until summoning him to pilot Unit-01.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 1
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_01 --- the 'sent away after Mom died' backstory is dropped in the opening episode"
+    }
+  }
+]

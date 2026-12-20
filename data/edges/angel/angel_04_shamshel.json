@@ -1,0 +1,29 @@
+[
+  {
+    "key": "angel_04_shamshel--angel_sequence--angel_05_ramiel",
+    "source": "angel_04_shamshel",
+    "target": "angel_05_ramiel",
+    "attributes": {
+      "kind": "angel_sequence",
+      "notes": "Angel #4 (Shamshel) -> Angel #5 (Ramiel)"
+    }
+  },
+  {
+    "key": "angel_04_shamshel--attacked--loc_tokyo3",
+    "source": "angel_04_shamshel",
+    "target": "loc_tokyo3",
+    "attributes": {
+      "kind": "attacked",
+      "shortcodes": [
+        "shamshel",
+        "tokyo3"
+      ],
+      "notes": "Shamshel lashes through Tokyo-3 with its energy whips before Unit-01 closes in (Ep. 3).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 3
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Shamshel --- the Fourth Angel attacks Tokyo-3 in Ep. 3"
+    }
+  }
+]

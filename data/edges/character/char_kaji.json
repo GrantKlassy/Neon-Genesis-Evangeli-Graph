@@ -1,0 +1,128 @@
+[
+  {
+    "key": "char_kaji--angel_encounter--angel_01_adam",
+    "source": "char_kaji",
+    "target": "angel_01_adam",
+    "attributes": {
+      "kind": "angel_encounter",
+      "shortcodes": [
+        "kaji",
+        "adam"
+      ],
+      "notes": "Kaji smuggled the embryonic Adam from Antarctica to Gendo at NERV HQ.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Adam --- 'In 2015, the embryonic Adam is clandestinely obtained by Ryoji Kaji [...] and delivered to Gendo Ikari at Nerv Headquarters'"
+    }
+  },
+  {
+    "key": "char_kaji--member_of_org--org_japan_gov",
+    "source": "char_kaji",
+    "target": "org_japan_gov",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "kaji",
+        "japanGov"
+      ],
+      "notes": "Kaji's second allegiance --- intelligence asset for the Japanese government (Ep. 15 reveal).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 15
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_15 --- Misato confronts Kaji at Terminal Dogma about working for the Department of Home Affairs"
+    }
+  },
+  {
+    "key": "char_kaji--member_of_org--org_nerv",
+    "source": "char_kaji",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "kaji",
+        "nerv"
+      ],
+      "notes": "Ryoji Kaji --- NERV special inspector (overt cover).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "Inherits Kaji's Ep. 8 first-appearance gate"
+    }
+  },
+  {
+    "key": "char_kaji--member_of_org--org_seele",
+    "source": "char_kaji",
+    "target": "org_seele",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "kaji",
+        "seele"
+      ],
+      "notes": "Kaji's third allegiance --- intelligence asset for SEELE (Ep. 21 reveal).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Episode_21 --- Director's Cut backstory drop names Kaji as a SEELE intelligence asset alongside the Yui/Naoko material"
+    }
+  },
+  {
+    "key": "char_kaji--motif--concept_watermelons",
+    "source": "char_kaji",
+    "target": "concept_watermelons",
+    "attributes": {
+      "kind": "motif",
+      "shortcodes": [
+        "kaji",
+        "watermelons"
+      ],
+      "notes": "Kaji tends his watermelon plot in NERV's greenhouse on his off days.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 17
+      },
+      "revealedAtSource": "Inherits Watermelons Ep. 17 first-appearance gate"
+    }
+  },
+  {
+    "key": "char_kaji--relationship--char_asuka",
+    "source": "char_kaji",
+    "target": "char_asuka",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "kaji",
+        "asuka"
+      ],
+      "notes": "Asuka's escort on the Pacific fleet.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ryoji_Kaji --- 'accompanies Asuka from Germany to Tokyo-3 during Ep. 8'"
+    }
+  },
+  {
+    "key": "char_kaji--relationship--char_gendo",
+    "source": "char_kaji",
+    "target": "char_gendo",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "kaji",
+        "gendo"
+      ],
+      "notes": "Kaji answers to Gendo as NERV's special inspector --- and personally hand-delivers the embryonic Adam to him, the courier job that gets him killed.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Ryoji_Kaji --- Kaji rejoins NERV as a special inspector under Gendo from Ep. 8"
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "key": "concept_progressive_knife",
+  "attributes": {
+    "kind": "concept",
+    "displayName": "Progressive Knife",
+    "name": "Progressive Knife",
+    "notes": "Vibrating monomolecular blade stowed in each EVA's shoulder pylon. The default angel-killing tool when the rifle and the lance are out of reach.",
+    "identity": {
+      "shortcode": "progressiveKnife",
+      "kind": "CONCEPTS",
+      "displayName": "Progressive Knife",
+      "aliases": [
+        "Progressive Knife",
+        "Prog Knife"
+      ],
+      "notes": "Vibrating monomolecular blade stowed in each EVA's shoulder pylon. The default angel-killing tool when the rifle and the lance are out of reach.",
+      "evageeksSlug": "Progressive_Knife"
+    }
+  }
+}

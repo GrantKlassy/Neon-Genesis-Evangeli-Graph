@@ -1,0 +1,19 @@
+[
+  {
+    "key": "angel_18_lilim--identity_reveal--angel_02_lilith",
+    "source": "angel_18_lilim",
+    "target": "angel_02_lilith",
+    "attributes": {
+      "kind": "identity_reveal",
+      "shortcodes": [
+        "lilim",
+        "lilith"
+      ],
+      "notes": "Lilim --- humanity --- descend from Lilith. The audience IS Lilim, and Lilim ARE Lilith's offspring.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Lilim --- 'Lilith is the direct progenitor of humanity' / humanity 'arose from Lilith'"
+    }
+  }
+]

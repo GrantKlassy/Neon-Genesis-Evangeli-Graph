@@ -1,0 +1,20 @@
+[
+  {
+    "key": "loc_antarctica--caused--event_second_impact",
+    "source": "loc_antarctica",
+    "target": "event_second_impact",
+    "attributes": {
+      "kind": "caused",
+      "shortcodes": [
+        "antarctica",
+        "secondImpact"
+      ],
+      "notes": "Second Impact unfolded in Antarctica during the Katsuragi Expedition.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 21
+      },
+      "revealedAtSource": "Inherits Antarctica's Ep. 21 gate; Second Impact location shown via flashbacks"
+    }
+  }
+]

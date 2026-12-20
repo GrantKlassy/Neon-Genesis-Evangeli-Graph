@@ -1,0 +1,26 @@
+{
+  "key": "angel_11_iruel",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Iruel",
+    "name": "Iruel",
+    "number": 11,
+    "introducedEpisode": "Ep. 13",
+    "notes": "Nano-machine angel that infiltrates the Magi system. Defeated by Ritsuko.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 13
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Iruel --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "iruel",
+      "kind": "ANGELS",
+      "displayName": "Iruel (11th Angel)",
+      "aliases": [
+        "Iruel"
+      ],
+      "notes": "Nano-machine angel that infiltrates the Magi system. Defeated by Ritsuko.",
+      "evageeksSlug": "Iruel"
+    }
+  }
+}

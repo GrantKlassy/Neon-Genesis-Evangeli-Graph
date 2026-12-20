@@ -1,0 +1,38 @@
+[
+  {
+    "key": "char_hikari--relationship--char_asuka",
+    "source": "char_hikari",
+    "target": "char_asuka",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "hikari",
+        "asuka"
+      ],
+      "notes": "Class rep --- Asuka's best friend.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 8
+      },
+      "revealedAtSource": "Inherits Asuka's Ep. 8 first-appearance gate"
+    }
+  },
+  {
+    "key": "char_hikari--relationship--char_toji",
+    "source": "char_hikari",
+    "target": "char_toji",
+    "attributes": {
+      "kind": "relationship",
+      "shortcodes": [
+        "hikari",
+        "toji"
+      ],
+      "notes": "Class rep --- not-so-secret crush on Toji.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 3
+      },
+      "revealedAtSource": "Inherits Hikari + Toji Ep. 3 introduction"
+    }
+  }
+]

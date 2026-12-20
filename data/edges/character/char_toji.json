@@ -1,0 +1,56 @@
+[
+  {
+    "key": "char_toji--activity_at--loc_matsushiro",
+    "source": "char_toji",
+    "target": "loc_matsushiro",
+    "attributes": {
+      "kind": "activity_at",
+      "shortcodes": [
+        "toji",
+        "matsushiro"
+      ],
+      "notes": "Toji is sealed inside Unit-03's entry plug for the activation test at Matsushiro --- the test Bardiel hijacks (Ep. 18).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 18
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Matsushiro --- Unit-03's activation test with Toji aboard happens at Matsushiro (Ep. 18)"
+    }
+  },
+  {
+    "key": "char_toji--identity_reveal--angel_13_bardiel",
+    "source": "char_toji",
+    "target": "angel_13_bardiel",
+    "attributes": {
+      "kind": "identity_reveal",
+      "shortcodes": [
+        "toji",
+        "bardiel"
+      ],
+      "notes": "Toji is the Unit-03 pilot; Bardiel possesses Unit-03 (Ep. 18).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 18
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Bardiel --- the possessed-Unit-03 reveal lands in Ep. 18"
+    }
+  },
+  {
+    "key": "char_toji--pilots--eva_unit03",
+    "source": "char_toji",
+    "target": "eva_unit03",
+    "attributes": {
+      "kind": "pilots",
+      "shortcodes": [
+        "toji",
+        "unit03"
+      ],
+      "notes": "Toji is the Fourth Child / Unit-03 pilot (Ep. 17).",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 17
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Toji_Suzuhara --- the Fourth Child / Unit-03 pilot reveal lands in Ep. 17"
+    }
+  }
+]

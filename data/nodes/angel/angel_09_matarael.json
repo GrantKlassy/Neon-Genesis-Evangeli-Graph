@@ -1,0 +1,26 @@
+{
+  "key": "angel_09_matarael",
+  "attributes": {
+    "kind": "angel",
+    "displayName": "Matarael",
+    "name": "Matarael",
+    "number": 9,
+    "introducedEpisode": "Ep. 11",
+    "notes": "Spider-shaped acid-rain angel. Defeated during the blackout.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 11
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Matarael --- canonical first-appearance per the angel's EvaWiki page",
+    "identity": {
+      "shortcode": "matarael",
+      "kind": "ANGELS",
+      "displayName": "Matarael (9th Angel)",
+      "aliases": [
+        "Matarael"
+      ],
+      "notes": "Spider-shaped acid-rain angel. Defeated during the blackout.",
+      "evageeksSlug": "Matarael"
+    }
+  }
+}

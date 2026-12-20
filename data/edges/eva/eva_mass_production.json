@@ -1,0 +1,19 @@
+[
+  {
+    "key": "eva_mass_production--member_of_org--org_seele",
+    "source": "eva_mass_production",
+    "target": "org_seele",
+    "attributes": {
+      "kind": "member_of_org",
+      "shortcodes": [
+        "massProduction",
+        "seele"
+      ],
+      "notes": "The Mass Production EVA series is SEELE's, deployed against NERV in End of Evangelion.",
+      "revealedAt": {
+        "kind": "eoe"
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/MP_Eva --- the Mass Production series is SEELE's, deployed against NERV in End of Evangelion"
+    }
+  }
+]

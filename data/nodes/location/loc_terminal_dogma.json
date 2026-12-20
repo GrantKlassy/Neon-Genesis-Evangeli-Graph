@@ -1,0 +1,24 @@
+{
+  "key": "loc_terminal_dogma",
+  "attributes": {
+    "kind": "location",
+    "displayName": "Terminal Dogma (Location)",
+    "name": "Terminal Dogma",
+    "notes": "Deepest level of NERV. Lilith hangs crucified above an LCL pool here; the Lance of Longinus rests against her.",
+    "revealedAt": {
+      "kind": "ep",
+      "episode": 23
+    },
+    "revealedAtSource": "https://wiki.evageeks.org/Terminal_Dogma --- 'Inside Terminal Dogma (Episode 23)' first labeled appearance",
+    "identity": {
+      "shortcode": "terminalDogma",
+      "kind": "LOCATIONS",
+      "displayName": "Terminal Dogma",
+      "aliases": [
+        "Terminal Dogma"
+      ],
+      "notes": "The deepest level of NERV. Lilith hangs crucified on a giant cross above an LCL pool. Off-limits to almost everyone --- the Lance is here too.",
+      "evageeksSlug": "Terminal_Dogma"
+    }
+  }
+}

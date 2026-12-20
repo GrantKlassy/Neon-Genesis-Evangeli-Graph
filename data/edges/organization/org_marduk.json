@@ -1,0 +1,38 @@
+[
+  {
+    "key": "org_marduk--institutional_link--char_shinji",
+    "source": "org_marduk",
+    "target": "char_shinji",
+    "attributes": {
+      "kind": "institutional_link",
+      "shortcodes": [
+        "marduk",
+        "shinji"
+      ],
+      "notes": "The Marduk Institute is credited with 'selecting' Shinji as the Third Child --- a front for NERV's own choices.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 4
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Marduk_Institute --- the Institute that selects the Children for the EVA program"
+    }
+  },
+  {
+    "key": "org_marduk--institutional_link--org_nerv",
+    "source": "org_marduk",
+    "target": "org_nerv",
+    "attributes": {
+      "kind": "institutional_link",
+      "shortcodes": [
+        "marduk",
+        "nerv"
+      ],
+      "notes": "Marduk Institute --- NERV's Children-selection front. The 108 dummy companies reveal lands in Ep. 15 via Kaji's investigation.",
+      "revealedAt": {
+        "kind": "ep",
+        "episode": 15
+      },
+      "revealedAtSource": "https://wiki.evageeks.org/Marduk_Institute --- 'Ryoji Kaji's investigations in Episode 15' reveal it's a dummy organization composed of 108 front companies"
+    }
+  }
+]
