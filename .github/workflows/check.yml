@@ -1,23 +1,58 @@
-name: Check graph
+name: Check graph and publish Pages
 
 on:
   push:
   pull_request:
+  workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
   check:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
     strategy:
       matrix:
         node: [24, 26]
     steps:
-      - uses: actions/checkout@v7
-      - uses: actions/setup-node@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
           cache: npm
-      - run: npm ci
+      - run: npm ci --strict-peer-deps
       - run: npm run check
+      - if: matrix.node == 26
+        run: npx playwright install --with-deps chromium
+      - if: matrix.node == 26
+        run: npm run test:e2e
+      - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: matrix.node == 26 && github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        with:
+          path: dist
+      - name: Show Pages setup link if hosting is disabled
+        if: matrix.node == 26 && github.event_name == 'push' && github.ref == 'refs/heads/main' && github.event.repository.has_pages == false
+        run: echo 'Select **GitHub Actions** under [Pages settings](${{ github.server_url }}/${{ github.repository }}/settings/pages), then run this workflow on main.' >> "$GITHUB_STEP_SUMMARY"
+
+  deploy:
+    needs: check
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && github.event.repository.has_pages))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    steps:
+      - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+      - id: deployment
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1

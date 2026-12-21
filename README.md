@@ -24,6 +24,10 @@ npm run dev
 
 `check` runs strict type checking, data validation, Vitest and a deterministic build. Run the parts independently with `npm run typecheck`, `npm run validate`, `npm test` and `npm run build`.
 
+## GitHub Pages
+
+In [Pages settings](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/settings/pages), select **GitHub Actions** as the publishing source. Run [Check graph and publish Pages](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/actions/workflows/check.yml) on `main` for the first deployment. Subsequent pushes to `main` deploy the tested `dist/` artifact. All assets resolve relative to the project URL.
+
 ## Inspect the data
 
 ```sh
