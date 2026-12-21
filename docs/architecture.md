@@ -16,7 +16,10 @@ The editable dataset lives entirely under `data/`. All files are UTF-8 JSON. A n
 | `src/io/` | Node-only file discovery, strict parsing, placement validation and atomic writes |
 | `src/cli/`, `scripts/` | Read-only inspection, build, validation and documentation entry points |
 | `migrations/` | Release-specific reconciliation tools and historical source annotations |
-| `dist/graph.json` | Generated and ignored by Git |
+| `web/` | 3D scene, interactive labels, selection, search and details |
+| `scripts/layout.ts` | Deterministic layout generation with Rapier 3D |
+| `.generated/` | Validated graph and positions served in development and copied by Vite |
+| `dist/` | Static site, including the portable `graph.json`, ignored by Git |
 
 IDs are opaque after assignment. Changing a label or moving a record leaves its key intact. Node and edge keys share a uniqueness check. A directed edge belongs to its source. The lower key under JavaScript string ordering owns an undirected pair. The other endpoint never stores a copy. Choose either one file or kind partitions for each source. Delete empty groups.
 
@@ -30,6 +33,10 @@ IDs are opaque after assignment. Changing a label or moving a record leaves its 
 6. `serializeGraph()` checks the shape of Graphology's native `export()` result and sorts both arrays by key. The writer emits two-space JSON with a final newline through a temporary sibling and rename. Dates, absolute paths and generated IDs never enter the document.
 
 When shape or reference errors prevent safe construction, fix those first and rerun validation for graph-wide diagnostics. A failed build leaves the previous output in place. Rely on exit status to check freshness. `npm run -s validate -- --json` returns separate error and warning lists with actual values.
+
+## Static viewer
+
+The build loads the validated graph and stores node positions separately in `positions.json`. Springs pull linked nodes together, repulsion spreads them out and Rapier colliders keep them apart in the initial view. The viewer imports the same graph into Graphology, uses its node IDs to join the two files and queries the live graph for neighbors and edge direction. Sphere size follows degree. The camera can orbit freely. Projected labels are placed on each rendered frame to avoid collisions.
 
 ## Consumers
 

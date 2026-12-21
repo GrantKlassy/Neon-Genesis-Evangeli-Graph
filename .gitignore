@@ -4,3 +4,7 @@
 *.tsbuildinfo
 *.log
 .DS_Store
+
+/.generated/
+/test-results/
+/playwright-report/

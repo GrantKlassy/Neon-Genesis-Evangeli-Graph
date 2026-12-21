@@ -1,13 +1,13 @@
 # Working on Evangeli-Graph
 
-Maintain a portable, typed dataset for the 1995 TV series and *The End of Evangelion*. Keep labels concise and link to EvaGeeks for context. Keep this a graph data repository. **Do not introduce visualization code, layout fields, rendering dependencies, a frontend or a server.**
+Maintain a portable, typed dataset for the 1995 TV series and *The End of Evangelion*. Keep labels concise and link to EvaGeeks for context. Keep the 3D viewer in `web/` and layout generation in `scripts/layout.ts`. Keep rendering and layout fields out of the portable dataset. The site uses static hosting.
 
 ## Start small
 
 1. Check `git status --short`. Preserve other work and the 0BSD license.
 2. Use Node 26 or 24.12+ on the 24.x line. Install the locked dependencies with `npm ci`.
 3. Search before creating a record. Inspect just the relevant files and the [ontology](docs/ontology.md). The search command covers IDs, kinds, names, roles, aliases and node article links. Exact names rank first.
-4. Edit canonical JSON under `data/`. Run `npm run validate` during an edit and `npm run check` before finishing.
+4. Edit canonical JSON under `data/`. Run `npm run validate` during an edit and `npm run check` before finishing. For viewer changes also run `npm run test:e2e` on the production build.
 
 ```sh
 npm run -s graph -- search "Third Child" --limit 5 --json
