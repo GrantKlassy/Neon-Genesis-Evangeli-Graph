@@ -1,6 +1,8 @@
 # Neon Genesis Evangeli-Graph
 
-A typed graph of *Neon Genesis Evangelion* (the 1995 TV series) and *The End of Evangelion*. The data includes **unmarked spoilers**. Explore the graph in 3D, or query the same dataset from the command line.
+**[Explore the interactive 3D graph](https://grantklassy.github.io/Neon-Genesis-Evangeli-Graph/)**
+
+Explore the characters, Angels, Evas and connections in *Neon Genesis Evangelion* (the 1995 TV series) and *The End of Evangelion*. The graph includes **unmarked spoilers**. You can also query the dataset from the command line.
 
 Version 3 uses one display name and one [EvaGeeks](https://wiki.evageeks.org/) link per node. The 90 nodes and 292 connections keep their keys. Consumers moving from v2 should read the [field and type changes](docs/migration.md).
 
@@ -26,7 +28,7 @@ npm run dev
 
 ## GitHub Pages
 
-In [Pages settings](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/settings/pages), select **GitHub Actions** as the publishing source. Run [Check graph and publish Pages](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/actions/workflows/check.yml) on `main` for the first deployment. Subsequent pushes to `main` deploy the tested `dist/` artifact. All assets resolve relative to the project URL.
+Each push to `main` runs [Check graph and publish Pages](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/actions/workflows/check.yml). Once the checks pass, GitHub Actions publishes the contents of `dist/` to [GitHub Pages](https://grantklassy.github.io/Neon-Genesis-Evangeli-Graph/).
 
 ## Inspect the data
 
