@@ -5,7 +5,7 @@
     "allowSelfLoops": true
   },
   "attributes": {
-    "schemaVersion": 3,
+    "schemaVersion": 4,
     "id": "evangelion",
     "title": "Neon Genesis Evangelion",
     "source": "Neon Genesis Evangelion (TV, 1995) + End of Evangelion",
@@ -13,13 +13,6 @@
       "child": {
         "id": "child",
         "displayName": "Child"
-      },
-      "dies-by-end-of-series": {
-        "id": "dies-by-end-of-series",
-        "displayName": "Dies by end of series",
-        "canonicalGate": {
-          "kind": "eoe"
-        }
       }
     }
   }

@@ -15,7 +15,7 @@ type V2Node = {
     number?: number;
     role?: string;
     personality?: string;
-    tags?: unknown[];
+    tags?: { id: string }[];
     revealedAt?: object;
   };
 };

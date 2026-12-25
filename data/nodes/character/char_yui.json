@@ -12,6 +12,22 @@
       "kind": "ep",
       "episode": 20
     },
-    "role": "Unit-01 researcher"
+    "role": "Unit-01 researcher",
+    "appearances": [
+      16,
+      20,
+      21,
+      26
+    ],
+    "milestones": [
+      {
+        "episode": 21,
+        "label": "Disappears in flashback"
+      },
+      {
+        "episode": "26′",
+        "label": "Remains in Unit-01"
+      }
+    ]
   }
 }

@@ -7,6 +7,7 @@ import { formatIssue } from "../src/graph/index.ts";
 import type { CanonGraph, NodeKind } from "../src/graph/index.ts";
 import { loadGraph } from "../src/io/load.ts";
 import { writeGraph } from "../src/io/write.ts";
+import { anchor, nodeRadius } from "../web/presentation.ts";
 
 const centers: Record<NodeKind, [number, number, number]> = {
   character: [-3, 1, 1], eva: [0, 0, 2], angel: [4, 1, 0], concept: [1, -2, -2],
@@ -18,13 +19,15 @@ export async function settle(graph: CanonGraph) {
   const world = new RAPIER.World({ x: 0, y: 0, z: 0 });
   const keys = graph.nodes().sort();
   const bodies = keys.map((key, i) => {
-    const home = new Vector3(...centers[graph.getNodeAttribute(key, "kind")]);
+    const node = graph.getNodeAttributes(key);
+    const home = new Vector3(...centers[node.kind]);
     const p = home.clone().add(new Vector3(Math.cos(i * 2.4), Math.sin(i * 2.4), Math.sin(i * 3.8)).multiplyScalar(3));
-    const body = world.createRigidBody(RAPIER.RigidBodyDesc.dynamic().setTranslation(p.x, p.y, p.z)
-      .lockRotations().setLinearDamping(3));
+    const body = world.createRigidBody(key === anchor
+      ? RAPIER.RigidBodyDesc.fixed()
+      : RAPIER.RigidBodyDesc.dynamic().setTranslation(p.x, p.y, p.z).lockRotations().setLinearDamping(3));
     // Capsules extend along the initial line of sight, reserving space for
     // picking each sphere while letting the graph spread out in depth.
-    const radius = 0.42 + Math.sqrt(graph.degree(key)) * 0.066;
+    const radius = 0.39 + nodeRadius(node, graph.degree(key)) * 0.025;
     world.createCollider(RAPIER.ColliderDesc.capsule(6, radius)
       .setRotation({ x: Math.SQRT1_2, y: 0, z: 0, w: Math.SQRT1_2 }).setMass(1).setFriction(0), body);
     return { body, key, p, home, force: new Vector3() };
@@ -62,8 +65,9 @@ export async function settle(graph: CanonGraph) {
     }
     function normalize(axis: "x" | "y" | "z") {
       const values = bodies.map(({ body }) => body.translation()[axis]);
-      const low = Math.min(...values), high = Math.max(...values);
-      return values.map(value => Number(((value - (low + high) / 2) / (high - low || 1)).toFixed(5)));
+      // Scale symmetrically about the fixed body so the orbit target stays at (0, 0, 0).
+      const extent = Math.max(...values.map(Math.abs)) || 1;
+      return values.map(value => Number((value / (2 * extent)).toFixed(5)));
     }
     const x = normalize("x"), y = normalize("y"), z = normalize("z");
     const positions: Record<string, [number, number, number]> = {};

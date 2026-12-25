@@ -36,7 +36,9 @@ When shape or reference errors prevent safe construction, fix those first and re
 
 ## Static viewer
 
-The build loads the validated graph and stores node positions separately in `positions.json`. Springs pull linked nodes together, repulsion spreads them out and Rapier colliders keep them apart in the initial view. The viewer imports the same graph into Graphology, uses its node IDs to join the two files and queries the live graph for neighbors and edge direction. Sphere size follows degree. The camera can orbit freely. Projected labels are placed on each rendered frame to avoid collisions.
+The build loads the validated graph and stores node positions separately in `positions.json`. Springs pull linked nodes together, repulsion spreads them out and Rapier colliders keep them apart in the initial view. The viewer imports the same graph into Graphology, uses its node IDs to join the two files and queries the live graph for neighbors and edge direction. Shinji has a fixed body at the origin. The camera orbits and zooms about that origin, including during selection and resizing. Projected labels are placed on each rendered frame to avoid collisions.
+
+[Presentation settings](../web/presentation.ts) define a sphere color and accent for each character. The TV episode count maps linearly to a radius of `6 + 16 × count / 26` before viewport scaling. Other nodes use graph degree with a capped radius. The build uses these radii to size the colliders. The viewer derives introductions and last TV appearances from the same arrays as the character sizes and interleaves them with [story milestones](milestones.md).
 
 ## Consumers
 

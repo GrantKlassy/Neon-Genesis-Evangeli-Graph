@@ -1,6 +1,6 @@
 {
   "name": "neon-genesis-evangeli-graph",
-  "version": "3.0.0",
+  "version": "4.0.0",
   "private": true,
   "description": "A 3D explorer and typed graph of Neon Genesis Evangelion",
   "license": "0BSD",

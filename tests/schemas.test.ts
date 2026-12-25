@@ -56,8 +56,8 @@ describe("registered schemas", () => {
     expect(schemaFor("character")).toMatchObject({
       properties: {
         attributes: {
-          required: expect.arrayContaining(["evageeks"]),
-          properties: { aliases: { uniqueItems: true } },
+          required: expect.arrayContaining(["evageeks", "appearances", "milestones"]),
+          properties: { aliases: { uniqueItems: true }, appearances: { uniqueItems: true, minItems: 1 } },
         },
       },
     });
@@ -83,8 +83,8 @@ describe("registered schemas", () => {
   });
 });
 
-describe("strict v3 contracts", () => {
-  it.each([1, 2, 4, "3", null, undefined])("rejects schema version %s", (schemaVersion) => {
+describe("strict v4 contracts", () => {
+  it.each([1, 2, 3, 5, "4", null, undefined])("rejects schema version %s", (schemaVersion) => {
     const { attributes, options } = sample();
     expect(graphHeader.safeParse({ options, attributes: { ...attributes, schemaVersion } }).success).toBe(false);
   });
@@ -99,6 +99,9 @@ describe("strict v3 contracts", () => {
     fails({ nodes: [] });
     fails({ edges: {} });
     fails({ attributes: { ...input.attributes, tagDefinitions: {} } });
+    const retired = { id: "dies-by-end-of-series", displayName: "Legacy", canonicalGate: { kind: "eoe" } };
+    const tagDefinitions = { ...input.attributes.tagDefinitions, [retired.id]: retired };
+    fails({ attributes: { ...input.attributes, tagDefinitions } });
   });
 
   it.each(["", "One", "node__", "char/abc", "no spaces", "_node", "char-shinji", 1])("rejects invalid node key %s", (key) => {
@@ -156,12 +159,33 @@ describe("strict v3 contracts", () => {
     }
   });
 
-  it("enforces the finale tag gate, valid tags and one tag per ID", () => {
+  it("requires a nonempty sequence of distinct TV appearances in episode order", () => {
+    const node = sample().nodes[0]!;
+    for (const appearances of [undefined, [], [0], [1.5], [27], [1, 1], [5, 3], ["25′"]]) {
+      expect(nodeRecord.safeParse({ ...node, attributes: { ...node.attributes, appearances } }).success).toBe(false);
+    }
+  });
+
+  it("keeps the two film episodes distinct from the TV ending and after it in the timeline", () => {
+    const node = sample().nodes[0]!;
+    const event = (episode: number | string) => ({ episode, label: "Appearance" });
+    const valid = (milestones: unknown) => nodeRecord.safeParse({ ...node, attributes: { ...node.attributes, milestones } }).success;
+    expect(valid([])).toBe(true);
+    expect(valid([26, "25′", "26′"].map(event))).toBe(true);
+    for (const milestones of [
+      undefined, [event(27)], [event("24′")], [event("25")], [event(3), event(2)],
+      [event("26′"), event("25′")], [event("25′"), event(26)],
+      [{ episode: 1, label: " " }], [{ ...event(2), unknown: true }],
+    ]) {
+      expect(valid(milestones)).toBe(false);
+    }
+  });
+
+  it("allows only the Child tag, once per character", () => {
     const node = sample().nodes[0]!;
     for (const tags of [
       [{ id: "child" }, { id: "child", revealedAt: { kind: "ep", episode: 7 } }],
-      [{ id: "dies-by-end-of-series" }],
-      [{ id: "dies-by-end-of-series", revealedAt: { kind: "ep", episode: 26 } }],
+      [{ id: "dies-by-end-of-series", revealedAt: { kind: "eoe" } }],
       [{ id: "unknown" }],
     ]) {
       expect(nodeRecord.safeParse({ ...node, attributes: { ...node.attributes, tags } }).success).toBe(false);

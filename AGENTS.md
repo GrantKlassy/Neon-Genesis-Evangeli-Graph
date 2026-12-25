@@ -29,14 +29,15 @@ The CLI loads canonical records on each run. `types` and `schema` also work on a
 
 - Give an independently identifiable, discoverable participant its own node. A shared lineage with multiple members is a family.
 - Express a fact about two entities as an edge. Put relationship-specific links and timing there. A named event with its own relationships can be a concept node.
-- Keep aliases, surname spellings and tags on their owner. Use a typed field for shared vocabulary. Optional `extensions` accepts namespaced JSON, such as `{"research.timeline":{"episodes":[3,17]}}`. Never hide node references, adjacency, reverse indexes or rendering settings there.
+- Keep aliases, surname spellings and tags on their owner. Use a typed field for shared vocabulary. Optional `extensions` accepts namespaced JSON, such as `{"research.notes":{"reviewed":true}}`. Never hide node references, adjacency, reverse indexes or rendering settings there.
 - Do not create new links just because a name appears in prose. Check the supporting source and preserve ambiguity when necessary.
 
 ## Add a node
 
 1. Inspect `npm run graph -- schema <kind>` and an existing record of that kind. Pick a stable lower-snake-case key with at least two components. Existing prefixes include `char_`, `loc_`, `org_`, `eva_` and `angel_`. Keep existing keys across label, spelling and directory changes. Never derive a key at runtime from a name or path.
 2. Write `data/nodes/<kind>/<key>.json` with exactly `key` and `attributes`. Supply `attributes.kind`, `displayName`, one full `evageeks` article URL and the kind-specific fields. Use `aliases` only for alternate names. Avoid repeating names or roles. Omit prose.
-3. Record reveal timing in `revealedAt`. Check tag and relationship rules. Add supported edges in their owners' files. A deliberately isolated node produces a review warning.
+3. For characters, record [TV appearances](docs/appearances.md) and [milestones](docs/milestones.md) separately. Add a palette in `web/presentation.ts`.
+4. Record reveal timing in `revealedAt`. Check tag and relationship rules. Add supported edges in their owners' files. A deliberately isolated node produces a review warning.
 
 ## Add an edge
 
@@ -57,6 +58,6 @@ The CLI loads canonical records on each run. `types` and `schema` also work on a
 
 `data/graph.json` holds only options and graph attributes. `schemas/graph.ts` defines the current version and record envelopes. Use optional fields for compatible extensions. For a breaking change, preserve a recoverable input snapshot, inventory IDs and facts, increment the schema version in both places and migrate every affected record together. Keep a focused transform or audit in `migrations/`, document ambiguities and intentional differences in `docs/migration.md`, and test invalid versions. Reconcile content, references, nested fields and directions in addition to counts. Remove obsolete representations after verification.
 
-`npm run verify:migration` checks both historical conversions against the v2 Git snapshot at `fc970b5` in a clone with history. Do not refresh its fingerprints or add new entities to the archived annotations. Ordinary additions can intentionally differ from that baseline.
+`npm run verify:migration` checks the historical conversions through v4 against the v2 Git snapshot at `fc970b5` in a clone with history. Do not refresh its fingerprints or add new entities to the archived annotations. Ordinary additions can intentionally differ from that baseline.
 
 `npm run check` runs TypeScript, validation, Vitest and the build. Fix reported file paths and entity keys, then rerun for graph-wide issues. Review warnings separately. `dist/graph.json` is generated, ignored and never edited by hand. Leave Node filesystem APIs in `src/io/` and command entry points. Keep `src/graph/index.ts` and its dependencies portable. See [architecture](docs/architecture.md) for the full build path.

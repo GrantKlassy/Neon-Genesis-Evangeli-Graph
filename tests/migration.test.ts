@@ -10,7 +10,8 @@ describe("compact graph migration", () => {
     expect(graph.getAttributes()).toMatchObject({
       id: "evangelion",
       source: "Neon Genesis Evangelion (TV, 1995) + End of Evangelion",
-      tagDefinitions: { "dies-by-end-of-series": { canonicalGate: { kind: "eoe" } } },
+      schemaVersion: 4,
+      tagDefinitions: { child: { id: "child", displayName: "Child" } },
     });
     expect(graph.getNodeAttributes("char_toji")).toMatchObject({
       aliases: expect.arrayContaining(["Fourth Child"]), evageeks: "https://wiki.evageeks.org/Toji_Suzuhara",

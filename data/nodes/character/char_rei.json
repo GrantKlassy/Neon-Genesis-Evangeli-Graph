@@ -11,15 +11,50 @@
     ],
     "evageeks": "https://wiki.evageeks.org/Rei_Ayanami",
     "role": "First Child",
+    "appearances": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "milestones": [
+      {
+        "episode": 21,
+        "label": "Rei I dies in flashback"
+      },
+      {
+        "episode": 23,
+        "label": "Rei II dies, Rei III appears"
+      },
+      {
+        "episode": "26′",
+        "label": "Rei III merges with Lilith"
+      }
+    ],
     "tags": [
       {
         "id": "child"
-      },
-      {
-        "id": "dies-by-end-of-series",
-        "revealedAt": {
-          "kind": "eoe"
-        }
       }
     ]
   }

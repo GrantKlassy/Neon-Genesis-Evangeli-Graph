@@ -10,12 +10,34 @@
     ],
     "evageeks": "https://wiki.evageeks.org/Kozo_Fuyutsuki",
     "role": "NERV Sub-Commander",
-    "tags": [
+    "appearances": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "milestones": [
       {
-        "id": "dies-by-end-of-series",
-        "revealedAt": {
-          "kind": "eoe"
-        }
+        "episode": "26′",
+        "label": "Enters Instrumentality"
       }
     ]
   }

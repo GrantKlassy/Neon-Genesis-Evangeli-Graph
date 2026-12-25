@@ -13,6 +13,15 @@
       "kind": "ep",
       "episode": 13
     },
-    "role": "Magi designer"
+    "role": "Magi designer",
+    "appearances": [
+      21
+    ],
+    "milestones": [
+      {
+        "episode": 21,
+        "label": "Dies in flashback"
+      }
+    ]
   }
 }

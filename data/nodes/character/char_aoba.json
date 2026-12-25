@@ -8,6 +8,34 @@
       "Aoba Shigeru"
     ],
     "evageeks": "https://wiki.evageeks.org/Shigeru_Aoba",
-    "role": "Bridge crew (sensors / comms)"
+    "role": "Bridge crew (sensors / comms)",
+    "appearances": [
+      1,
+      2,
+      3,
+      5,
+      6,
+      9,
+      10,
+      11,
+      12,
+      13,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "milestones": [
+      {
+        "episode": "26′",
+        "label": "Enters Instrumentality"
+      }
+    ]
   }
 }

@@ -1,5 +1,13 @@
 # Graph migrations
 
+## Version 3 to 4
+
+The [v3 source](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/tree/a886c13e3b46277b8d0e82da36e87b1c58d937d4) remains in Git. Version 4 retains all 90 node keys, 292 edge keys, endpoints, directions, reveal thresholds and five Child tags.
+
+All 20 characters now carry `appearances` and `milestones`. Read [the timeline contract](ontology.md#character-timelines) before using either field. The nine `dies-by-end-of-series` tags and their shared definition have been removed. A single status conflated deaths, Instrumentality and ambiguous outcomes. The new records distinguish events shown in the TV series from events in the film. A later appearance can be a flashback or a vision.
+
+Run `npm run verify:migration` in a clone containing `fc970b5`. The [audit](../migrations/verify-v2.ts) checks the historical fingerprints, reconstructs v3 from v2 and compares all inherited fields with v4 after accounting for the version and retired tag. Validation checks the new timeline arrays separately. See [appearance sources](appearances.md) for provenance. The audit leaves the working tree untouched. Future data edits can intentionally diverge from this release. For routine validation use `npm run check`.
+
 ## Version 2 to 3
 
 The [v2 source](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/tree/fc970b53796d10c4a1b5ba2dbb20e13284894fbf) remains in Git. Version 3 retains all 90 node IDs and all 292 edge IDs, endpoint pairs and directions (279 directed, 13 mutual). It keeps all 61 node and 209 edge reveal gates, the character tags, unit and Angel numbers, and Magi personalities.
@@ -19,10 +27,6 @@ The [v2 source](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/tree/
 | `angel_encounter`, `angel_lore`, `concept_link`, `equipment_link`, `event_context`, `institutional_link`, `motif`, `relationship`, `scenario` | `related_to` | 101 |
 
 Other kinds retain their names. The [ontology](ontology.md) describes all 8 node kinds and 15 edge kinds.
-
-### Verify the release
-
-Run `npm run verify:migration` from a clone containing commit `fc970b5`. The audit loads the v2 snapshot from Git, checks the original v1 and v2 fingerprints, applies the v3 changes and compares the complete result with the current graph. It does not rewrite files. Future data edits can intentionally diverge from this release. For routine validation use `npm run check`.
 
 ## Historical migration from schema v1 to Graphology v2
 

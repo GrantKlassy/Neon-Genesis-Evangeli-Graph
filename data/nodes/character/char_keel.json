@@ -15,12 +15,20 @@
       "episode": 14
     },
     "role": "Chairman of SEELE",
-    "tags": [
+    "appearances": [
+      2,
+      10,
+      14,
+      17,
+      20,
+      21,
+      23,
+      24
+    ],
+    "milestones": [
       {
-        "id": "dies-by-end-of-series",
-        "revealedAt": {
-          "kind": "eoe"
-        }
+        "episode": "26′",
+        "label": "Enters Instrumentality"
       }
     ]
   }

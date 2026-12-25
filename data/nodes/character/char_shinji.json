@@ -10,6 +10,40 @@
     ],
     "evageeks": "https://wiki.evageeks.org/Shinji_Ikari",
     "role": "Third Child",
+    "appearances": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "milestones": [
+      {
+        "episode": "26′",
+        "label": "Rejects Instrumentality"
+      }
+    ],
     "tags": [
       {
         "id": "child"

@@ -7,6 +7,7 @@ it("keeps a separate 3D position and searchable name for every graph node", asyn
   const graph = dataset();
   const before = graph.export();
   const positions = await settle(graph);
+  expect(positions["char_shinji"]).toEqual([0, 0, 0]);
   expect(graph.export()).toEqual(before);
   expect(Object.keys(positions).sort()).toEqual(graph.nodes().sort());
   for (const position of Object.values(positions)) {
@@ -22,4 +23,22 @@ it("keeps a separate 3D position and searchable name for every graph node", asyn
   }
   expect(findNodes(nodes, "third child")[0]?.key).toBe("char_shinji");
   expect(findNodes(nodes, "Unit 01")[0]?.key).toBe("eva_unit01");
+});
+
+it("gives every character a distinct palette and scales by TV appearances alone", () => {
+  const { nodes, byId } = makeModel(full(), {});
+  const cast = nodes.filter(n => n.kind === "character");
+  expect(cast.length).toBeGreaterThan(0);
+  expect(new Set(cast.map(n => n.color)).size).toBe(cast.length);
+  for (const character of cast) {
+    expect(character.accent).toMatch(/^#[0-9a-f]{6}$/i);
+    expect(character.radius).toBeGreaterThanOrEqual(6);
+    for (const other of cast) {
+      expect(Math.sign(character.radius - other.radius))
+        .toBe(Math.sign(character.appearances.length - other.appearances.length));
+    }
+  }
+  expect(byId.get("char_shinji")?.color).toBe("#3455db");
+  expect(byId.get("char_asuka")?.color).toBe("#e32636");
+  expect(byId.get("char_rei")?.color).toBe("#adb5bd");
 });

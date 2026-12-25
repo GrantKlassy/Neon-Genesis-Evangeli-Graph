@@ -13,6 +13,21 @@
       "kind": "ep",
       "episode": 22
     },
-    "role": "Unit-02 contact experiment subject"
+    "role": "Unit-02 contact experiment subject",
+    "appearances": [
+      22,
+      24,
+      25
+    ],
+    "milestones": [
+      {
+        "episode": 22,
+        "label": "Death revealed"
+      },
+      {
+        "episode": "25′",
+        "label": "Heard in Unit-02"
+      }
+    ]
   }
 }

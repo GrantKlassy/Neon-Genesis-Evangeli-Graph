@@ -14,15 +14,23 @@
       "episode": 24
     },
     "role": "Fifth Child",
+    "appearances": [
+      24,
+      25
+    ],
+    "milestones": [
+      {
+        "episode": 24,
+        "label": "Dies"
+      },
+      {
+        "episode": "26′",
+        "label": "Appears in Instrumentality"
+      }
+    ],
     "tags": [
       {
         "id": "child"
-      },
-      {
-        "id": "dies-by-end-of-series",
-        "revealedAt": {
-          "kind": "eoe"
-        }
       }
     ]
   }

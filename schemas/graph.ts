@@ -3,7 +3,7 @@ import { edgeAttributes, nodeAttributes } from "./registry.ts";
 import { tagDefinitions } from "./shared/reveal.ts";
 import { edgeKey, extensions, nodeKey, text } from "./shared/values.ts";
 
-export const schemaVersion = 3;
+export const schemaVersion = 4;
 
 export const graphHeader = z.strictObject({
   options: z.strictObject({

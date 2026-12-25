@@ -4,7 +4,7 @@ The dataset covers the 26 TV episodes and *The End of Evangelion*. It includes s
 
 ## Shared contract
 
-`data/graph.json` holds Graphology options, `schemaVersion: 3`, the graph ID, title, source and tag definitions. A tag definition has an ID and display name. Death status also has a finale gate. Graph, node and edge attributes accept optional namespaced JSON under `extensions`, such as `research.timeline`. Values must use finite numbers and exclude `__proto__` at every depth.
+`data/graph.json` holds Graphology options, `schemaVersion: 4`, the graph ID, title, source and tag definitions. A tag definition has an ID and display name. Graph, node and edge attributes accept optional namespaced JSON under `extensions`, such as `research.notes`. Values must use finite numbers and exclude `__proto__` at every depth.
 
 A **node** has a stable `key` and `attributes`. Each node requires `kind`, `displayName` and one `evageeks` article URL. Use `aliases` for additional names, including surnames. Names and aliases must be unique after Unicode normalization, case folding and removal of spaces, periods, underscores, hyphens and apostrophes. For example, a single `Unit-01` label covers searches for `unit01` and `Unit 01`.
 
@@ -17,7 +17,16 @@ An **EvaGeeks reference** is a direct HTTPS link such as `https://wiki.evageeks.
 Use `revealedAt` for an episode (`{"kind":"ep","episode":17}`, integer 1–26) or the finale (`{"kind":"eoe"}`). The finale gate opens with the film or TV episode 25 onward by the original convention. Ungated nodes are open from the start. The CLI returns full records.
 
 - Each edge inherits both endpoint restrictions. An explicit threshold cannot precede either endpoint in source order (episodes 1–26, then finale). Both `identity_reveal` and `eliminated` require a threshold and an EvaGeeks link.
-- Only characters carry `tags`. Each tag ID is unique within a character and inherits the character gate. A `child` tag can add its own threshold, as Toji's does at episode 17. Every `dies-by-end-of-series` tag requires the finale gate.
+- A designated Child has one `child` tag in the character’s `tags` array. It inherits the character gate and can add a threshold of its own, as Toji’s does at episode 17. Omit the array for other characters.
+
+### Character timelines
+
+Every character has two arrays.
+
+- `appearances` lists TV episode numbers in strictly increasing order. Include at least one episode. Count each episode once, even if the character appears in several scenes. The first and last entries give their first and last TV appearances. See [appearance sources and counting rules](appearances.md).
+- `milestones` records events in episode order. Each entry has an `episode` and a brief `label`. Use integers 1–26 for TV, then the strings `"25′"` and `"26′"` for the two parts of *The End of Evangelion*. Use `[]` when there are no additional events.
+
+These fields describe what the audience sees. A flashback may show an earlier event, and an appearance may precede a character’s identity reveal. Keep `revealedAt` independent of the timeline.
 
 ## Registry
 
@@ -29,7 +38,7 @@ Read a comma-separated group as alternatives. Each line in a cell is one allowed
 | Kind | Meaning | Additional fields (optional marked with ?) |
 | --- | --- | --- |
 | `angel` | A numbered Angel in the TV and film sequence, including humanity. | number |
-| `character` | An individual member of the cast, including Pen Pen. | role, tags? |
+| `character` | An individual member of the cast, including Pen Pen. | role, appearances, milestones, tags? |
 | `concept` | An event, theme, phenomenon, object or idea. |  |
 | `eva` | A numbered Evangelion unit or the Mass Production series. | number |
 | `family` | A lineage shared by at least two cast members. |  |

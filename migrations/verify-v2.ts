@@ -101,6 +101,22 @@ if (import.meta.main) {
   verifyMigration(source);
   const result = loadGraph();
   if (!result.ok) throw new Error(result.errors.map(formatIssue).join("\n"));
-  assert.deepEqual(serializeGraph(result.graph), migrate(source));
-  console.log(`Verified v1 → v2 → v3 for ${source.nodes.length} nodes and ${source.edges.length} edges.`);
+  // V4 adds episode research. Compare every inherited field after removing
+  // the retired tag from the historical side and new fields from the live side.
+  const expected = migrate(source);
+  expected.attributes.schemaVersion = 4;
+  delete expected.attributes.tagDefinitions["dies-by-end-of-series"];
+  for (const { attributes } of expected.nodes) {
+    if (!attributes.tags) continue;
+    attributes.tags = attributes.tags.filter(tag => tag.id !== "dies-by-end-of-series");
+    if (!attributes.tags.length) delete attributes.tags;
+  }
+  const current = serializeGraph(result.graph);
+  const nodes = current.nodes.map(node => {
+    if (node.attributes.kind !== "character") return node;
+    const { appearances, milestones, ...attributes } = node.attributes;
+    return { key: node.key, attributes };
+  });
+  assert.deepEqual({ ...current, nodes }, expected);
+  console.log(`Verified v1 → v2 → v3 → v4 for ${source.nodes.length} nodes and ${source.edges.length} edges.`);
 }

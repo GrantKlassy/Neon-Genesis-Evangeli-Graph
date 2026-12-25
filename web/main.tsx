@@ -11,6 +11,6 @@ async function load(path: string) {
   return response.json();
 }
 
-Promise.all([load("./graph.json"), load("./positions.json")])
+Promise.all([load("./graph.json?v=4"), load("./positions.json?v=4")])
   .then(([data, positions]) => root.render(<App model={makeModel(data, positions)} />))
-  .catch(() => root.render(<p>Graph unavailable. <a href="./">Reload</a></p>));
+  .catch(() => root.render(<p className="status">Graph unavailable. <a href="./">Reload</a></p>));

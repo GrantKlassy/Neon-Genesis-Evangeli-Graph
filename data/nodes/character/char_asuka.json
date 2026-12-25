@@ -16,15 +16,39 @@
       "episode": 8
     },
     "role": "Second Child",
+    "appearances": [
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      22,
+      23,
+      24,
+      25,
+      26
+    ],
+    "milestones": [
+      {
+        "episode": "25′",
+        "label": "Unit-02 destroyed"
+      },
+      {
+        "episode": "26′",
+        "label": "Returns on the beach"
+      }
+    ],
     "tags": [
       {
         "id": "child"
-      },
-      {
-        "id": "dies-by-end-of-series",
-        "revealedAt": {
-          "kind": "eoe"
-        }
       }
     ]
   }

@@ -13,6 +13,28 @@
       "kind": "ep",
       "episode": 3
     },
-    "role": "Class representative"
+    "role": "Class representative",
+    "appearances": [
+      3,
+      6,
+      7,
+      9,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      19,
+      22,
+      23,
+      26
+    ],
+    "milestones": [
+      {
+        "episode": "26′",
+        "label": "Appears in group photo"
+      }
+    ]
   }
 }

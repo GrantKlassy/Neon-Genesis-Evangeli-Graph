@@ -4,11 +4,13 @@
 
 Explore the characters, Angels, Evas and connections in *Neon Genesis Evangelion* (the 1995 TV series) and *The End of Evangelion*. The graph includes **unmarked spoilers**. You can also query the dataset from the command line.
 
-Version 3 uses one display name and one [EvaGeeks](https://wiki.evageeks.org/) link per node. The 90 nodes and 292 connections keep their keys. Consumers moving from v2 should read the [field and type changes](docs/migration.md).
+Version 4 adds [TV appearances](docs/appearances.md) and [story milestones](docs/milestones.md) for all 20 characters. The 90 nodes and 292 connections keep their keys. See the [schema migration](docs/migration.md) for changes to the downloadable graph.
 
 ## Explore in 3D
 
-Drag to orbit, scroll or pinch to zoom, and select a node for its details, EvaGeeks link and connections. Select a connection to follow it. Click a legend entry to highlight its category. Press `/` to search by name or alias and `Escape` to clear the selection. The bottom right framing icon resets the view.
+Shinji stays at the center. Drag to orbit, scroll or pinch to zoom, and select a node for its details, EvaGeeks link and connections. Select a connection to follow it. Use the search icon or press `/` to search by name or alias. Press `Escape` to clear the selection. The framing icon resets the view.
+
+Each character has a [color palette](web/presentation.ts). Larger character nodes appear in more TV episodes. Other nodes grow with their number of connections. Timelines distinguish the TV ending from episodes 25′ and 26′ of *The End of Evangelion*.
 
 The React viewer uses Three.js, React Three Fiber and Drei. It prefers WebGPU and supports WebGL2 (`?backend=webgl2` forces it). Zustand tracks the current selection. Rapier 3D settles the graph at build time, so users open the same layout without downloading a physics engine.
 

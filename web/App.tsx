@@ -1,7 +1,6 @@
 import { Component, lazy, Suspense, useEffect, useRef, useState, type ReactNode } from "react";
-import { colors, findNodes, kinds, title, useGraph, type Item, type Model } from "./model.ts";
+import { findNodes, title, useGraph, type Item, type Model } from "./model.ts";
 import { Icon } from "./Icon.tsx";
-import mark from "./mark.svg";
 
 const Scene = lazy(async () => ({ default: (await import("./Scene.tsx")).Scene }));
 
@@ -43,7 +42,7 @@ function Search({ model }: { model: Model }) {
     select(key);
     input.current?.blur();
   }
-  return <div className="search">
+  return <div className="search" title="Search nodes (/)">
     <div className="field">
       <Icon name="search" />
       <input ref={input} placeholder="Search nodes" aria-label="Search nodes" role="combobox"
@@ -61,7 +60,6 @@ function Search({ model }: { model: Model }) {
             document.getElementById("result-" + next)?.scrollIntoView({ block: "nearest" });
           }
         }} />
-      <kbd>/</kbd>
     </div>
     {open && <div id="results" role="listbox" aria-label="Nodes" className="menu" onMouseDown={e => e.preventDefault()}>
       {!results.length && <div className="empty">No matching nodes</div>}
@@ -73,53 +71,61 @@ function Search({ model }: { model: Model }) {
   </div>;
 }
 
-function Legend() {
-  const { kind, filter } = useGraph();
-  const [expanded, setExpanded] = useState(false);
-  return <div className="legend" data-expanded={expanded}>
-    <button className="legend-toggle" onClick={() => setExpanded(!expanded)} aria-expanded={expanded}>
-      {kind ? <><Dot color={colors[kind]} />{title(kind)}</> : "Legend"}<Icon name="down" size={15} />
-    </button>
-    <div className="kinds">
-      {kinds.map(k => <button key={k} aria-pressed={kind === k}
-        className={kind && kind !== k ? "muted" : ""}
-        onClick={() => { filter(kind === k ? null : k); setExpanded(false); }}>
-        <Dot color={colors[k]} />{title(k)}
-      </button>)}
-    </div>
-  </div>;
+function Timeline({ node }: { node: Extract<Item, { kind: "character" }> }) {
+  const { appearances, milestones } = node;
+  const first = appearances[0]!, last = appearances.at(-1)!;
+  const order = (episode: string | number) => typeof episode === "number" ? episode : episode === "25′" ? 27 : 28;
+  const events = [
+    { episode: first, label: first === last ? "Only TV appearance" : "Introduced" },
+    ...milestones,
+    ...(first === last ? [] : [{ episode: last, label: "Last TV appearance" }]),
+  ].sort((a, b) => order(a.episode) - order(b.episode));
+  return <ol className="timeline" aria-label="Timeline">
+    {events.map(({ episode, label }) => (
+      <li key={episode + label}>
+        <span>{typeof episode === "number" ? "Ep. " + String(episode).padStart(2, "0") : "EoE " + episode}</span>
+        {label}
+      </li>
+    ))}
+  </ol>;
 }
 
 function Details({ node, model }: { node: Item; model: Model }) {
   const select = useGraph(s => s.select);
-  const gate = node.revealedAt;
+  const gate = node.kind === "character" ? undefined : node.revealedAt;
   const edges = model.graph.mapEdges(node.key, (id, edge, from, to, _a, _b, mutual) => ({
     id, name: title(edge.kind), direction: mutual ? "mutual" : from === node.key ? "arrow" : "back",
     other: model.byId.get(from === node.key ? to : from)!,
   } as const)).sort((a, b) => a.other.displayName.localeCompare(b.other.displayName));
-  return <aside aria-label="Node details">
+  return <aside aria-label="Node details" style={{ "--accent": node.accent } as React.CSSProperties}>
     <div className="info">
       <div className="kind"><Dot color={node.color} />{title(node.kind)}
         <button aria-label="Close details" onClick={() => select(null)}><Icon name="close" /></button>
       </div>
       <h2>{node.displayName}</h2>
+    </div>
+    <div className="detail-scroll">
       <div className="facts">
-        {node.kind === "character" && <span>{node.role}</span>}
+        {node.kind === "character" && <>
+          <span>{node.role}</span>
+          <span>{node.appearances.length} TV {node.appearances.length === 1 ? "episode" : "episodes"}</span>
+        </>}
         {node.kind === "angel" && <span>Angel {node.number}</span>}
         {node.kind === "magi" && <span>{node.personality}</span>}
         {gate && <span>{gate.kind === "eoe" ? "The End of Evangelion" : "Episode " + gate.episode}</span>}
       </div>
+      {node.kind === "character" && <Timeline node={node} />}
       <a href={node.evageeks} target="_blank" rel="noopener noreferrer">EvaGeeks<Icon name="external" size={16} /></a>
-    </div>
-    <h3>Connections <span>{node.degree}</span></h3>
-    <div className="connections">
-      {edges.map(({ id, name, direction, other }) => <button key={id} onClick={() => select(other.key)}>
-        <Dot color={other.color} />
-        <span>{other.displayName}<small>{name}</small></span>
-        <span aria-label={direction === "arrow" ? "Outgoing" : direction === "back" ? "Incoming" : "Mutual"}>
-          <Icon name={direction} size={16} />
-        </span>
-      </button>)}
+      <h3>Connections <span>{node.degree}</span></h3>
+      <div className="connections">
+        {edges.map(({ id, name, direction, other }) => <button key={id} onClick={() => select(other.key)}>
+          <Dot color={other.color} />
+          <span>{other.displayName}<small>{name}</small></span>
+          <span aria-label={direction === "arrow" ? "Outgoing" : direction === "back" ? "Incoming" : "Mutual"}>
+            <Icon name={direction} size={16} />
+          </span>
+        </button>)}
+      </div>
     </div>
   </aside>;
 }
@@ -128,23 +134,10 @@ export function App({ model }: { model: Model }) {
   const id = useGraph(s => s.selected);
   const selected = id ? model.byId.get(id) : null;
   return <main data-selected={!!selected}>
-    <header>
-      <div className="brand">
-        <img width="39" height="39" src={mark} alt="" />
-        <div><h1>Evangeli-Graph</h1>
-          <div className="counts">{model.nodes.length} nodes <span>·</span> {model.graph.size} edges</div>
-        </div>
-      </div>
-      <Search model={model} />
-    </header>
+    <Search model={model} />
     <GraphicsBoundary>
       <Suspense fallback={<p className="status">Loading graph…</p>}><Scene model={model} /></Suspense>
     </GraphicsBoundary>
-    {selected ? <Details key={selected.key} node={selected} model={model} /> : <Legend />}
-    <footer>
-      <span><Icon name="orbit" size={15} />Drag to rotate</span>
-      <span><Icon name="mouse" size={15} />Scroll to zoom</span>
-      <span><Icon name="pointer" size={15} />Click a node</span>
-    </footer>
+    {selected && <Details key={selected.key} node={selected} model={model} />}
   </main>;
 }
