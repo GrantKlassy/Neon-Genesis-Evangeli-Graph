@@ -1,6 +1,6 @@
 # Neon Genesis Evangeli-Graph
 
-**[Explore the interactive 3D graph](https://grantklassy.github.io/Neon-Genesis-Evangeli-Graph/)**
+**[Explore the interactive 3D graph](https://evangelion.grantklassy.com/)**
 
 Explore the characters, Angels, Evas and connections in *Neon Genesis Evangelion* (the 1995 TV series) and *The End of Evangelion*. The graph includes **unmarked spoilers**. You can also query the dataset from the command line.
 
@@ -32,7 +32,9 @@ npm run dev
 
 ## GitHub Pages
 
-Each push to `main` runs [Check graph and publish Pages](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/actions/workflows/check.yml). Once the checks pass, GitHub Actions publishes the contents of `dist/` to [GitHub Pages](https://grantklassy.github.io/Neon-Genesis-Evangeli-Graph/).
+Each push to `main` runs [Check graph and publish Pages](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/actions/workflows/check.yml). Once the checks pass, GitHub Actions publishes the contents of `dist/` to GitHub Pages at [evangelion.grantklassy.com](https://evangelion.grantklassy.com/).
+
+The build copies [CNAME](CNAME) into `dist/`. GitHub Actions deployments use the custom domain configured in [Pages settings](https://github.com/GrantKlassy/Neon-Genesis-Evangeli-Graph/settings/pages). In Cloudflare, the `evangelion` CNAME should point to `grantklassy.github.io` with proxying off.
 
 ## Inspect the data
 
