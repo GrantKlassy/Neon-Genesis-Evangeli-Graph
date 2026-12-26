@@ -13,8 +13,11 @@ class GraphicsBoundary extends Component<{ children: ReactNode }> {
   }
 }
 
-function Dot({ color }: { color: string }) {
-  return <span className="dot" style={{ backgroundColor: color }} />;
+function Dot({ node }: { node: Item }) {
+  const background = node.kind === "eva"
+    ? `linear-gradient(155deg, ${node.color} 60%, ${node.accent} 60%)`
+    : node.color;
+  return <span className="dot" style={{ background }} />;
 }
 
 function Search({ model }: { model: Model }) {
@@ -65,7 +68,7 @@ function Search({ model }: { model: Model }) {
       {!results.length && <div className="empty">No matching nodes</div>}
       {results.map((item, i) => <button key={item.key} role="option" id={"result-" + i} tabIndex={-1}
         aria-selected={index === i} onClick={() => choose(item.key)}>
-        <Dot color={item.color} />{item.displayName}<small>{title(item.kind)}</small>
+        <Dot node={item} />{item.displayName}<small>{title(item.kind)}</small>
       </button>)}
     </div>}
   </div>;
@@ -99,7 +102,7 @@ function Details({ node, model }: { node: Item; model: Model }) {
   } as const)).sort((a, b) => a.other.displayName.localeCompare(b.other.displayName));
   return <aside aria-label="Node details" style={{ "--accent": node.accent } as React.CSSProperties}>
     <div className="info">
-      <div className="kind"><Dot color={node.color} />{title(node.kind)}
+      <div className="kind"><Dot node={node} />{title(node.kind)}
         <button aria-label="Close details" onClick={() => select(null)}><Icon name="close" /></button>
       </div>
       <h2>{node.displayName}</h2>
@@ -119,7 +122,7 @@ function Details({ node, model }: { node: Item; model: Model }) {
       <h3>Connections <span>{node.degree}</span></h3>
       <div className="connections">
         {edges.map(({ id, name, direction, other }) => <button key={id} onClick={() => select(other.key)}>
-          <Dot color={other.color} />
+          <Dot node={other} />
           <span>{other.displayName}<small>{name}</small></span>
           <span aria-label={direction === "arrow" ? "Outgoing" : direction === "back" ? "Incoming" : "Mutual"}>
             <Icon name={direction} size={16} />

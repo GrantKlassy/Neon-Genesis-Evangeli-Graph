@@ -42,3 +42,15 @@ it("gives every character a distinct palette and scales by TV appearances alone"
   expect(byId.get("char_asuka")?.color).toBe("#e32636");
   expect(byId.get("char_rei")?.color).toBe("#adb5bd");
 });
+
+it("uses two colors for every Eva and supports search by shortcode", () => {
+  const { nodes, byId } = makeModel(full(), {});
+  for (const node of nodes) {
+    expect(findNodes(nodes, node.shortcode)[0]?.key).toBe(node.key);
+    if (node.kind === "eva") {
+      expect(node.accent).toMatch(/^#[0-9a-f]{6}$/i);
+      expect(node.accent).not.toBe(node.color);
+    }
+  }
+  expect(byId.get("eva_unit01")).toMatchObject({ color: "#8245d9", accent: "#a0ff48" });
+});

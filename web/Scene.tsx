@@ -7,6 +7,7 @@ import { useGraph, type Item, type Model } from "./model.ts";
 import { anchor } from "./presentation.ts";
 import { Icon } from "./Icon.tsx";
 
+const cameraDistance = 3000;
 const { ACTION } = CameraControlsImpl;
 const mouseButtons = { left: ACTION.ROTATE, middle: ACTION.ZOOM, right: ACTION.NONE, wheel: ACTION.NONE };
 const touches = { one: ACTION.TOUCH_ROTATE, two: ACTION.TOUCH_ZOOM, three: ACTION.NONE };
@@ -30,91 +31,92 @@ function place(nodes: Item[], width: number, height: number) {
   const portrait = height > width * 1.1;
   const w = Math.min(width * (portrait ? 0.89 : 0.79), height * 1.48);
   const h = Math.min(height * (portrait ? 0.78 : 0.8), w * (portrait ? 1.78 : 0.86));
-  const scale = Math.max(0.54, Math.min(1.32, Math.sqrt(w * h / 700000)));
-  return nodes.map(node => {
+  const scale = Math.max(0.61, Math.min(1.32, Math.sqrt(w * h / 700000)));
+  const points = nodes.map(node => {
     const [x, y, z] = node.coords;
-    const position = new Vector3((portrait ? -y : x) * w, (portrait ? x : y) * h, z * Math.min(w, h) * 0.88);
+    const position = new Vector3((portrait ? -y : x) * w, (portrait ? x : y) * h, z * w);
     const radius = node.radius * scale;
     return { ...node, position, radius };
   });
+  return { points, depth: w };
 }
 
-type Placed = ReturnType<typeof place>;
-type Box = { left: number; top: number; right: number; bottom: number };
+type Placed = ReturnType<typeof place>["points"];
 
 function Labels({ points, container, active }: {
   points: Placed; container: HTMLDivElement; active: Set<string> | null;
 }) {
-  const { hover, selected } = useGraph();
-  const labels = useMemo(() => Array.from(container.querySelectorAll<HTMLButtonElement>(".point")), [container]);
-  const small = useThree(s => s.size.width < 700);
-  const widths = useRef<number[]>([]);
+  const { selected, hover } = useGraph();
+  const labels = useMemo(() => Array.from(container.querySelectorAll<HTMLButtonElement>(".point"), el => ({
+    el, text: el.querySelector("span")!, width: 0,
+  })), [container]);
   useLayoutEffect(() => {
-    const texts = labels.map(el => el.querySelector("span")!);
-    for (const text of texts) text.hidden = false;
-    widths.current = texts.map(text => text.offsetWidth);
-  }, [labels, small]);
+    // Measure once at a known font size. Fit the code to the sphere, not its larger hit target.
+    for (const { text } of labels) text.style.fontSize = "16px";
+    for (const label of labels) label.width = label.text.offsetWidth / 16;
+  }, [labels]);
+
   const projected = useMemo(() => new Vector3(), []);
   useFrame(({ camera, size: { width, height } }) => {
     camera.updateMatrixWorld();
-    const boxes: Box[] = [
-      { left: width - 100, top: 0, right: width, bottom: 100 },
-      { left: width - 100, top: height - 180, right: width, bottom: height },
-    ];
-    const candidates = points.map((point, i) => {
+    const centerZ = projected.set(0, 0, 0).project(camera).z;
+    const circles = points.map((point, i) => {
       projected.copy(point.position).project(camera);
       const x = (projected.x + 1) * width / 2;
       const y = (1 - projected.y) * height / 2;
-      const r = point.radius * camera.zoom;
-      const el = labels[i]!;
-      el.style.transform = `translate3d(${x}px,${y}px,0)`;
-      el.style.zIndex = point.key === anchor ? "2000" : String(Math.round(1000 - 500 * projected.z));
-      el.style.setProperty("--r", `${r}px`);
-      boxes.push({ left: x - r, top: y - r, right: x + r, bottom: y + r });
-      return { x, y, r, el, point, width: widths.current[i]!, index: boxes.length - 1 };
-    });
-    let remaining = Math.floor((small ? 4 : 8) * camera.zoom);
-    const rank = (key: string) => key === selected ? 2 : key === hover ? 1 : 0;
-    const score = (p: Item) => rank(p.key) * 100 + (p.key === anchor ? 50 : 0)
-      + (p.kind === "character" && p.tags?.some(tag => tag.id === "child") ? 4 : 0) + p.degree + p.radius;
-    candidates.sort((a, b) => score(b.point) - score(a.point));
-    for (const { x, y, r, el, point, width: labelWidth, index } of candidates) {
-      const text = el.firstElementChild as HTMLSpanElement;
-      text.hidden = true;
-      const priority = rank(point.key) > 0;
-      if (!priority && (remaining < 1 || (active && !active.has(point.key)))) continue;
-      if (x < 0 || x > width || y < 0 || y > height) continue;
-      const padding = point.key === selected ? r * 1.2 + 12 : r + 7;
-      const offsets = [
-        [-labelWidth / 2, padding], [-labelWidth / 2, -padding - 18],
-        [padding, -9], [-padding - labelWidth, -9],
-      ] as const;
-      for (const [dx, dy] of offsets) {
-        const left = x + dx, top = y + dy, right = left + labelWidth, bottom = top + 18;
-        if (left < 6 || right > width - 6 || top < 65 || bottom > height - 24) continue;
-        if (!priority && boxes.some((b, j) => j !== index &&
-          left < b.right + 6 && right > b.left - 6 && top < b.bottom + 4 && bottom > b.top - 4)) continue;
-        text.style.transform = `translate(${dx}px,${dy}px)`;
-        text.hidden = false;
-        boxes.push({ left, top, right, bottom });
-        remaining--;
-        break;
+      const r = point.radius * camera.zoom * (point.key === selected ? 1.2 : 1);
+      const z = point.key === anchor ? -Infinity : projected.z;
+      const label = labels[i]!;
+      label.el.style.transform = `translate3d(${x}px,${y}px,0)`;
+      label.el.style.setProperty("--r", `${r}px`);
+      return { x, y, z, r, label, key: point.key };
+    }).sort((a, b) => a.z - b.z);
+
+    for (const [i, { x, y, z, r, label, key }] of circles.entries()) {
+      const { el, text } = label;
+      el.style.zIndex = String(circles.length - i);
+      const size = Math.min(17, r * 0.68, r * 1.68 / label.width);
+      const dim = active && !active.has(key) && key !== hover;
+      let show = key === anchor || (z <= centerZ && !dim && size >= 8);
+      // HTML text has no depth buffer. Test its bounds against nearer spheres.
+      for (let j = 0; show && j < i; j++) {
+        const front = circles[j]!;
+        const dx = Math.max(0, Math.abs(x - front.x) - size * label.width / 2);
+        const dy = Math.max(0, Math.abs(y - front.y) - size / 2);
+        if (dx * dx + dy * dy < front.r * front.r) show = false;
       }
+      text.hidden = !show;
+      if (show) text.style.fontSize = `${size}px`;
     }
   });
   return null;
 }
 
-function Network({ model, container, controls }: {
+// Latitude bands are part of the Eva sphere, so they turn and occlude with it.
+function EvaBands({ point, scale, dim }: { point: Placed[number]; scale: number; dim: boolean }) {
+  const accent = new Color(point.accent).multiplyScalar(dim ? 0.105 : 1);
+  return <group position={point.position} rotation-z={-0.28} scale={scale}>
+    {[0.65, Math.PI - 0.95].map(start => (
+      <mesh key={start}>
+        <sphereGeometry args={[1.004, 32, 6, 0, Math.PI * 2, start, 0.3]} />
+        <meshPhongMaterial color={accent} shininess={24} />
+      </mesh>
+    ))}
+  </group>;
+}
+
+function Network({ model, container, controls, autoRotate }: {
+  autoRotate: boolean;
   model: Model; container: HTMLDivElement; controls: RefObject<CameraControls | null>;
 }) {
   const { selected, hover } = useGraph();
   const { width, height } = useThree(s => s.size);
   const mesh = useRef<InstancedMesh>(null);
-  const points = useMemo(() => place(model.nodes, width, height), [model, width, height]);
+  const { points, depth } = useMemo(() => place(model.nodes, width, height), [model, width, height]);
   const byId = useMemo(() => new Map(points.map(p => [p.key, p])), [points]);
   const center = byId.get(anchor)!;
   const orbiting = useMemo(() => points.filter(p => p.key !== anchor), [points]);
+  const units = useMemo(() => points.filter(p => p.kind === "eva"), [points]);
   const focus = selected ?? hover;
   const active = useMemo(() => {
     if (focus) return new Set([focus, ...model.graph.neighbors(focus)]);
@@ -145,6 +147,20 @@ function Network({ model, container, controls }: {
   }, [orbiting, active, selected, hover]);
 
   const invalidate = useThree(s => s.invalidate);
+  const resumeAt = useRef(0);
+  function deferOrbit() {
+    resumeAt.current = performance.now() + 1600;
+    invalidate();
+  }
+  useEffect(() => { invalidate(); }, [autoRotate, focus, invalidate]);
+  // Run before Drei updates the camera. Stop requesting frames while inspecting a node.
+  useFrame(({ camera }, delta) => {
+    const ctrl = controls.current;
+    if (!ctrl || !autoRotate || focus || camera.zoom > 1.001 || ctrl.currentAction !== ACTION.NONE) return;
+    if (performance.now() >= resumeAt.current) ctrl.azimuthAngle -= Math.min(delta, 0.1) * 0.085;
+    invalidate();
+  }, -2);
+
   useEffect(() => {
     function wheel(event: WheelEvent) {
       event.preventDefault();
@@ -164,7 +180,9 @@ function Network({ model, container, controls }: {
   return <>
     <CameraControls ref={controls} domElement={container} minZoom={0.35} maxZoom={6}
       mouseButtons={mouseButtons} touches={touches} dollySpeed={2.4} smoothTime={0.09}
-      draggingSmoothTime={0.025} onControlStart={() => useGraph.getState().highlight(null)} />
+      draggingSmoothTime={0.025} onControlEnd={deferOrbit} onTransitionStart={deferOrbit}
+      onControlStart={() => useGraph.getState().highlight(null)} />
+    <fog attach="fog" args={["#0d0f18", cameraDistance - 0.08 * depth, cameraDistance + 0.64 * depth]} />
     <ambientLight intensity={1.5} />
     <directionalLight position={[-5, 7, 4]} intensity={2.45} />
     <directionalLight position={[3, -3, -4]} intensity={1.1} color="#d6dfff" />
@@ -172,6 +190,8 @@ function Network({ model, container, controls }: {
       <sphereGeometry args={[1, 32, 24]} />
       <meshPhongMaterial shininess={38} specular="#666677" />
     </instancedMesh>
+    {units.map(p => <EvaBands key={p.key} point={p} scale={p.radius * (selected === p.key ? 1.2 : 1)}
+      dim={!!active && !active.has(p.key) && hover !== p.key} />)}
     {/* Keep the pivot visible and pickable even when a node passes in front of it. */}
     <mesh renderOrder={1} scale={center.radius * (selected === anchor ? 1.2 : 1)}>
       <sphereGeometry args={[1, 40, 32]} />
@@ -191,6 +211,8 @@ function Network({ model, container, controls }: {
 }
 
 export function Scene({ model }: { model: Model }) {
+  const [autoRotate, setAutoRotate] = useState(() => !matchMedia("(prefers-reduced-motion: reduce)").matches);
+  const rotationLabel = autoRotate ? "Pause auto-rotation" : "Enable auto-rotation";
   const [fallback, setFallback] = useState(new URLSearchParams(location.search).get("backend") === "webgl2");
   const [container, setContainer] = useState<HTMLDivElement | null>(null);
   const controls = useRef<CameraControls | null>(null);
@@ -213,23 +235,26 @@ export function Scene({ model }: { model: Model }) {
         const key = (e.target as Element).closest<HTMLButtonElement>(".point")?.dataset["id"];
         select(key ?? null);
       }}>
-      {container && <Canvas key={String(fallback)} orthographic camera={{ position: [0, 0, 3000], near: 1, far: 8000 }}
+      {container && <Canvas key={String(fallback)} orthographic camera={{ position: [0, 0, cameraDistance], near: 1, far: 8000 }}
         dpr={[1, 2]} shadows={{ enabled: false }} flat gl={({ canvas }) => createRenderer(canvas, fallback, () => setFallback(true))} frameloop="demand">
-        <Network model={model} controls={controls} container={container} />
+        <Network autoRotate={autoRotate} model={model} controls={controls} container={container} />
       </Canvas>}
       <div className="labels">
         {model.nodes.map(n => <button type="button" className="point" data-id={n.key}
           key={n.key} aria-label={n.displayName} aria-pressed={n.key === selected}
           data-hover={hover === n.key} style={{ color: n.accent }}
-          onPointerEnter={e => { if (!e.buttons && e.pointerType === "mouse") highlight(n.key); }}
+          onPointerMove={e => { if (!e.buttons && e.pointerType === "mouse" && hover !== n.key) highlight(n.key); }}
           onPointerLeave={() => highlight(null)} onFocus={() => highlight(n.key)} onBlur={() => highlight(null)}>
-          <span>{n.kind === "character" ? n.aliases?.[0] ?? n.displayName : n.displayName}</span>
+          <span>{n.shortcode}</span>
         </button>)}
       </div>
     </div>
     <div className="zoom">
       <button aria-label="Zoom in" title="Zoom in" onClick={() => zoom(1.3)}><Icon name="plus" size={20} /></button>
       <button aria-label="Zoom out" title="Zoom out" onClick={() => zoom(1 / 1.3)}><Icon name="minus" size={20} /></button>
+      <button aria-label={rotationLabel} title={rotationLabel} onClick={() => setAutoRotate(value => !value)}>
+        <Icon name={autoRotate ? "pause" : "play"} />
+      </button>
       <button aria-label="Reset view" title="Reset view" onClick={reset}><Icon name="fit" /></button>
     </div>
   </>;

@@ -27,21 +27,30 @@ export const characterPalettes: Record<string, Palette> = {
   char_pen_pen:    ["#1969a5", "#ffd166"],
 };
 
+const evaPalettes: Record<string, Palette> = {
+  eva_unit00:          ["#2672cb", "#f6d45f"],
+  eva_unit01:          ["#8245d9", "#a0ff48"],
+  eva_unit02:          ["#d42135", "#ffac3d"],
+  eva_unit03:          ["#30375c", "#ff5057"],
+  eva_unit04:          ["#a9b4c6", "#f04c5b"],
+  eva_mass_production: ["#e9e9ed", "#9a355a"],
+};
+
 const colors = {
-  eva: "#a4e665", angel: "#ff656b", organization: "#ffbe58", location: "#55d9cb",
+  angel: "#ff656b", organization: "#ffbe58", location: "#55d9cb",
   concept: "#6baaff", family: "#ff9470", magi: "#ee86cf",
-} satisfies Record<Exclude<NodeKind, "character">, string>;
+} satisfies Record<Exclude<NodeKind, "character" | "eva">, string>;
 
 export function palette(key: string, kind: NodeKind): Palette {
-  if (kind !== "character") return [colors[kind], colors[kind]];
-  const pair = characterPalettes[key];
-  if (!pair) throw new Error(`Missing character palette for ${key}`);
+  if (kind !== "character" && kind !== "eva") return [colors[kind], colors[kind]];
+  const pair = kind === "eva" ? evaPalettes[key] : characterPalettes[key];
+  if (!pair) throw new Error(`Missing ${kind} palette for ${key}`);
   return pair;
 }
 
 // Shared by the layout's colliders and the viewer. The movie has no weight in the TV count.
 export function nodeRadius(node: NodeAttributes, degree: number) {
   return node.kind === "character"
-    ? 6 + 16 * node.appearances.length / 26
-    : 4 + Math.min(14, degree * 0.55);
+    ? 17 + 18 * node.appearances.length / 26
+    : 14 + Math.min(17, degree * 0.68);
 }

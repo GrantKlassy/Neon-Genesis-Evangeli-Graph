@@ -8,9 +8,11 @@ Version 4 adds [TV appearances](docs/appearances.md) and [story milestones](docs
 
 ## Explore in 3D
 
-Shinji stays at the center. Drag to orbit, scroll or pinch to zoom, and select a node for its details, EvaGeeks link and connections. Select a connection to follow it. Use the search icon or press `/` to search by name or alias. Press `Escape` to clear the selection. The framing icon resets the view.
+Shinji stays at the center. The graph slowly turns at the default zoom and farther out. Hover over a node, select it or zoom in to stop the rotation. The pause button switches automatic rotation off. If you prefer reduced motion in your system settings, the graph starts still.
 
-Each character has a [color palette](web/presentation.ts). Larger character nodes appear in more TV episodes. Other nodes grow with their number of connections. Timelines distinguish the TV ending from episodes 25′ and 26′ of *The End of Evangelion*.
+Drag to orbit, scroll or pinch to zoom, and select a node for its details, EvaGeeks link and connections. Select a connection to follow it. Use the search icon or press `/` to search by name, alias or [shortcode](web/shortcodes.ts). Press `Escape` to clear the selection. The framing icon resets the view.
+
+Shortcodes appear inside the nearer nodes. Each character and Eva has its own [color palette](web/presentation.ts). Bands in a second color identify the Evas, including green on purple for Unit-01. Larger character nodes appear in more TV episodes. Other nodes grow with their number of connections. Timelines distinguish the TV ending from episodes 25′ and 26′ of *The End of Evangelion*.
 
 The React viewer uses Three.js, React Three Fiber and Drei. It prefers WebGPU and supports WebGL2 (`?backend=webgl2` forces it). Zustand tracks the current selection. Rapier 3D settles the graph at build time, so users open the same layout without downloading a physics engine.
 

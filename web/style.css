@@ -56,8 +56,8 @@ input::placeholder { color: #a2a4b4; }
 .labels { pointer-events: none; z-index: 1; }
 .point {
   position: absolute; left: 0; top: 0; overflow: visible; translate: -50% -50%;
-  width: max(23px, calc(2 * var(--r) + 6px)); aspect-ratio: 1; border-radius: 50%;
-  pointer-events: auto; white-space: nowrap; text-align: left;
+  width: max(36px, calc(2 * var(--r) + 6px)); aspect-ratio: 1; border-radius: 50%;
+  pointer-events: auto; white-space: nowrap; text-align: center;
 }
 .point:not([style*="transform"]) { visibility: hidden; }
 .point::before, .point span { position: absolute; top: 50%; left: 50%; display: block; }
@@ -67,13 +67,15 @@ input::placeholder { color: #a2a4b4; }
 .point[data-hover=true]::before, .point:focus-visible::before, .point[aria-pressed=true]::before {
   width: calc(var(--r) * 2 + 11px); border: 1.5px solid currentColor; box-shadow: 0 0 17px color-mix(in srgb, currentColor 40%, transparent);
 }
-.point[aria-pressed=true]::before { width: calc(var(--r) * 2.4 + 13px); }
 .point span {
-  color: #e1e3ef; font-size: 13px; line-height: 18px; letter-spacing: -0.015em;
-  font-weight: 630; text-shadow: 0 1px 4px #080912, 0 0 6px #080912, 0 0 12px #080912;
+  transform: translate(-50%, -50%); pointer-events: none; line-height: 1;
+  color: white; font-size: 16px; font-weight: 800; letter-spacing: -0.025em;
+  text-shadow: 0 1px 2px #060718, 0 0 5px #06071899;
 }
 .point span[hidden] { display: none; }
-.point[data-hover=true] span, .point[aria-pressed=true] span { color: white; font-weight: 800; }
+@media (pointer: coarse) {
+  .point { width: max(42px, calc(2 * var(--r) + 6px)); }
+}
 .zoom, aside { position: absolute; bottom: var(--gap); z-index: 2; }
 .dot { width: 9px; height: 9px; border-radius: 50%; flex: none; }
 .zoom { right: var(--gap); display: grid; overflow: hidden; color: #d5d6e1; }
@@ -115,7 +117,6 @@ h3 span { color: var(--muted); margin-left: 3px; }
 .connections small { display: block; margin-top: 2px; font-size: 11px; color: var(--muted); font-weight: 500; }
 @media (max-width: 699px), (max-height: 560px) {
   :root { --gap: 16px; }
-  .point span { font-size: 11px; }
   .zoom button { width: 40px; height: 40px; }
   .info { padding: 9px 17px 0; }
   .facts { padding: 0 17px; }

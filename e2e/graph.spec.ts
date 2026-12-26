@@ -20,6 +20,8 @@ test("explore the graph and character timelines without changing the camera", as
   const shinji = pivot(page);
   await expect(shinji).toBeVisible();
   await expectCentered(page);
+  await expect(shinji.locator("span")).toHaveText("Shinji");
+  await expect(shinji.locator("span")).toBeVisible();
   const detail = page.getByRole("complementary");
   await shinji.click();
   await expect(detail.getByRole("heading", { name: "Shinji Ikari" })).toBeVisible();
@@ -48,7 +50,9 @@ test("explore the graph and character timelines without changing the camera", as
 });
 
 test("orbit around Shinji, ignore pan and accumulate small trackpad inputs", async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: "reduce" });
   await page.goto("./?backend=webgl2");
+  await expect(page.getByRole("button", { name: "Enable auto-rotation" })).toBeVisible();
   await expect(page.locator("canvas")).toHaveAttribute("data-backend", "webgl2");
   const point = page.locator('[data-id="char_asuka"]');
   await expect(point).toBeVisible();
@@ -89,6 +93,9 @@ test.describe("phone", () => {
   test("tap a node, search and pinch on a touch screen", async ({ page }) => {
     await page.goto("./?backend=webgl2");
     const point = pivot(page);
+    await expect(point).toBeVisible();
+    expect((await point.boundingBox())!.width).toBeGreaterThan(42);
+    await expect(point.locator("span")).toBeVisible();
     await point.tap();
     await expect(page.locator("aside h2")).toHaveText("Shinji Ikari");
     await expectCentered(page);
@@ -112,4 +119,44 @@ test.describe("phone", () => {
     await expect.poll(async () => (await point.boundingBox())!.width).toBeGreaterThan(size * 1.15);
     await expectCentered(page);
   });
+});
+
+test("idle orbit, front-only codes and zoom pause", async ({ page }) => {
+  await page.goto("./?backend=webgl2");
+  const unit = page.locator('[data-id="eva_unit01"]');
+  const back = page.locator('[data-id="event_first_impact"]');
+  await expect(unit).toBeVisible();
+  const x = async () => (await back.boundingBox())!.x;
+  const initial = await x();
+  await expect.poll(async () => Math.abs(await x() - initial)).toBeGreaterThan(4);
+  await expectCentered(page);
+  await page.getByRole("button", { name: "Pause auto-rotation" }).click();
+  await expect(back.locator("span")).toBeHidden();
+  await expect(unit.locator("span")).toBeVisible();
+  await expect(unit.locator("span")).toHaveText("01");
+  const codes = await page.locator(".point span:visible").evaluateAll(texts =>
+    texts.map(text => {
+      const sphere = text.parentElement!;
+      const b = sphere.getBoundingClientRect(), t = text.getBoundingClientRect();
+      return {
+        centered: Math.hypot(b.x + (b.width - t.width) / 2 - t.x, b.y + (b.height - t.height) / 2 - t.y) < 1,
+        fits: Math.hypot(t.width, t.height) <= 2 * parseFloat(sphere.style.getPropertyValue("--r")),
+      };
+    }));
+  expect(codes.length).toBeGreaterThan(1);
+  expect(codes.every(c => c.centered && c.fits)).toBe(true);
+  const base = (await pivot(page).boundingBox())!.width;
+  await page.getByRole("button", { name: "Zoom in" }).click();
+  await expect.poll(async () => (await pivot(page).boundingBox())!.width).toBeGreaterThan(base * 1.24);
+  await page.getByRole("button", { name: "Enable auto-rotation" }).click();
+  // Wait beyond the manual-control grace period. The zoom must keep the camera still.
+  await page.waitForTimeout(1800);
+  const stopped = await x();
+  await page.waitForTimeout(500);
+  expect(Math.abs(await x() - stopped)).toBeLessThan(0.5);
+  await page.getByRole("button", { name: "Reset view" }).click();
+  await expect.poll(async () => Math.abs((await pivot(page).boundingBox())!.width - base)).toBeLessThan(0.1);
+  const reset = await x();
+  await expect.poll(async () => Math.abs(await x() - reset)).toBeGreaterThan(4);
+  await expectCentered(page);
 });

@@ -36,7 +36,7 @@ The CLI loads canonical records on each run. `types` and `schema` also work on a
 
 1. Inspect `npm run graph -- schema <kind>` and an existing record of that kind. Pick a stable lower-snake-case key with at least two components. Existing prefixes include `char_`, `loc_`, `org_`, `eva_` and `angel_`. Keep existing keys across label, spelling and directory changes. Never derive a key at runtime from a name or path.
 2. Write `data/nodes/<kind>/<key>.json` with exactly `key` and `attributes`. Supply `attributes.kind`, `displayName`, one full `evageeks` article URL and the kind-specific fields. Use `aliases` only for alternate names. Avoid repeating names or roles. Omit prose.
-3. For characters, record [TV appearances](docs/appearances.md) and [milestones](docs/milestones.md) separately. Add a palette in `web/presentation.ts`.
+3. For characters, record [TV appearances](docs/appearances.md) and [milestones](docs/milestones.md) separately. Add a palette for each character and Eva in `web/presentation.ts`. Give every new node a unique code in `web/shortcodes.ts`.
 4. Record reveal timing in `revealedAt`. Check tag and relationship rules. Add supported edges in their owners' files. A deliberately isolated node produces a review warning.
 
 ## Add an edge

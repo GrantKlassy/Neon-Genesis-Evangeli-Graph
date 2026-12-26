@@ -3,6 +3,7 @@ import { create } from "zustand";
 import type { CanonGraph, GraphDocument } from "../src/graph/types.ts";
 import { normalizeName } from "../src/domain/names.ts";
 import { nodeRadius, palette } from "./presentation.ts";
+import { shortcodes } from "./shortcodes.ts";
 
 export function title(value: string) {
   return value === "eva" ? "Eva" : value[0]!.toUpperCase() + value.slice(1).replaceAll("_", " ");
@@ -13,11 +14,12 @@ export function makeModel(data: GraphDocument, positions: Positions) {
   const graph: CanonGraph = new MultiGraph(data.options);
   graph.import(data);
   const nodes = graph.mapNodes((key, node) => {
-    const terms = [node.displayName, key, ...node.aliases ?? []];
+    const shortcode = shortcodes[key]!;
+    const terms = [node.displayName, shortcode, key, ...node.aliases ?? []];
     if (node.kind === "character") terms.push(node.role);
     const degree = graph.degree(key);
     const [color, accent] = palette(key, node.kind);
-    return { key, ...node, terms: terms.map(normalizeName), color, accent,
+    return { key, ...node, shortcode, terms: terms.map(normalizeName), color, accent,
       degree, radius: nodeRadius(node, degree), coords: positions[key]! };
   }).sort((a, b) => b.degree - a.degree);
   const byId = new Map(nodes.map(node => [node.key, node]));

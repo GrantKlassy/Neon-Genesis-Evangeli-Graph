@@ -3,6 +3,8 @@ const paths = {
   close: "M5 5l14 14M5 19 19 5",
   plus: "M5 12h14M12 5v14",
   minus: "M5 12h14",
+  pause: "M8 5v14M16 5v14",
+  play: "M7 4v16l12-8Z",
   fit: "M3 9V4h5m8 0h5v5m0 6v5h-5m-8 0H3v-5",
   external: "M6 18 18 6M7 6h11v11",
   arrow: "M4 12h16m-6-6 6 6-6 6",
